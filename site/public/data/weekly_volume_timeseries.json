@@ -1001,27 +1001,32 @@
   },
   {
     "date": "2026-10-12",
-    "weekly_volume": 557667761.6179829,
-    "weekly_volume_ma13w": 514570155.3766849
+    "weekly_volume": 557667761.6180084,
+    "weekly_volume_ma13w": 514570155.37668693
   },
   {
     "date": "2026-10-19",
-    "weekly_volume": 669273434.5288951,
-    "weekly_volume_ma13w": 527669633.48361003
+    "weekly_volume": 669273434.5289131,
+    "weekly_volume_ma13w": 527669633.4836134
   },
   {
     "date": "2026-10-26",
-    "weekly_volume": 706829957.8565168,
-    "weekly_volume_ma13w": 541300148.2847804
+    "weekly_volume": 706829957.8565644,
+    "weekly_volume_ma13w": 541300148.2847873
   },
   {
     "date": "2026-11-02",
-    "weekly_volume": 683088098.3546112,
-    "weekly_volume_ma13w": 558599737.3343134
+    "weekly_volume": 683088098.354667,
+    "weekly_volume_ma13w": 558599737.3343247
   },
   {
     "date": "2026-11-09",
-    "weekly_volume": 524395272.3964627,
-    "weekly_volume_ma13w": 558753708.4776356
+    "weekly_volume": 524395272.3964914,
+    "weekly_volume_ma13w": 558753708.4776491
+  },
+  {
+    "date": "2026-11-16",
+    "weekly_volume": 479856387.6722179,
+    "weekly_volume_ma13w": 551040047.3870944
   }
 ]

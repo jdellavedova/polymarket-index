@@ -1,56 +1,56 @@
 {
   "index_name": "Weekly Activity",
   "short_name": "Activity",
-  "as_of": "2026-11-09",
-  "week": "2026-W46",
-  "total_usd_volume": 524395272.3964627,
-  "total_trades": 15446595,
-  "total_participations": 30893190,
-  "active_wallets": 114007,
+  "as_of": "2026-11-16",
+  "week": "2026-W47",
+  "total_usd_volume": 479856387.6722179,
+  "total_trades": 15201339,
+  "total_participations": 30402678,
+  "active_wallets": 101225,
   "new_wallets": 0,
-  "flagged_active_this_week": 344,
+  "flagged_active_this_week": 365,
   "by_type_participations": {
-    "bot": 15080252,
-    "active_retail": 1839418,
-    "sophisticated": 216634,
-    "casual": 178788,
-    "one_shot": 31884
+    "bot": 14516534,
+    "active_retail": 1803831,
+    "sophisticated": 191792,
+    "casual": 159657,
+    "one_shot": 27222
   },
   "by_type_volume": {
-    "bot": 583895108.7540312,
-    "active_retail": 57985805.604251005,
-    "sophisticated": 13925149.192867002,
-    "casual": 6906295.982078998,
-    "one_shot": 673866.5260889999
+    "bot": 518862960.68924636,
+    "active_retail": 43619140.863901936,
+    "sophisticated": 12121652.172918003,
+    "casual": 5022946.621462999,
+    "one_shot": 575444.912409
   },
   "by_type_share": {
-    "bot": 0.4881416260347345,
-    "active_retail": 0.05954121280450481,
-    "sophisticated": 0.0070123545027237395,
-    "casual": 0.005787294869840246,
-    "one_shot": 0.0010320721168645905
+    "bot": 0.47747550396711763,
+    "active_retail": 0.05933131943179479,
+    "sophisticated": 0.006308391648919874,
+    "casual": 0.005251412392026781,
+    "one_shot": 0.0008953816502612039
   },
-  "volume_ma4w": 645896690.7841214,
-  "volume_ma13w": 558753708.4776356,
-  "volume_z52w": -0.7713357401008615,
+  "volume_ma4w": 598542429.0699852,
+  "volume_ma13w": 551040047.3870944,
+  "volume_z52w": -0.9956320691226901,
   "new_wallets_ma4w": 0.0,
   "new_wallets_ma13w": 0.0,
   "rolling_volume": {
-    "mean_52w": 692812909.3086313,
-    "sd_52w": 218345433.97424543,
-    "min_52w": 376940361.5124177,
+    "mean_52w": 694792063.6578617,
+    "sd_52w": 215878618.87076014,
+    "min_52w": 412536469.2105628,
     "max_52w": 1263360900.3576396,
     "n_obs_52w": 52
   },
   "rolling_new_wallets": {
-    "mean_52w": 26006.78846153846,
-    "sd_52w": 19597.61247196793,
+    "mean_52w": 25431.98076923077,
+    "sd_52w": 19917.220776760274,
     "min_52w": 0.0,
     "max_52w": 61323.0,
     "n_obs_52w": 52
   },
-  "n_weeks_history": 205,
+  "n_weeks_history": 206,
   "methodology": "Every Polymarket match has a maker (limit order) and a taker (market order). Per-type shares count each match twice, once for the maker's type and once for the taker's type \u2014 an honest participation measure. `total_trades` is the match count (single-count), so total_participations = 2 * total_trades by construction. new_wallets is the count of wallets whose first-ever trade fell in the week. flagged_active_this_week is the count of Paper 2-flagged wallets that participated. Settled weeks are computed once and kept; each refresh recomputes the trailing 4 weeks.",
-  "generated_at": "2026-11-16T06:30:12+00:00",
+  "generated_at": "2026-11-23T06:33:05+00:00",
   "source": "read_parquet('H:/Research/10. Prediction/data/blockchain/trades_parquet/**/*.parquet', hive_partitioning=1)"
 }

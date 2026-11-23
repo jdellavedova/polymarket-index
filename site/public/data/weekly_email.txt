@@ -1,33 +1,33 @@
-DV-PMI WEEKLY DIGEST / Week of 2026-11-09
+DV-PMI WEEKLY DIGEST / Week of 2026-11-16
 ============================================================
 
-Polymarket traders moved $524 million this week, with the biggest action on "Will the Democratic Party control the House after the 2026 Midterm elections?".
+Polymarket traders moved $480 million this week, with the biggest action on "Will the Democratic Party control the House after the 2026 Midterm elections?".
 
 ------------------------------------------------------------
 THIS WEEK VS LAST
 ------------------------------------------------------------
-  Total USD volume        $524M  (-23.2% WoW)
-  Total trades            15.4M  (-9.2% WoW)
-  Active wallets          114,007  (-6.9% WoW)
-  Bot share of trades     48.8%  (-1.0pp WoW)
+  Total USD volume        $480M  (-8.5% WoW)
+  Total trades            15.2M  (-1.6% WoW)
+  Active wallets          101,225  (-11.2% WoW)
+  Bot share of trades     47.7%  (-1.1pp WoW)
 
 ------------------------------------------------------------
 INDEX SCOREBOARD (ranked by stretch vs own 52-week history)
 ------------------------------------------------------------
-  Bot Share of Volume                       48.8%   4w avg    51.4%   z -2.25
-  Longshot/Favorite Gap                    +0.031   4w avg   +0.029   z +1.67
-  Market Efficiency (Prelec R2)             0.997   4w avg    0.997   z +0.73
-  Execution Gap (bot vs retail)            -0.001   4w avg   -0.019   z -0.22
-  Probability Weighting (non-bot alpha)     0.975   4w avg    1.004   z +0.20
+  Bot Share of Volume                       47.7%   4w avg    49.9%   z -2.17
+  Longshot/Favorite Gap                    +0.027   4w avg   +0.029   z +1.38
+  Market Efficiency (Prelec R2)             0.998   4w avg    0.997   z +0.79
+  Execution Gap (bot vs retail)            +0.003   4w avg   -0.014   z -0.17
+  Probability Weighting (non-bot alpha)     0.952   4w avg    0.987   z -0.07
 
 ------------------------------------------------------------
 THE STORY
 ------------------------------------------------------------
-Traders moved $524 million through Polymarket in the week of 2026-11-09, across 15.4 million individual trades. Algorithmic wallets accounted for 49% of weekly counterparty events (both maker and taker sides counted); everyone else split the remaining 51%.
+Traders moved $480 million through Polymarket in the week of 2026-11-16, across 15.2 million individual trades. Algorithmic wallets accounted for 48% of weekly counterparty events (both maker and taker sides counted); everyone else split the remaining 52%.
 
 The most-traded market was "Will the Democratic Party control the House after the 2026 Midterm elections?", pulling in $9 million of volume. Politics dominated the week's attention.
 
-Both sides lost money on resolved trades this week. Bots dropped $2K (-83 bps); retail dropped $67 (-60 bps). Much of the activity was in markets that have not yet resolved.
+The usual pattern held: algorithmic traders made $346 (+11 bps on volume) while retail traders lost $382 (-170 bps).
 
 ------------------------------------------------------------
 MOST-TRADED MARKETS THIS WEEK
@@ -41,18 +41,18 @@ MOST-TRADED MARKETS THIS WEEK
 ------------------------------------------------------------
 WHO MADE MONEY (resolved trades only)
 ------------------------------------------------------------
-  Active Retail          -$67   (-60 bps on volume)
-  Bot                    -$2K   (-83 bps on volume)
-  Casual                   $7   (+17 bps on volume)
-  One-Shot               -$20   (-915 bps on volume)
-  Sophisticated          -$21   (-116 bps on volume)
-  unclassified            $2K   (+108 bps on volume)
+  Active Retail         -$382   (-170 bps on volume)
+  Bot                    $346   (+11 bps on volume)
+  Casual                 $306   (+976 bps on volume)
+  One-Shot                -$4   (-250 bps on volume)
+  Sophisticated            $1   (+4 bps on volume)
+  unclassified          -$266   (-10 bps on volume)
 
 ------------------------------------------------------------
 SURVEILLANCE
 ------------------------------------------------------------
   Event-level informed-trading test:    11 trader-event pairs survive at 5% (0 on placebo)
-  Accuracy-outlier wallets active this week: 344 of 10,485
+  Accuracy-outlier wallets active this week: 365 of 10,485
   Sustained-accuracy outliers (skill screen): 10,485 of 705,883 tested (1.49%)
   After strict statistical correction:  1,558
   Flags mark statistical patterns, not proof; the wallet-level screen measures sustained skill, not information.
@@ -63,4 +63,4 @@ Downloads + DOI: https://jdellavedova.com/data
 Methodology:     https://jdellavedova.com/methodology
 
 To unsubscribe, reply with UNSUBSCRIBE.
--- Joshua Della Vedova, University of San Diego (2026-11-16T06:57:53+00:00)
+-- Joshua Della Vedova, University of San Diego (2026-11-23T06:59:55+00:00)
