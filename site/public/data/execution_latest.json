@@ -1,42 +1,42 @@
 {
   "index_name": "Execution Edge Monitor",
   "short_name": "Execution",
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "description": "Bot vs active-retail Prelec alpha gap (behavioral execution proxy)",
-  "value": 0.0026523944968744884,
-  "ma4w": -0.014385786343127094,
-  "ma13w": -0.004728852726806112,
-  "ma52w": 0.016088645982254852,
-  "z52w": -0.16671760215455428,
+  "value": -0.010916651091014584,
+  "ma4w": -0.01137597297504675,
+  "ma13w": -0.004718741948721914,
+  "ma52w": 0.015018958680043472,
+  "z52w": -0.32188270358179216,
   "per_type_alpha": {
     "bot": {
-      "alpha": 0.953368670657548
+      "alpha": 0.9957504157780832
     },
     "active_retail": {
-      "alpha": 0.9507162761606736
+      "alpha": 1.0066670668690978
     },
     "sophisticated": {
-      "alpha": 1.0116853413480875
+      "alpha": 0.9473838858190172
     },
     "casual": {
-      "alpha": 0.9453920565188384
+      "alpha": 0.9852508262152812
     },
     "one_shot": {
-      "alpha": 0.9091598408648144
+      "alpha": 1.1587979424070796
     }
   },
-  "r2_bot": 0.9992212200432674,
-  "r2_active_retail": 0.9981690533657842,
-  "n_trades_week": 5171784,
+  "r2_bot": 0.99861899236755,
+  "r2_active_retail": 0.9972937056289098,
+  "n_trades_week": 4524995,
   "rolling": {
-    "mean_52w": 0.016088645982254852,
-    "sd_52w": 0.0805928786867038,
+    "mean_52w": 0.015018958680043472,
+    "sd_52w": 0.080574723284152,
     "min_52w": -0.18001886600512318,
     "max_52w": 0.32136221742279647,
     "n_obs_52w": 52
   },
-  "n_weeks_history": 196,
+  "n_weeks_history": 197,
   "first_date": "2023-01-16",
-  "generated_at": "2026-11-23T06:59:26+00:00",
+  "generated_at": "2026-11-30T07:04:32+00:00",
   "source": "H:\\Research\\10. Prediction\\data\\blockchain\\paper4\\weekly_alpha_by_type.csv"
 }

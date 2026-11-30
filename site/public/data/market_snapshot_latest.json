@@ -1,6 +1,6 @@
 {
   "as_of_week": "2026-W45",
-  "generated_at": "2026-11-23T06:59:51+00:00",
+  "generated_at": "2026-11-30T07:05:00+00:00",
   "markets": [
     {
       "market_id": "562802",
@@ -21,11 +21,11 @@
       "volume_total_num": 37373961.506353006,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:27+00:00",
+      "fetched_at": "2026-11-30T07:04:34+00:00",
       "yes_book": {},
       "rank": 1,
       "category": "Politics",
-      "weekly_volume_usd": 8560747.288901994,
+      "weekly_volume_usd": 8560747.28890199,
       "weekly_trades": 10967,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -49,11 +49,11 @@
       "volume_total_num": 26226833.333175,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:28+00:00",
+      "fetched_at": "2026-11-30T07:04:36+00:00",
       "yes_book": {},
       "rank": 2,
       "category": "Politics",
-      "weekly_volume_usd": 7570625.938299007,
+      "weekly_volume_usd": 7570625.938299002,
       "weekly_trades": 4238,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -77,11 +77,11 @@
       "volume_total_num": 25928654.211806003,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:28+00:00",
+      "fetched_at": "2026-11-30T07:04:36+00:00",
       "yes_book": {},
       "rank": 3,
       "category": "Politics",
-      "weekly_volume_usd": 5808339.025890999,
+      "weekly_volume_usd": 5808339.025891002,
       "weekly_trades": 8135,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -105,11 +105,11 @@
       "volume_total_num": 17129861.088641003,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:29+00:00",
+      "fetched_at": "2026-11-30T07:04:37+00:00",
       "yes_book": {},
       "rank": 4,
       "category": "Politics",
-      "weekly_volume_usd": 4855530.371056003,
+      "weekly_volume_usd": 4855530.371055998,
       "weekly_trades": 13547,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -133,11 +133,11 @@
       "volume_total_num": 20264994.643411,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:30+00:00",
+      "fetched_at": "2026-11-30T07:04:38+00:00",
       "yes_book": {},
       "rank": 5,
       "category": "Politics",
-      "weekly_volume_usd": 4415630.674070002,
+      "weekly_volume_usd": 4415630.674070001,
       "weekly_trades": 7650,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -161,11 +161,11 @@
       "volume_total_num": 14333086.447598998,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:30+00:00",
+      "fetched_at": "2026-11-30T07:04:39+00:00",
       "yes_book": {},
       "rank": 6,
       "category": "Politics",
-      "weekly_volume_usd": 3928536.845860995,
+      "weekly_volume_usd": 3928536.845860996,
       "weekly_trades": 10100,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -189,11 +189,11 @@
       "volume_total_num": 11750291.667504,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:31+00:00",
+      "fetched_at": "2026-11-30T07:04:40+00:00",
       "yes_book": {},
       "rank": 7,
       "category": "Politics",
-      "weekly_volume_usd": 3376384.902581001,
+      "weekly_volume_usd": 3376384.902581,
       "weekly_trades": 7116,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -217,11 +217,11 @@
       "volume_total_num": 10065616.121968,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:32+00:00",
+      "fetched_at": "2026-11-30T07:04:41+00:00",
       "yes_book": {},
       "rank": 8,
       "category": "Politics",
-      "weekly_volume_usd": 3166902.0231809984,
+      "weekly_volume_usd": 3166902.023181,
       "weekly_trades": 9822,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -245,11 +245,11 @@
       "volume_total_num": 7920536.942460999,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:33+00:00",
+      "fetched_at": "2026-11-30T07:04:42+00:00",
       "yes_book": {},
       "rank": 9,
       "category": "Politics",
-      "weekly_volume_usd": 2285499.1311479993,
+      "weekly_volume_usd": 2285499.131147999,
       "weekly_trades": 8963,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -273,108 +273,108 @@
       "volume_total_num": 6319556.536276001,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:34+00:00",
+      "fetched_at": "2026-11-30T07:04:42+00:00",
       "yes_book": {},
       "rank": 10,
       "category": "Politics",
-      "weekly_volume_usd": 2171568.168219998,
+      "weekly_volume_usd": 2171568.1682199994,
       "weekly_trades": 16782,
-      "yes_price_7d_ago": 0.9975,
-      "yes_price_change_pp": 0.24999999999999467
+      "yes_price_7d_ago": 1.0,
+      "yes_price_change_pp": 0.0
     },
     {
       "market_id": "665374",
       "question": "Will the U.S. invade Iran before 2027?",
-      "yes_price": 0.055,
+      "yes_price": 0.039,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.055,
-        0.945
+        0.039,
+        0.961
       ],
       "yes_token_id": "55115078421062885512539156303747803058407616201213034911037320915726138659123",
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 81356731.54505,
-      "volume_24hr": 305455.4897699999,
+      "volume_total_num": 81985093.727522,
+      "volume_24hr": 57097.18359600001,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-23T06:59:34+00:00",
+      "fetched_at": "2026-11-30T07:04:43+00:00",
       "yes_book": {
-        "n_bid_levels": 5,
-        "n_ask_levels": 88,
+        "n_bid_levels": 38,
+        "n_ask_levels": 122,
         "top5_bids": [
           {
-            "price": 0.05,
-            "size": 164666.94,
-            "dollars": 8233.347
+            "price": 0.038,
+            "size": 19.99,
+            "dollars": 0.75962
           },
           {
-            "price": 0.04,
-            "size": 143164.46,
-            "dollars": 5726.578399999999
+            "price": 0.037,
+            "size": 43.55,
+            "dollars": 1.6113499999999998
           },
           {
-            "price": 0.03,
-            "size": 43330.46,
-            "dollars": 1299.9138
+            "price": 0.036,
+            "size": 164.12,
+            "dollars": 5.90832
           },
           {
-            "price": 0.02,
-            "size": 442324.47,
-            "dollars": 8846.4894
+            "price": 0.035,
+            "size": 407.32,
+            "dollars": 14.256200000000002
           },
           {
-            "price": 0.01,
-            "size": 41431.11,
-            "dollars": 414.3111
+            "price": 0.034,
+            "size": 295.29,
+            "dollars": 10.039860000000001
           }
         ],
         "top5_asks": [
           {
-            "price": 0.06,
-            "size": 9290.51,
-            "dollars": 557.4306
+            "price": 0.04,
+            "size": 2788.18,
+            "dollars": 111.5272
           },
           {
-            "price": 0.07,
-            "size": 93468.63,
-            "dollars": 6542.804100000001
+            "price": 0.041,
+            "size": 205.0,
+            "dollars": 8.405000000000001
           },
           {
-            "price": 0.08,
-            "size": 33002.1,
-            "dollars": 2640.168
+            "price": 0.042,
+            "size": 2534.73,
+            "dollars": 106.45866000000001
           },
           {
-            "price": 0.09,
-            "size": 12035.0,
-            "dollars": 1083.1499999999999
+            "price": 0.043,
+            "size": 905.0,
+            "dollars": 38.915
           },
           {
-            "price": 0.1,
-            "size": 5970.01,
-            "dollars": 597.0010000000001
+            "price": 0.044,
+            "size": 1943.77,
+            "dollars": 85.52588
           }
         ],
-        "top_bid_price": 0.05,
-        "top_bid_dollars": 8233.347,
-        "top_ask_price": 0.06,
-        "top_ask_dollars": 557.4306,
-        "mid": 0.055,
-        "spread_cents": 0.9999999999999996,
-        "spread_bps": 1818.1818181818173,
-        "depth_5pct_bid_dollars": 0,
-        "depth_5pct_ask_dollars": 0
+        "top_bid_price": 0.038,
+        "top_bid_dollars": 0.75962,
+        "top_ask_price": 0.04,
+        "top_ask_dollars": 111.5272,
+        "mid": 0.039,
+        "spread_cents": 0.20000000000000018,
+        "spread_bps": 512.8205128205133,
+        "depth_5pct_bid_dollars": 0.75962,
+        "depth_5pct_ask_dollars": 111.5272
       },
       "rank": 11,
       "category": "Geopolitics",
-      "weekly_volume_usd": 1771258.8117319983,
+      "weekly_volume_usd": 1771258.8117320032,
       "weekly_trades": 4574,
-      "yes_price_7d_ago": 0.075,
-      "yes_price_change_pp": -1.9999999999999998
+      "yes_price_7d_ago": 0.055,
+      "yes_price_change_pp": -1.6
     },
     {
       "market_id": "629325",
@@ -395,11 +395,11 @@
       "volume_total_num": 4017484.689736,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:35+00:00",
+      "fetched_at": "2026-11-30T07:04:44+00:00",
       "yes_book": {},
       "rank": 12,
       "category": "Politics",
-      "weekly_volume_usd": 1729426.3657179994,
+      "weekly_volume_usd": 1729426.3657179985,
       "weekly_trades": 7378,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -423,11 +423,11 @@
       "volume_total_num": 3638936.226246,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:36+00:00",
+      "fetched_at": "2026-11-30T07:04:45+00:00",
       "yes_book": {},
       "rank": 13,
       "category": "Politics",
-      "weekly_volume_usd": 1702502.994535999,
+      "weekly_volume_usd": 1702502.9945360005,
       "weekly_trades": 18440,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -451,11 +451,11 @@
       "volume_total_num": 5797374.327056,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:37+00:00",
+      "fetched_at": "2026-11-30T07:04:46+00:00",
       "yes_book": {},
       "rank": 14,
       "category": "Politics",
-      "weekly_volume_usd": 1621006.9040179986,
+      "weekly_volume_usd": 1621006.9040179988,
       "weekly_trades": 6916,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -479,11 +479,11 @@
       "volume_total_num": 4858080.791722,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:38+00:00",
+      "fetched_at": "2026-11-30T07:04:47+00:00",
       "yes_book": {},
       "rank": 15,
       "category": "Politics",
-      "weekly_volume_usd": 1606680.383119997,
+      "weekly_volume_usd": 1606680.383119998,
       "weekly_trades": 9815,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -491,96 +491,96 @@
     {
       "market_id": "682705",
       "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-      "yes_price": 0.277,
+      "yes_price": 0.0815,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.277,
-        0.723
+        0.0815,
+        0.9185
       ],
       "yes_token_id": "20006732765674855733524007935991362439352594042415161039767275461950712817548",
       "end_date": "2026-10-28T03:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 35857033.577646,
-      "volume_24hr": 148581.070552,
+      "volume_total_num": 37034333.393154,
+      "volume_24hr": 153688.500076,
       "end_date_iso": "2026-10-28",
-      "fetched_at": "2026-11-23T06:59:38+00:00",
+      "fetched_at": "2026-11-30T07:04:47+00:00",
       "yes_book": {
-        "n_bid_levels": 94,
-        "n_ask_levels": 141,
+        "n_bid_levels": 43,
+        "n_ask_levels": 166,
         "top5_bids": [
           {
-            "price": 0.275,
-            "size": 20.0,
-            "dollars": 5.5
+            "price": 0.078,
+            "size": 587.94,
+            "dollars": 45.859320000000004
           },
           {
-            "price": 0.274,
-            "size": 614.56,
-            "dollars": 168.38944
+            "price": 0.075,
+            "size": 364.62,
+            "dollars": 27.3465
           },
           {
-            "price": 0.273,
-            "size": 3000.0,
-            "dollars": 819.0000000000001
+            "price": 0.074,
+            "size": 578.65,
+            "dollars": 42.8201
           },
           {
-            "price": 0.272,
-            "size": 474.99,
-            "dollars": 129.19728
+            "price": 0.073,
+            "size": 451.0,
+            "dollars": 32.922999999999995
           },
           {
-            "price": 0.271,
-            "size": 13497.28,
-            "dollars": 3657.76288
+            "price": 0.072,
+            "size": 200.0,
+            "dollars": 14.399999999999999
           }
         ],
         "top5_asks": [
           {
-            "price": 0.279,
-            "size": 53.31,
-            "dollars": 14.873490000000002
+            "price": 0.085,
+            "size": 201.23,
+            "dollars": 17.10455
           },
           {
-            "price": 0.28,
-            "size": 390.84,
-            "dollars": 109.43520000000001
+            "price": 0.086,
+            "size": 12026.0,
+            "dollars": 1034.2359999999999
           },
           {
-            "price": 0.281,
-            "size": 253.12,
-            "dollars": 71.12672
+            "price": 0.088,
+            "size": 5691.85,
+            "dollars": 500.8828
           },
           {
-            "price": 0.282,
-            "size": 537.5,
-            "dollars": 151.575
+            "price": 0.089,
+            "size": 14521.0,
+            "dollars": 1292.369
           },
           {
-            "price": 0.283,
-            "size": 450.0,
-            "dollars": 127.35
+            "price": 0.09,
+            "size": 5400.0,
+            "dollars": 486.0
           }
         ],
-        "top_bid_price": 0.275,
-        "top_bid_dollars": 5.5,
-        "top_ask_price": 0.279,
-        "top_ask_dollars": 14.873490000000002,
-        "mid": 0.277,
-        "spread_cents": 0.40000000000000036,
-        "spread_bps": 144.40433212996402,
-        "depth_5pct_bid_dollars": 4988.97734,
-        "depth_5pct_ask_dollars": 1018.3719299999999
+        "top_bid_price": 0.078,
+        "top_bid_dollars": 45.859320000000004,
+        "top_ask_price": 0.085,
+        "top_ask_dollars": 17.10455,
+        "mid": 0.0815,
+        "spread_cents": 0.7000000000000006,
+        "spread_bps": 858.8957055214731,
+        "depth_5pct_bid_dollars": 45.859320000000004,
+        "depth_5pct_ask_dollars": 17.10455
       },
       "rank": 16,
       "category": "Geopolitics",
-      "weekly_volume_usd": 1466230.528117,
+      "weekly_volume_usd": 1466230.5281170006,
       "weekly_trades": 8657,
-      "yes_price_7d_ago": 0.1965,
-      "yes_price_change_pp": 8.05
+      "yes_price_7d_ago": 0.277,
+      "yes_price_change_pp": -19.55
     },
     {
       "market_id": "631017",
@@ -601,11 +601,11 @@
       "volume_total_num": 3045542.9098750004,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:39+00:00",
+      "fetched_at": "2026-11-30T07:04:48+00:00",
       "yes_book": {},
       "rank": 17,
       "category": "Politics",
-      "weekly_volume_usd": 1421499.4304310004,
+      "weekly_volume_usd": 1421499.4304310002,
       "weekly_trades": 17247,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -629,14 +629,14 @@
       "volume_total_num": 3768002.71852,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:40+00:00",
+      "fetched_at": "2026-11-30T07:04:49+00:00",
       "yes_book": {},
       "rank": 18,
       "category": "Politics",
-      "weekly_volume_usd": 1209724.082423,
+      "weekly_volume_usd": 1209724.0824230001,
       "weekly_trades": 13271,
-      "yes_price_7d_ago": 0.0015,
-      "yes_price_change_pp": -0.15
+      "yes_price_7d_ago": 0.0,
+      "yes_price_change_pp": 0.0
     },
     {
       "market_id": "630772",
@@ -657,11 +657,11 @@
       "volume_total_num": 3504982.214,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:41+00:00",
+      "fetched_at": "2026-11-30T07:04:50+00:00",
       "yes_book": {},
       "rank": 19,
       "category": "Politics",
-      "weekly_volume_usd": 1106236.50648,
+      "weekly_volume_usd": 1106236.5064799995,
       "weekly_trades": 6249,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -685,11 +685,11 @@
       "volume_total_num": 2554863.266967,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:42+00:00",
+      "fetched_at": "2026-11-30T07:04:51+00:00",
       "yes_book": {},
       "rank": 20,
       "category": "Politics",
-      "weekly_volume_usd": 1061527.268415,
+      "weekly_volume_usd": 1061527.2684150008,
       "weekly_trades": 5403,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -697,190 +697,190 @@
     {
       "market_id": "682708",
       "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "yes_price": 0.5735,
+      "yes_price": 0.8935,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.5735,
-        0.4265
+        0.8935,
+        0.1065
       ],
       "yes_token_id": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
       "end_date": "2026-10-28T03:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 10734649.985294001,
-      "volume_24hr": 173093.99255000002,
+      "volume_total_num": 11725972.426011998,
+      "volume_24hr": 81842.351795,
       "end_date_iso": "2026-10-28",
-      "fetched_at": "2026-11-23T06:59:43+00:00",
+      "fetched_at": "2026-11-30T07:04:52+00:00",
       "yes_book": {
-        "n_bid_levels": 83,
-        "n_ask_levels": 130,
+        "n_bid_levels": 111,
+        "n_ask_levels": 61,
         "top5_bids": [
           {
-            "price": 0.571,
-            "size": 1200.0,
-            "dollars": 685.1999999999999
+            "price": 0.892,
+            "size": 334.0,
+            "dollars": 297.928
           },
           {
-            "price": 0.57,
-            "size": 19261.4,
-            "dollars": 10978.998
+            "price": 0.891,
+            "size": 600.0,
+            "dollars": 534.6
           },
           {
-            "price": 0.569,
-            "size": 200.0,
-            "dollars": 113.79999999999998
+            "price": 0.89,
+            "size": 3570.12,
+            "dollars": 3177.4067999999997
           },
           {
-            "price": 0.566,
-            "size": 775.76,
-            "dollars": 439.08016
+            "price": 0.889,
+            "size": 2449.72,
+            "dollars": 2177.8010799999997
           },
           {
-            "price": 0.564,
-            "size": 1529.68,
-            "dollars": 862.73952
+            "price": 0.888,
+            "size": 400.0,
+            "dollars": 355.2
           }
         ],
         "top5_asks": [
           {
-            "price": 0.576,
-            "size": 392.5,
-            "dollars": 226.07999999999998
+            "price": 0.895,
+            "size": 31.49,
+            "dollars": 28.18355
           },
           {
-            "price": 0.577,
-            "size": 240.71,
-            "dollars": 138.88967
+            "price": 0.896,
+            "size": 404.07,
+            "dollars": 362.04672
           },
           {
-            "price": 0.585,
-            "size": 174.0,
-            "dollars": 101.78999999999999
+            "price": 0.897,
+            "size": 201.0,
+            "dollars": 180.297
           },
           {
-            "price": 0.586,
-            "size": 250.0,
-            "dollars": 146.5
+            "price": 0.898,
+            "size": 1461.99,
+            "dollars": 1312.8670200000001
           },
           {
-            "price": 0.588,
-            "size": 90.0,
-            "dollars": 52.919999999999995
+            "price": 0.899,
+            "size": 1010.0,
+            "dollars": 907.99
           }
         ],
-        "top_bid_price": 0.571,
-        "top_bid_dollars": 685.1999999999999,
-        "top_ask_price": 0.576,
-        "top_ask_dollars": 226.07999999999998,
-        "mid": 0.5734999999999999,
-        "spread_cents": 0.5000000000000004,
-        "spread_bps": 87.18395815170018,
-        "depth_5pct_bid_dollars": 15879.097979999999,
-        "depth_5pct_ask_dollars": 4699.8486299999995
+        "top_bid_price": 0.892,
+        "top_bid_dollars": 297.928,
+        "top_ask_price": 0.895,
+        "top_ask_dollars": 28.18355,
+        "mid": 0.8935,
+        "spread_cents": 0.30000000000000027,
+        "spread_bps": 33.575825405707924,
+        "depth_5pct_bid_dollars": 41274.20012,
+        "depth_5pct_ask_dollars": 65312.5743
       },
       "rank": 21,
       "category": "Geopolitics",
-      "weekly_volume_usd": 874374.4887660001,
+      "weekly_volume_usd": 874374.4887660006,
       "weekly_trades": 9228,
-      "yes_price_7d_ago": 0.6195,
-      "yes_price_change_pp": -4.600000000000004
+      "yes_price_7d_ago": 0.5735,
+      "yes_price_change_pp": 31.999999999999996
     },
     {
       "market_id": "703257",
       "question": "Will the US confirm that aliens exist before 2027?",
-      "yes_price": 0.0145,
+      "yes_price": 0.0135,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.0145,
-        0.9855
+        0.0135,
+        0.9865
       ],
       "yes_token_id": "107505882767731489358349912513945399560393482969656700824895970500493757150417",
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 47278799.482353,
-      "volume_24hr": 98175.12537899998,
+      "volume_total_num": 48112234.14999302,
+      "volume_24hr": 40355.580005,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-23T06:59:44+00:00",
+      "fetched_at": "2026-11-30T07:04:52+00:00",
       "yes_book": {
-        "n_bid_levels": 14,
-        "n_ask_levels": 157,
+        "n_bid_levels": 13,
+        "n_ask_levels": 152,
         "top5_bids": [
           {
-            "price": 0.014,
-            "size": 31940.41,
-            "dollars": 447.16574
-          },
-          {
             "price": 0.013,
-            "size": 33379.46,
-            "dollars": 433.93298
+            "size": 6665.29,
+            "dollars": 86.64877
           },
           {
             "price": 0.012,
-            "size": 53430.8,
-            "dollars": 641.1696000000001
+            "size": 28274.3,
+            "dollars": 339.2916
           },
           {
             "price": 0.011,
-            "size": 35769.55,
-            "dollars": 393.46505
+            "size": 12115.43,
+            "dollars": 133.26972999999998
           },
           {
             "price": 0.01,
-            "size": 20872.33,
-            "dollars": 208.72330000000002
+            "size": 55001.99,
+            "dollars": 550.0199
+          },
+          {
+            "price": 0.009,
+            "size": 11228.94,
+            "dollars": 101.06045999999999
           }
         ],
         "top5_asks": [
           {
+            "price": 0.014,
+            "size": 5470.69,
+            "dollars": 76.58966
+          },
+          {
             "price": 0.015,
-            "size": 11080.03,
-            "dollars": 166.20045000000002
+            "size": 6028.36,
+            "dollars": 90.4254
           },
           {
             "price": 0.016,
-            "size": 20018.42,
-            "dollars": 320.29472
+            "size": 27446.02,
+            "dollars": 439.13632
           },
           {
             "price": 0.017,
-            "size": 100329.16,
-            "dollars": 1705.5957200000003
+            "size": 51435.32,
+            "dollars": 874.40044
           },
           {
             "price": 0.018,
-            "size": 76354.89,
-            "dollars": 1374.3880199999999
-          },
-          {
-            "price": 0.019,
-            "size": 45589.41,
-            "dollars": 866.19879
+            "size": 98916.19,
+            "dollars": 1780.4914199999998
           }
         ],
-        "top_bid_price": 0.014,
-        "top_bid_dollars": 447.16574,
-        "top_ask_price": 0.015,
-        "top_ask_dollars": 166.20045000000002,
-        "mid": 0.014499999999999999,
-        "spread_cents": 0.09999999999999992,
-        "spread_bps": 689.6551724137926,
-        "depth_5pct_bid_dollars": 447.16574,
-        "depth_5pct_ask_dollars": 166.20045000000002
+        "top_bid_price": 0.013,
+        "top_bid_dollars": 86.64877,
+        "top_ask_price": 0.014,
+        "top_ask_dollars": 76.58966,
+        "mid": 0.0135,
+        "spread_cents": 0.10000000000000009,
+        "spread_bps": 740.7407407407414,
+        "depth_5pct_bid_dollars": 86.64877,
+        "depth_5pct_ask_dollars": 76.58966
       },
       "rank": 22,
       "category": "Other",
-      "weekly_volume_usd": 829978.7884480001,
+      "weekly_volume_usd": 829978.7884479999,
       "weekly_trades": 1842,
-      "yes_price_7d_ago": 0.0205,
-      "yes_price_change_pp": -0.6
+      "yes_price_7d_ago": 0.0145,
+      "yes_price_change_pp": -0.10000000000000009
     },
     {
       "market_id": "562830",
@@ -901,11 +901,11 @@
       "volume_total_num": 10578469.224926999,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:44+00:00",
+      "fetched_at": "2026-11-30T07:04:53+00:00",
       "yes_book": {},
       "rank": 23,
       "category": "Politics",
-      "weekly_volume_usd": 829145.9891700002,
+      "weekly_volume_usd": 829145.9891699993,
       "weekly_trades": 4002,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -929,11 +929,11 @@
       "volume_total_num": 2215695.6910099997,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:45+00:00",
+      "fetched_at": "2026-11-30T07:04:54+00:00",
       "yes_book": {},
       "rank": 24,
       "category": "Politics",
-      "weekly_volume_usd": 807469.5610210001,
+      "weekly_volume_usd": 807469.5610210004,
       "weekly_trades": 5412,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -957,11 +957,11 @@
       "volume_total_num": 2561796.6839420004,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:46+00:00",
+      "fetched_at": "2026-11-30T07:04:55+00:00",
       "yes_book": {},
       "rank": 25,
       "category": "Politics",
-      "weekly_volume_usd": 762191.1053809997,
+      "weekly_volume_usd": 762191.1053810001,
       "weekly_trades": 2802,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0
@@ -985,11 +985,11 @@
       "volume_total_num": 2530534.3083329997,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:47+00:00",
+      "fetched_at": "2026-11-30T07:04:56+00:00",
       "yes_book": {},
       "rank": 26,
       "category": "Politics",
-      "weekly_volume_usd": 685148.3433950006,
+      "weekly_volume_usd": 685148.3433950004,
       "weekly_trades": 6516,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -997,96 +997,96 @@
     {
       "market_id": "663583",
       "question": "Will the Iranian regime fall before 2027?",
-      "yes_price": 0.0245,
+      "yes_price": 0.0195,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.0245,
-        0.9755
+        0.0195,
+        0.9805
       ],
       "yes_token_id": "10991849228756847439673778874175365458450913336396982752046655649803657501964",
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 30348578.392648004,
-      "volume_24hr": 97853.566708,
+      "volume_total_num": 30772121.853087,
+      "volume_24hr": 46528.485692,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-23T06:59:48+00:00",
+      "fetched_at": "2026-11-30T07:04:57+00:00",
       "yes_book": {
-        "n_bid_levels": 24,
-        "n_ask_levels": 138,
+        "n_bid_levels": 19,
+        "n_ask_levels": 177,
         "top5_bids": [
           {
-            "price": 0.024,
-            "size": 5043.0,
-            "dollars": 121.032
+            "price": 0.019,
+            "size": 42.85,
+            "dollars": 0.81415
           },
           {
-            "price": 0.023,
-            "size": 7132.55,
-            "dollars": 164.04865
+            "price": 0.018,
+            "size": 2273.0,
+            "dollars": 40.913999999999994
           },
           {
-            "price": 0.022,
-            "size": 48983.29,
-            "dollars": 1077.63238
+            "price": 0.017,
+            "size": 6321.55,
+            "dollars": 107.46635
           },
           {
-            "price": 0.021,
-            "size": 193170.28,
-            "dollars": 4056.5758800000003
+            "price": 0.016,
+            "size": 3992.66,
+            "dollars": 63.88256
           },
           {
-            "price": 0.02,
-            "size": 3800.34,
-            "dollars": 76.0068
+            "price": 0.015,
+            "size": 3430.26,
+            "dollars": 51.453900000000004
           }
         ],
         "top5_asks": [
           {
-            "price": 0.025,
-            "size": 30937.51,
-            "dollars": 773.43775
+            "price": 0.02,
+            "size": 5418.82,
+            "dollars": 108.37639999999999
           },
           {
-            "price": 0.026,
-            "size": 5057.17,
-            "dollars": 131.48642
+            "price": 0.021,
+            "size": 1588.2,
+            "dollars": 33.3522
           },
           {
-            "price": 0.027,
-            "size": 3364.0,
-            "dollars": 90.828
+            "price": 0.022,
+            "size": 3794.61,
+            "dollars": 83.48142
           },
           {
-            "price": 0.028,
-            "size": 621.74,
-            "dollars": 17.40872
+            "price": 0.023,
+            "size": 54100.0,
+            "dollars": 1244.3
           },
           {
-            "price": 0.029,
-            "size": 5364.93,
-            "dollars": 155.58297000000002
+            "price": 0.024,
+            "size": 278.64,
+            "dollars": 6.68736
           }
         ],
-        "top_bid_price": 0.024,
-        "top_bid_dollars": 121.032,
-        "top_ask_price": 0.025,
-        "top_ask_dollars": 773.43775,
-        "mid": 0.0245,
+        "top_bid_price": 0.019,
+        "top_bid_dollars": 0.81415,
+        "top_ask_price": 0.02,
+        "top_ask_dollars": 108.37639999999999,
+        "mid": 0.0195,
         "spread_cents": 0.10000000000000009,
-        "spread_bps": 408.16326530612275,
-        "depth_5pct_bid_dollars": 121.032,
-        "depth_5pct_ask_dollars": 773.43775
+        "spread_bps": 512.8205128205133,
+        "depth_5pct_bid_dollars": 0.81415,
+        "depth_5pct_ask_dollars": 108.37639999999999
       },
       "rank": 27,
       "category": "Other",
-      "weekly_volume_usd": 641125.0864289994,
+      "weekly_volume_usd": 641125.0864290001,
       "weekly_trades": 2167,
-      "yes_price_7d_ago": 0.0265,
-      "yes_price_change_pp": -0.19999999999999984
+      "yes_price_7d_ago": 0.0245,
+      "yes_price_change_pp": -0.5000000000000001
     },
     {
       "market_id": "630773",
@@ -1107,11 +1107,11 @@
       "volume_total_num": 2691314.0271459995,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:49+00:00",
+      "fetched_at": "2026-11-30T07:04:58+00:00",
       "yes_book": {},
       "rank": 28,
       "category": "Politics",
-      "weekly_volume_usd": 630354.9768220002,
+      "weekly_volume_usd": 630354.9768220003,
       "weekly_trades": 4553,
       "yes_price_7d_ago": 0.0,
       "yes_price_change_pp": 0.0
@@ -1119,96 +1119,96 @@
     {
       "market_id": "666861",
       "question": "Trump out as President before 2027?",
-      "yes_price": 0.0225,
+      "yes_price": 0.0145,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.0225,
-        0.9775
+        0.0145,
+        0.9855
       ],
       "yes_token_id": "59252515735652674747158950210016502214756531287333895140318848923768750410355",
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 15273860.093814997,
-      "volume_24hr": 15287.793014999997,
+      "volume_total_num": 15867133.951804,
+      "volume_24hr": 33007.22442200001,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-23T06:59:49+00:00",
+      "fetched_at": "2026-11-30T07:04:58+00:00",
       "yes_book": {
-        "n_bid_levels": 22,
-        "n_ask_levels": 139,
+        "n_bid_levels": 14,
+        "n_ask_levels": 174,
         "top5_bids": [
           {
-            "price": 0.022,
-            "size": 7784.28,
-            "dollars": 171.25415999999998
+            "price": 0.014,
+            "size": 12193.23,
+            "dollars": 170.70522
           },
           {
-            "price": 0.021,
-            "size": 4948.18,
-            "dollars": 103.91178000000001
+            "price": 0.013,
+            "size": 8258.93,
+            "dollars": 107.36609
           },
           {
-            "price": 0.02,
-            "size": 6461.26,
-            "dollars": 129.2252
+            "price": 0.012,
+            "size": 11962.54,
+            "dollars": 143.55048000000002
           },
           {
-            "price": 0.019,
-            "size": 2493.26,
-            "dollars": 47.37194
+            "price": 0.011,
+            "size": 102490.05,
+            "dollars": 1127.39055
           },
           {
-            "price": 0.018,
-            "size": 5336.0,
-            "dollars": 96.04799999999999
+            "price": 0.01,
+            "size": 455601.47,
+            "dollars": 4556.0147
           }
         ],
         "top5_asks": [
           {
-            "price": 0.023,
-            "size": 20837.49,
-            "dollars": 479.26227
+            "price": 0.015,
+            "size": 120032.01,
+            "dollars": 1800.4801499999999
           },
           {
-            "price": 0.024,
-            "size": 3453.67,
-            "dollars": 82.88808
+            "price": 0.016,
+            "size": 2246.43,
+            "dollars": 35.942879999999995
           },
           {
-            "price": 0.025,
-            "size": 10836.95,
-            "dollars": 270.92375000000004
+            "price": 0.017,
+            "size": 2793.47,
+            "dollars": 47.48899
           },
           {
-            "price": 0.026,
-            "size": 961.0,
-            "dollars": 24.985999999999997
+            "price": 0.018,
+            "size": 1199.41,
+            "dollars": 21.58938
           },
           {
-            "price": 0.027,
-            "size": 307.0,
-            "dollars": 8.289
+            "price": 0.019,
+            "size": 3385.78,
+            "dollars": 64.32982
           }
         ],
-        "top_bid_price": 0.022,
-        "top_bid_dollars": 171.25415999999998,
-        "top_ask_price": 0.023,
-        "top_ask_dollars": 479.26227,
-        "mid": 0.0225,
-        "spread_cents": 0.10000000000000009,
-        "spread_bps": 444.44444444444485,
-        "depth_5pct_bid_dollars": 171.25415999999998,
-        "depth_5pct_ask_dollars": 479.26227
+        "top_bid_price": 0.014,
+        "top_bid_dollars": 170.70522,
+        "top_ask_price": 0.015,
+        "top_ask_dollars": 1800.4801499999999,
+        "mid": 0.014499999999999999,
+        "spread_cents": 0.09999999999999992,
+        "spread_bps": 689.6551724137926,
+        "depth_5pct_bid_dollars": 170.70522,
+        "depth_5pct_ask_dollars": 1800.4801499999999
       },
       "rank": 29,
       "category": "Politics",
-      "weekly_volume_usd": 630342.5374120005,
+      "weekly_volume_usd": 630342.5374120004,
       "weekly_trades": 4978,
-      "yes_price_7d_ago": 0.0265,
-      "yes_price_change_pp": -0.4
+      "yes_price_7d_ago": 0.0225,
+      "yes_price_change_pp": -0.7999999999999998
     },
     {
       "market_id": "634892",
@@ -1229,11 +1229,11 @@
       "volume_total_num": 2317053.153044,
       "volume_24hr": null,
       "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-23T06:59:50+00:00",
+      "fetched_at": "2026-11-30T07:04:59+00:00",
       "yes_book": {},
       "rank": 30,
       "category": "Politics",
-      "weekly_volume_usd": 555051.1733229998,
+      "weekly_volume_usd": 555051.1733230003,
       "weekly_trades": 5891,
       "yes_price_7d_ago": 1.0,
       "yes_price_change_pp": 0.0

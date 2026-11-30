@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-16",
-  "generated_at": "2026-11-23T06:59:51+00:00",
+  "as_of": "2026-11-23",
+  "generated_at": "2026-11-30T07:05:00+00:00",
   "sentences": [
-    "Traders moved $480 million through Polymarket in the week of 2026-11-16, across 15.2 million individual trades. Algorithmic wallets accounted for 48% of weekly counterparty events (both maker and taker sides counted); everyone else split the remaining 52%.",
+    "Traders moved $568 million through Polymarket in the week of 2026-11-23, across 14.5 million individual trades. Algorithmic wallets accounted for 47% of weekly counterparty events (both maker and taker sides counted); everyone else split the remaining 53%.",
     "The most-traded market was \"Will the Democratic Party control the House after the 2026 Midterm elections?\", pulling in $9 million of volume. Politics dominated the week's attention.",
-    "The usual pattern held: algorithmic traders made $346 (+11 bps on volume) while retail traders lost $382 (-170 bps)."
+    "The usual pattern held: algorithmic traders made $448 (+17 bps on volume) while retail traders lost $700 (-322 bps)."
   ],
-  "headline_quote": "Polymarket traders moved $480 million this week, with the biggest action on \"Will the Democratic Party control the House after the 2026 Midterm elections?\".",
+  "headline_quote": "Polymarket traders moved $568 million this week, with the biggest action on \"Will the Democratic Party control the House after the 2026 Midterm elections?\".",
   "author": "Joshua Della Vedova, University of San Diego",
   "attribution_short": "Della Vedova (2026), Della Vedova Prediction Market Indices",
   "hand_edited": false,

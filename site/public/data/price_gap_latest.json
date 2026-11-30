@@ -1,29 +1,29 @@
 {
   "index_name": "Longshot / Favorite Price Gap",
   "short_name": "PriceGap",
-  "as_of": "2026-11-16",
-  "week": "2026-W47",
+  "as_of": "2026-11-23",
+  "week": "2026-W48",
   "description": "Realized win rate in the longshot band minus the band midpoint (5%). Positive = longshots underpriced; negative = favorite-longshot bias (longshots overpriced).",
-  "value": 0.026660379815427,
-  "ma4w": 0.02868571237197737,
-  "ma13w": 0.02473083878939071,
-  "ma52w": 0.001957039782579693,
-  "z52w": 1.3843757989704522,
+  "value": 0.028409231129761903,
+  "ma4w": 0.02917197658951542,
+  "ma13w": 0.024891164297160907,
+  "ma52w": 0.0029151254458947224,
+  "z52w": 1.4240541981720463,
   "components": {
-    "longshot_winrate": 0.076660379815427,
-    "longshot_fraction": 0.2294503516022576,
+    "longshot_winrate": 0.0784092311297619,
+    "longshot_fraction": 0.2240342940853017,
     "band_midpoint": 0.05
   },
-  "n_trades_week": 4150144,
+  "n_trades_week": 4304649,
   "rolling": {
-    "mean_52w": 0.0019570397825796927,
-    "sd_52w": 0.017844388822181697,
+    "mean_52w": 0.0029151254458947215,
+    "sd_52w": 0.017902482726143417,
     "min_52w": -0.028469552114725204,
     "max_52w": 0.03093082445748059,
     "n_obs_52w": 52
   },
-  "n_weeks_history": 191,
+  "n_weeks_history": 192,
   "notes": "Favorite-side gap (top price bin) is a v1.1 item.",
-  "generated_at": "2026-11-23T06:59:26+00:00",
+  "generated_at": "2026-11-30T07:04:32+00:00",
   "source": "H:\\Research\\10. Prediction\\data\\blockchain\\paper4\\weekly_pwi.csv"
 }

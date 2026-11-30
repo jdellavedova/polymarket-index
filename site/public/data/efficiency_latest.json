@@ -1,29 +1,29 @@
 {
   "index_name": "Market Efficiency Trend",
   "short_name": "Efficiency",
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-23",
   "description": "R-squared of the weekly one-parameter Prelec fit to active retail trades.",
-  "value": 0.9981690533657842,
-  "ma4w": 0.9972690586454639,
-  "ma13w": 0.9955761032611044,
-  "ma52w": 0.9876546007162528,
-  "z52w": 0.7916609155435282,
+  "value": 0.9972937056289098,
+  "ma4w": 0.9973732933186572,
+  "ma13w": 0.9956248086414623,
+  "ma52w": 0.9880569005419397,
+  "z52w": 0.6971218840931078,
   "per_type_r2": {
-    "bot": 0.9992212200432674,
-    "active_retail": 0.9981690533657842,
-    "sophisticated": 0.9913640211489296,
-    "casual": 0.9940245863212708,
-    "one_shot": 0.9910564371941606
+    "bot": 0.99861899236755,
+    "active_retail": 0.9972937056289098,
+    "sophisticated": 0.9838739050586188,
+    "casual": 0.9979654796243296,
+    "one_shot": 0.974326168968836
   },
   "rolling": {
-    "mean_52w": 0.9876546007162528,
-    "sd_52w": 0.01328151035764572,
+    "mean_52w": 0.9880569005419397,
+    "sd_52w": 0.013249914107902683,
     "min_52w": 0.9223031086287968,
     "max_52w": 0.9981690533657842,
     "n_obs_52w": 52
   },
-  "n_weeks_history": 196,
+  "n_weeks_history": 197,
   "first_date": "2023-01-16",
-  "generated_at": "2026-11-23T06:59:26+00:00",
+  "generated_at": "2026-11-30T07:04:32+00:00",
   "source": "H:\\Research\\10. Prediction\\data\\blockchain\\paper4\\weekly_alpha_by_type.csv"
 }

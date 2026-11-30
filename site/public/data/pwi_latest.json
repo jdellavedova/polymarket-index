@@ -3,27 +3,27 @@
   "short_name": "PWI",
   "definition": "Trade-count-weighted non-bot Prelec alpha, weekly",
   "interpretation": "alpha = 1 is rational pricing; alpha below 1 is the classical inverse-S weighting (tails over-weighted); alpha above 1 means tails under-weighted.",
-  "as_of": "2026-11-16",
-  "value": 0.9522720173656266,
-  "ma4w": 0.9869544995152202,
-  "ma13w": 0.9877979961866098,
-  "ma52w": 0.9585842436621679,
-  "z52w": -0.07494808856814536,
+  "as_of": "2026-11-23",
+  "value": 1.0032241982912558,
+  "ma4w": 0.9918315342542229,
+  "ma13w": 0.9890703735155657,
+  "ma52w": 0.9615075754296953,
+  "z52w": 0.5022990508901027,
   "components": {
-    "weighted_mean_cal_error": 0.01435348905306776,
-    "weighted_longshot_fraction": 0.2406523110190107
+    "weighted_mean_cal_error": 0.015158997414994255,
+    "weighted_longshot_fraction": 0.2509863045853007
   },
-  "n_trades_nonbot_week": 355168,
+  "n_trades_nonbot_week": 332301,
   "rolling": {
-    "mean_52w": 0.958584243662168,
-    "sd_52w": 0.08422131127202809,
+    "mean_52w": 0.9615075754296954,
+    "sd_52w": 0.08305136708428253,
     "min_52w": 0.7340680570618812,
     "max_52w": 1.1309778190235777,
     "n_obs_52w": 52
   },
-  "n_weeks_history": 184,
+  "n_weeks_history": 185,
   "first_date": "2023-02-27",
   "bot_exclusion_note": "Bot wallets are excluded (trades_per_day > 50 OR n_trades > 1000) so the index reflects human probability weighting only.",
-  "generated_at": "2026-11-23T06:59:26+00:00",
+  "generated_at": "2026-11-30T07:04:32+00:00",
   "source": "H:\\Research\\10. Prediction\\data\\blockchain\\paper4\\weekly_alpha_by_type.csv"
 }

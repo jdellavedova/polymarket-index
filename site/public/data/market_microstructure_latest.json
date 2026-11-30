@@ -1,6 +1,6 @@
 {
   "as_of_week": "2026-W45",
-  "generated_at": "2026-11-23T06:33:37+00:00",
+  "generated_at": "2026-11-30T06:39:57+00:00",
   "markets": [
     {
       "market_id": "562802",
@@ -8,20 +8,20 @@
       "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
       "category": "Politics",
       "n_trades": 10967,
-      "usd_volume": 8560747.288901994,
+      "usd_volume": 8560747.28890199,
       "bot_share_participation": 0.610285401659524,
       "flagged_wallets_active": 23,
-      "execution_gap_retail_minus_bot": 0.013068359354709595,
-      "avg_price_bot": 0.9438594757537105,
+      "execution_gap_retail_minus_bot": 0.01306835935474651,
+      "avg_price_bot": 0.9438594757536737,
       "avg_price_retail": 0.95692783510842,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "one_shot": 30,
-        "bot": 13386,
-        "sophisticated": 570,
         "active_retail": 1657,
         "casual": 138,
-        "unknown": 6153
+        "unknown": 6153,
+        "sophisticated": 570,
+        "bot": 13386
       }
     },
     {
@@ -30,20 +30,20 @@
       "question": "2026 Balance of Power: R Senate, R House",
       "category": "Politics",
       "n_trades": 4238,
-      "usd_volume": 7570625.938299007,
+      "usd_volume": 7570625.938299002,
       "bot_share_participation": 0.6460594620103822,
       "flagged_wallets_active": 5,
-      "execution_gap_retail_minus_bot": -0.0035400664004364766,
-      "avg_price_bot": 0.9478806098455712,
-      "avg_price_retail": 0.9443405434451346,
+      "execution_gap_retail_minus_bot": -0.003540066400434828,
+      "avg_price_bot": 0.9478806098455697,
+      "avg_price_retail": 0.9443405434451347,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "active_retail": 449,
         "casual": 59,
         "unknown": 2199,
-        "sophisticated": 278,
         "bot": 5476,
-        "one_shot": 15
+        "one_shot": 15,
+        "sophisticated": 278
       }
     },
     {
@@ -52,20 +52,20 @@
       "question": "Will the Republican Party control the House after the 2026 Midterm elections?",
       "category": "Politics",
       "n_trades": 8135,
-      "usd_volume": 5808339.025890999,
+      "usd_volume": 5808339.025891002,
       "bot_share_participation": 0.6735709895513214,
       "flagged_wallets_active": 6,
-      "execution_gap_retail_minus_bot": 0.008324056872583058,
-      "avg_price_bot": 0.9500817929130456,
-      "avg_price_retail": 0.9584058497856286,
+      "execution_gap_retail_minus_bot": 0.008324056872598308,
+      "avg_price_bot": 0.9500817929130302,
+      "avg_price_retail": 0.9584058497856283,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "active_retail": 495,
         "casual": 56,
         "unknown": 4544,
-        "sophisticated": 196,
         "bot": 10959,
-        "one_shot": 20
+        "one_shot": 20,
+        "sophisticated": 196
       }
     },
     {
@@ -74,20 +74,20 @@
       "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
       "category": "Politics",
       "n_trades": 13547,
-      "usd_volume": 4855530.371056003,
+      "usd_volume": 4855530.371055998,
       "bot_share_participation": 0.58666125341404,
       "flagged_wallets_active": 29,
-      "execution_gap_retail_minus_bot": -0.01870768202414484,
-      "avg_price_bot": 0.7794133115520373,
-      "avg_price_retail": 0.7607056295278926,
+      "execution_gap_retail_minus_bot": -0.01870768202414344,
+      "avg_price_bot": 0.7794133115520356,
+      "avg_price_retail": 0.7607056295278921,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "one_shot": 60,
+        "bot": 15895,
+        "sophisticated": 1117,
         "active_retail": 2688,
         "casual": 373,
-        "unknown": 6961,
-        "one_shot": 60,
-        "sophisticated": 1117,
-        "bot": 15895
+        "unknown": 6961
       }
     },
     {
@@ -96,20 +96,20 @@
       "question": "2026 Balance of Power: D Senate, D House",
       "category": "Politics",
       "n_trades": 7650,
-      "usd_volume": 4415630.674070002,
+      "usd_volume": 4415630.674070001,
       "bot_share_participation": 0.5876470588235294,
       "flagged_wallets_active": 15,
-      "execution_gap_retail_minus_bot": -0.021868293946044816,
-      "avg_price_bot": 0.8213561251568456,
-      "avg_price_retail": 0.7994878312108008,
+      "execution_gap_retail_minus_bot": -0.021868293946045163,
+      "avg_price_bot": 0.8213561251568464,
+      "avg_price_retail": 0.7994878312108014,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
-        "sophisticated": 511,
-        "bot": 8991,
         "one_shot": 10,
         "active_retail": 1463,
         "casual": 129,
-        "unknown": 4196
+        "unknown": 4196,
+        "bot": 8991,
+        "sophisticated": 511
       }
     },
     {
@@ -118,20 +118,20 @@
       "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
       "category": "Politics",
       "n_trades": 10100,
-      "usd_volume": 3928536.845860995,
+      "usd_volume": 3928536.845860996,
       "bot_share_participation": 0.6677722772277228,
       "flagged_wallets_active": 9,
-      "execution_gap_retail_minus_bot": -0.03300739417199212,
-      "avg_price_bot": 0.7476318245130656,
-      "avg_price_retail": 0.7146244303410735,
+      "execution_gap_retail_minus_bot": -0.03300739417199372,
+      "avg_price_bot": 0.747631824513067,
+      "avg_price_retail": 0.7146244303410734,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "bot": 13489,
-        "one_shot": 33,
         "active_retail": 1555,
         "casual": 170,
         "unknown": 4240,
-        "sophisticated": 713
+        "sophisticated": 713,
+        "one_shot": 33
       }
     },
     {
@@ -140,20 +140,20 @@
       "question": "Will the Republicans win the Texas Senate race in 2026?",
       "category": "Politics",
       "n_trades": 7116,
-      "usd_volume": 3376384.902581001,
+      "usd_volume": 3376384.902581,
       "bot_share_participation": 0.5942242833052277,
       "flagged_wallets_active": 11,
-      "execution_gap_retail_minus_bot": -0.044966016497110996,
-      "avg_price_bot": 0.8090077427529054,
-      "avg_price_retail": 0.7640417262557945,
+      "execution_gap_retail_minus_bot": -0.04496601649711181,
+      "avg_price_bot": 0.8090077427529059,
+      "avg_price_retail": 0.7640417262557941,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "active_retail": 1227,
         "casual": 160,
         "unknown": 3851,
-        "sophisticated": 522,
         "bot": 8457,
-        "one_shot": 15
+        "one_shot": 15,
+        "sophisticated": 522
       }
     },
     {
@@ -162,20 +162,20 @@
       "question": "Will the Democrats win the Texas Senate race in 2026?",
       "category": "Politics",
       "n_trades": 9822,
-      "usd_volume": 3166902.0231809984,
+      "usd_volume": 3166902.023181,
       "bot_share_participation": 0.6405009163103238,
       "flagged_wallets_active": 14,
-      "execution_gap_retail_minus_bot": -0.049315026782752486,
-      "avg_price_bot": 0.763303363692706,
-      "avg_price_retail": 0.7139883369099534,
+      "execution_gap_retail_minus_bot": -0.04931502678275103,
+      "avg_price_bot": 0.7633033636927055,
+      "avg_price_retail": 0.7139883369099544,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "one_shot": 21,
-        "bot": 12582,
-        "sophisticated": 556,
         "active_retail": 1488,
         "casual": 132,
-        "unknown": 4865
+        "unknown": 4865,
+        "sophisticated": 556,
+        "bot": 12582
       }
     },
     {
@@ -184,20 +184,20 @@
       "question": "Will the Democrats win the Michigan Senate race in 2026?",
       "category": "Politics",
       "n_trades": 8963,
-      "usd_volume": 2285499.1311479993,
+      "usd_volume": 2285499.131147999,
       "bot_share_participation": 0.6057123730893674,
       "flagged_wallets_active": 13,
-      "execution_gap_retail_minus_bot": -0.026904895864564002,
-      "avg_price_bot": 0.7943777067556989,
+      "execution_gap_retail_minus_bot": -0.02690489586456181,
+      "avg_price_bot": 0.794377706755697,
       "avg_price_retail": 0.767472810891135,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "active_retail": 1857,
         "casual": 137,
         "unknown": 4266,
-        "sophisticated": 791,
         "bot": 10858,
-        "one_shot": 17
+        "one_shot": 17,
+        "sophisticated": 791
       }
     },
     {
@@ -206,20 +206,20 @@
       "question": "Will Mary Peltola win the Alaska Senate race in 2026?",
       "category": "Politics",
       "n_trades": 16782,
-      "usd_volume": 2171568.168219998,
+      "usd_volume": 2171568.1682199994,
       "bot_share_participation": 0.5742760100107258,
       "flagged_wallets_active": 11,
-      "execution_gap_retail_minus_bot": 0.014383048050286904,
-      "avg_price_bot": 0.8680049647432774,
-      "avg_price_retail": 0.8823880127935643,
+      "execution_gap_retail_minus_bot": 0.014383048050285048,
+      "avg_price_bot": 0.8680049647432779,
+      "avg_price_retail": 0.8823880127935628,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "sophisticated": 1329,
+        "bot": 19275,
         "active_retail": 3575,
         "casual": 250,
         "unknown": 9110,
-        "one_shot": 25,
-        "bot": 19275
+        "one_shot": 25
       }
     },
     {
@@ -228,20 +228,20 @@
       "question": "Will the U.S. invade Iran before 2027?",
       "category": "Geopolitics",
       "n_trades": 4574,
-      "usd_volume": 1771258.8117319983,
+      "usd_volume": 1771258.8117320032,
       "bot_share_participation": 0.6164188893747267,
       "flagged_wallets_active": 8,
-      "execution_gap_retail_minus_bot": 0.0015900034755082066,
-      "avg_price_bot": 0.8204525241374606,
-      "avg_price_retail": 0.822042527612969,
+      "execution_gap_retail_minus_bot": 0.001590003475507371,
+      "avg_price_bot": 0.8204525241374571,
+      "avg_price_retail": 0.8220425276129646,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "sophisticated": 282,
+        "bot": 5639,
         "active_retail": 1657,
         "casual": 59,
         "unknown": 1501,
-        "one_shot": 10,
-        "bot": 5639
+        "one_shot": 10
       }
     },
     {
@@ -250,20 +250,20 @@
       "question": "Will the Republicans win the Florida governor race in 2026?",
       "category": "Politics",
       "n_trades": 7378,
-      "usd_volume": 1729426.3657179994,
+      "usd_volume": 1729426.3657179985,
       "bot_share_participation": 0.593046896177826,
       "flagged_wallets_active": 5,
-      "execution_gap_retail_minus_bot": 0.04226370398200983,
-      "avg_price_bot": 0.6995787246387295,
-      "avg_price_retail": 0.7418424286207393,
+      "execution_gap_retail_minus_bot": 0.0422637039820111,
+      "avg_price_bot": 0.6995787246387285,
+      "avg_price_retail": 0.7418424286207396,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "sophisticated": 526,
         "one_shot": 4,
+        "bot": 8751,
         "active_retail": 846,
         "casual": 122,
-        "unknown": 4507,
-        "bot": 8751,
-        "sophisticated": 526
+        "unknown": 4507
       }
     },
     {
@@ -272,20 +272,20 @@
       "question": "Will the Republicans win the Mississippi Senate race in 2026?",
       "category": "Politics",
       "n_trades": 18440,
-      "usd_volume": 1702502.994535999,
+      "usd_volume": 1702502.9945360005,
       "bot_share_participation": 0.5761930585683297,
       "flagged_wallets_active": 6,
-      "execution_gap_retail_minus_bot": -0.10955667341765886,
-      "avg_price_bot": 0.8199364155354211,
-      "avg_price_retail": 0.7103797421177621,
+      "execution_gap_retail_minus_bot": -0.10955667341765926,
+      "avg_price_bot": 0.8199364155354218,
+      "avg_price_retail": 0.7103797421177627,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "one_shot": 14,
-        "bot": 21250,
-        "sophisticated": 1129,
         "active_retail": 3312,
         "casual": 408,
-        "unknown": 10767
+        "unknown": 10767,
+        "sophisticated": 1129,
+        "bot": 21250
       }
     },
     {
@@ -294,20 +294,20 @@
       "question": "Will the Republicans win the Michigan Senate race in 2026?",
       "category": "Politics",
       "n_trades": 6916,
-      "usd_volume": 1621006.9040179986,
+      "usd_volume": 1621006.9040179988,
       "bot_share_participation": 0.6112637362637363,
       "flagged_wallets_active": 6,
-      "execution_gap_retail_minus_bot": -0.012830205007055989,
-      "avg_price_bot": 0.8294354340438488,
-      "avg_price_retail": 0.8166052290367927,
+      "execution_gap_retail_minus_bot": -0.012830205007055149,
+      "avg_price_bot": 0.829435434043848,
+      "avg_price_retail": 0.8166052290367929,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "one_shot": 10,
+        "bot": 8455,
+        "sophisticated": 415,
         "active_retail": 1183,
         "casual": 202,
-        "unknown": 3567,
-        "one_shot": 10,
-        "sophisticated": 415,
-        "bot": 8455
+        "unknown": 3567
       }
     },
     {
@@ -316,20 +316,20 @@
       "question": "Will the Republicans win the Texas governor race in 2026?",
       "category": "Politics",
       "n_trades": 9815,
-      "usd_volume": 1606680.383119997,
+      "usd_volume": 1606680.383119998,
       "bot_share_participation": 0.5380030565461029,
       "flagged_wallets_active": 7,
-      "execution_gap_retail_minus_bot": -0.08165521118034859,
-      "avg_price_bot": 0.671077472445479,
-      "avg_price_retail": 0.5894222612651305,
+      "execution_gap_retail_minus_bot": -0.08165521118034844,
+      "avg_price_bot": 0.6710774724454784,
+      "avg_price_retail": 0.5894222612651301,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "one_shot": 7,
+        "bot": 10561,
+        "sophisticated": 577,
         "active_retail": 1242,
         "casual": 154,
-        "unknown": 7089,
-        "one_shot": 7,
-        "sophisticated": 577,
-        "bot": 10561
+        "unknown": 7089
       }
     },
     {
@@ -338,19 +338,19 @@
       "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
       "category": "Geopolitics",
       "n_trades": 8657,
-      "usd_volume": 1466230.528117,
+      "usd_volume": 1466230.5281170006,
       "bot_share_participation": 0.43190481691117016,
       "flagged_wallets_active": 6,
-      "execution_gap_retail_minus_bot": 0.005907091026350686,
-      "avg_price_bot": 0.6197001950754668,
-      "avg_price_retail": 0.6256072861018177,
+      "execution_gap_retail_minus_bot": 0.005907091026350808,
+      "avg_price_bot": 0.6197001950754671,
+      "avg_price_retail": 0.6256072861018179,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
-        "bot": 7478,
         "sophisticated": 699,
         "active_retail": 2097,
         "casual": 262,
         "unknown": 6752,
+        "bot": 7478,
         "one_shot": 26
       }
     },
@@ -360,20 +360,20 @@
       "question": "Will the Democrats win the Mississippi Senate race in 2026?",
       "category": "Politics",
       "n_trades": 17247,
-      "usd_volume": 1421499.4304310004,
+      "usd_volume": 1421499.4304310002,
       "bot_share_participation": 0.5625905954658781,
       "flagged_wallets_active": 7,
-      "execution_gap_retail_minus_bot": -0.058863908099378866,
-      "avg_price_bot": 0.840197139279307,
-      "avg_price_retail": 0.781333231179928,
+      "execution_gap_retail_minus_bot": -0.05886390809937909,
+      "avg_price_bot": 0.8401971392793062,
+      "avg_price_retail": 0.781333231179927,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "sophisticated": 1141,
         "one_shot": 25,
+        "bot": 19406,
         "active_retail": 3239,
         "casual": 703,
-        "unknown": 9980,
-        "bot": 19406,
-        "sophisticated": 1141
+        "unknown": 9980
       }
     },
     {
@@ -382,20 +382,20 @@
       "question": "Will Dan Sullivan win the Alaska Senate race in 2026?",
       "category": "Politics",
       "n_trades": 13271,
-      "usd_volume": 1209724.082423,
+      "usd_volume": 1209724.0824230001,
       "bot_share_participation": 0.6483309471780574,
       "flagged_wallets_active": 5,
-      "execution_gap_retail_minus_bot": 0.021704597585766414,
-      "avg_price_bot": 0.8666180160582473,
-      "avg_price_retail": 0.8883226136440135,
+      "execution_gap_retail_minus_bot": 0.021704597585770244,
+      "avg_price_bot": 0.8666180160582426,
+      "avg_price_retail": 0.8883226136440128,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "one_shot": 1,
+        "bot": 17208,
+        "sophisticated": 853,
         "active_retail": 2100,
         "casual": 117,
-        "unknown": 6263,
-        "one_shot": 1,
-        "sophisticated": 853,
-        "bot": 17208
+        "unknown": 6263
       }
     },
     {
@@ -404,20 +404,20 @@
       "question": "Will the Democrats win the Maine Senate race in 2026?",
       "category": "Politics",
       "n_trades": 6249,
-      "usd_volume": 1106236.50648,
+      "usd_volume": 1106236.5064799995,
       "bot_share_participation": 0.6301808289326292,
       "flagged_wallets_active": 5,
-      "execution_gap_retail_minus_bot": 0.02583104013669196,
-      "avg_price_bot": 0.8514201576520801,
-      "avg_price_retail": 0.877251197788772,
+      "execution_gap_retail_minus_bot": 0.025831040136691887,
+      "avg_price_bot": 0.8514201576520806,
+      "avg_price_retail": 0.8772511977887725,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
-        "sophisticated": 514,
-        "bot": 7876,
         "one_shot": 24,
         "active_retail": 1131,
         "casual": 46,
-        "unknown": 2907
+        "unknown": 2907,
+        "bot": 7876,
+        "sophisticated": 514
       }
     },
     {
@@ -426,19 +426,19 @@
       "question": "Will the Democrats win the Texas governor race in 2026?",
       "category": "Politics",
       "n_trades": 5403,
-      "usd_volume": 1061527.268415,
+      "usd_volume": 1061527.2684150008,
       "bot_share_participation": 0.6536183601702757,
       "flagged_wallets_active": 4,
-      "execution_gap_retail_minus_bot": 0.02703151880231057,
-      "avg_price_bot": 0.729380568571886,
-      "avg_price_retail": 0.7564120873741966,
+      "execution_gap_retail_minus_bot": 0.027031518802312277,
+      "avg_price_bot": 0.7293805685718842,
+      "avg_price_retail": 0.7564120873741965,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "active_retail": 592,
         "casual": 82,
         "unknown": 2791,
-        "sophisticated": 278,
-        "bot": 7063
+        "bot": 7063,
+        "sophisticated": 278
       }
     },
     {
@@ -447,20 +447,20 @@
       "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
       "category": "Geopolitics",
       "n_trades": 9228,
-      "usd_volume": 874374.4887660001,
+      "usd_volume": 874374.4887660006,
       "bot_share_participation": 0.41108582574772434,
       "flagged_wallets_active": 3,
-      "execution_gap_retail_minus_bot": -0.0005410449221256862,
-      "avg_price_bot": 0.5380823581157221,
+      "execution_gap_retail_minus_bot": -0.0005410449221263444,
+      "avg_price_bot": 0.5380823581157229,
       "avg_price_retail": 0.5375413131935965,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
-        "sophisticated": 770,
-        "bot": 7587,
         "one_shot": 30,
         "active_retail": 1933,
         "casual": 298,
-        "unknown": 7838
+        "unknown": 7838,
+        "bot": 7587,
+        "sophisticated": 770
       }
     },
     {
@@ -469,20 +469,20 @@
       "question": "Will the US confirm that aliens exist before 2027?",
       "category": "Other",
       "n_trades": 1842,
-      "usd_volume": 829978.7884480001,
+      "usd_volume": 829978.7884479999,
       "bot_share_participation": 0.494842562432139,
       "flagged_wallets_active": 2,
-      "execution_gap_retail_minus_bot": -0.0017585490003040021,
-      "avg_price_bot": 0.9307246990846673,
-      "avg_price_retail": 0.9289661500843631,
+      "execution_gap_retail_minus_bot": -0.0017585490003036845,
+      "avg_price_bot": 0.9307246990846675,
+      "avg_price_retail": 0.9289661500843638,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
-        "sophisticated": 279,
-        "bot": 1823,
         "one_shot": 4,
         "active_retail": 720,
         "casual": 22,
-        "unknown": 836
+        "unknown": 836,
+        "bot": 1823,
+        "sophisticated": 279
       }
     },
     {
@@ -491,20 +491,20 @@
       "question": "2026 Balance of Power: R Senate, D House",
       "category": "Politics",
       "n_trades": 4002,
-      "usd_volume": 829145.9891700002,
+      "usd_volume": 829145.9891699993,
       "bot_share_participation": 0.620439780109945,
       "flagged_wallets_active": 5,
-      "execution_gap_retail_minus_bot": -0.00892589887637228,
-      "avg_price_bot": 0.6170107864180465,
-      "avg_price_retail": 0.6080848875416742,
+      "execution_gap_retail_minus_bot": -0.008925898876373016,
+      "avg_price_bot": 0.6170107864180469,
+      "avg_price_retail": 0.6080848875416738,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
-        "sophisticated": 128,
-        "bot": 4966,
         "one_shot": 4,
         "active_retail": 455,
         "casual": 50,
-        "unknown": 2401
+        "unknown": 2401,
+        "bot": 4966,
+        "sophisticated": 128
       }
     },
     {
@@ -513,20 +513,20 @@
       "question": "Will the Democrats win the South Carolina Senate race in 2026?",
       "category": "Politics",
       "n_trades": 5412,
-      "usd_volume": 807469.5610210001,
+      "usd_volume": 807469.5610210004,
       "bot_share_participation": 0.5875831485587583,
       "flagged_wallets_active": 6,
-      "execution_gap_retail_minus_bot": -0.12067602416728818,
-      "avg_price_bot": 0.8053304053778536,
+      "execution_gap_retail_minus_bot": -0.1206760241672878,
+      "avg_price_bot": 0.8053304053778534,
       "avg_price_retail": 0.6846543812105655,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "one_shot": 2,
+        "bot": 6360,
+        "sophisticated": 303,
         "active_retail": 719,
         "casual": 32,
-        "unknown": 3408,
-        "one_shot": 2,
-        "sophisticated": 303,
-        "bot": 6360
+        "unknown": 3408
       }
     },
     {
@@ -535,20 +535,20 @@
       "question": "Will the Democrats win the Ohio Senate race in 2026?",
       "category": "Politics",
       "n_trades": 2802,
-      "usd_volume": 762191.1053809997,
+      "usd_volume": 762191.1053810001,
       "bot_share_participation": 0.6438258386866524,
       "flagged_wallets_active": 3,
       "execution_gap_retail_minus_bot": -0.027342214966630366,
-      "avg_price_bot": 0.8668104077428423,
-      "avg_price_retail": 0.839468192776212,
+      "avg_price_bot": 0.8668104077428422,
+      "avg_price_retail": 0.8394681927762119,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "one_shot": 2,
-        "bot": 3608,
-        "sophisticated": 231,
         "active_retail": 229,
         "casual": 25,
-        "unknown": 1509
+        "unknown": 1509,
+        "sophisticated": 231,
+        "bot": 3608
       }
     },
     {
@@ -557,20 +557,20 @@
       "question": "Will the Democrats win the Florida governor race in 2026?",
       "category": "Politics",
       "n_trades": 6516,
-      "usd_volume": 685148.3433950006,
+      "usd_volume": 685148.3433950004,
       "bot_share_participation": 0.6351289134438306,
       "flagged_wallets_active": 1,
-      "execution_gap_retail_minus_bot": -0.0131516302748415,
-      "avg_price_bot": 0.6129513493161223,
-      "avg_price_retail": 0.5997997190412808,
+      "execution_gap_retail_minus_bot": -0.013151630274841121,
+      "avg_price_bot": 0.612951349316122,
+      "avg_price_retail": 0.599799719041281,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
+        "sophisticated": 399,
         "one_shot": 4,
+        "bot": 8277,
         "active_retail": 525,
         "casual": 90,
-        "unknown": 3737,
-        "bot": 8277,
-        "sophisticated": 399
+        "unknown": 3737
       }
     },
     {
@@ -579,20 +579,20 @@
       "question": "Will the Iranian regime fall before 2027?",
       "category": "Other",
       "n_trades": 2167,
-      "usd_volume": 641125.0864289994,
+      "usd_volume": 641125.0864290001,
       "bot_share_participation": 0.44485463774803874,
       "flagged_wallets_active": 3,
-      "execution_gap_retail_minus_bot": 0.0022089227409729517,
+      "execution_gap_retail_minus_bot": 0.0022089227409721746,
       "avg_price_bot": 0.9616048015419142,
-      "avg_price_retail": 0.9638137242828874,
+      "avg_price_retail": 0.9638137242828863,
       "n_tokens_compared": 1,
       "n_participations_by_type": {
         "active_retail": 361,
         "casual": 16,
         "unknown": 1727,
-        "sophisticated": 301,
         "bot": 1928,
-        "one_shot": 1
+        "one_shot": 1,
+        "sophisticated": 301
       }
     },
     {
@@ -601,20 +601,20 @@
       "question": "Will the Republicans win the Maine Senate race in 2026?",
       "category": "Politics",
       "n_trades": 4553,
-      "usd_volume": 630354.9768220002,
+      "usd_volume": 630354.9768220003,
       "bot_share_participation": 0.602789369646387,
       "flagged_wallets_active": 4,
-      "execution_gap_retail_minus_bot": 0.044443142606334134,
-      "avg_price_bot": 0.78917151480274,
-      "avg_price_retail": 0.8336146574090741,
+      "execution_gap_retail_minus_bot": 0.04444314260633261,
+      "avg_price_bot": 0.7891715148027414,
+      "avg_price_retail": 0.833614657409074,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "sophisticated": 272,
+        "bot": 5489,
         "active_retail": 820,
         "casual": 29,
         "unknown": 2493,
-        "one_shot": 3,
-        "bot": 5489
+        "one_shot": 3
       }
     },
     {
@@ -623,20 +623,20 @@
       "question": "Trump out as President before 2027?",
       "category": "Politics",
       "n_trades": 4978,
-      "usd_volume": 630342.5374120005,
+      "usd_volume": 630342.5374120004,
       "bot_share_participation": 0.4249698674166332,
       "flagged_wallets_active": 6,
-      "execution_gap_retail_minus_bot": -0.0016077529995797036,
-      "avg_price_bot": 0.9475996701210455,
-      "avg_price_retail": 0.9459919171214657,
+      "execution_gap_retail_minus_bot": -0.001607752999572715,
+      "avg_price_bot": 0.9475996701210387,
+      "avg_price_retail": 0.9459919171214661,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "one_shot": 8,
-        "bot": 4231,
-        "sophisticated": 1175,
-        "casual": 42,
         "active_retail": 1400,
-        "unknown": 3100
+        "casual": 42,
+        "unknown": 3100,
+        "sophisticated": 1175,
+        "bot": 4231
       }
     },
     {
@@ -645,20 +645,20 @@
       "question": "Will the Republicans win the Nebraska Senate race in 2026?",
       "category": "Politics",
       "n_trades": 5891,
-      "usd_volume": 555051.1733229998,
+      "usd_volume": 555051.1733230003,
       "bot_share_participation": 0.6096588015617043,
       "flagged_wallets_active": 3,
-      "execution_gap_retail_minus_bot": 0.008601478952817985,
+      "execution_gap_retail_minus_bot": 0.008601478952817983,
       "avg_price_bot": 0.7267494657241983,
-      "avg_price_retail": 0.7353509446770164,
+      "avg_price_retail": 0.7353509446770163,
       "n_tokens_compared": 2,
       "n_participations_by_type": {
         "bot": 7183,
-        "one_shot": 2,
         "active_retail": 746,
         "casual": 105,
         "unknown": 3388,
-        "sophisticated": 358
+        "sophisticated": 358,
+        "one_shot": 2
       }
     }
   ],
