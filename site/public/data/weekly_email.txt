@@ -1,7 +1,7 @@
 DV-PMI WEEKLY DIGEST / Week of 2026-11-23
 ============================================================
 
-Polymarket traders moved $568 million this week, with the biggest action on "Will the Democratic Party control the House after the 2026 Midterm elections?".
+Polymarket traders moved $568 million this week across 14.5 million individual trades.
 
 ------------------------------------------------------------
 THIS WEEK VS LAST
@@ -25,28 +25,28 @@ THE STORY
 ------------------------------------------------------------
 Traders moved $568 million through Polymarket in the week of 2026-11-23, across 14.5 million individual trades. Algorithmic wallets accounted for 47% of weekly counterparty events (both maker and taker sides counted); everyone else split the remaining 53%.
 
-The most-traded market was "Will the Democratic Party control the House after the 2026 Midterm elections?", pulling in $9 million of volume. Politics dominated the week's attention.
+The most-traded market was "Will Satoshi move any Bitcoin in 2026?", pulling in $7 million of volume. Politics dominated the week's attention.
 
-The usual pattern held: algorithmic traders made $448 (+17 bps on volume) while retail traders lost $700 (-322 bps).
+Both sides made money this week. Bots collected $3K (+107 bps); retail collected $30 (+13 bps).
 
 ------------------------------------------------------------
 MOST-TRADED MARKETS THIS WEEK
 ------------------------------------------------------------
-  1. $9M  Will the Democratic Party control the House after the 2026 Midterm elections? [Politics]
-  2. $8M  2026 Balance of Power: R Senate, R House [Politics]
-  3. $6M  Will the Republican Party control the House after the 2026 Midterm elections? [Politics]
-  4. $5M  Will the Democratic Party control the Senate after the 2026 Midterm elections? [Politics]
-  5. $4M  2026 Balance of Power: D Senate, D House [Politics]
+  1. $7M  Will Satoshi move any Bitcoin in 2026? [Crypto]
+  2. $1M  Will Gadi Eizenkot be the next Prime Minister of Israel? [Geopolitics]
+  3. $1M  Will Benjamin Netanyahu be the next Prime Minister of Israel? [Geopolitics]
+  4. $1M  Will Bitcoin dip to $45,000 by December 31, 2026? [Crypto]
+  5. $701K  Will the U.S. invade Iran before 2027? [Geopolitics]
 
 ------------------------------------------------------------
 WHO MADE MONEY (resolved trades only)
 ------------------------------------------------------------
-  Active Retail         -$700   (-322 bps on volume)
-  Bot                    $448   (+17 bps on volume)
-  Casual                 $235   (+1095 bps on volume)
-  One-Shot                -$6   (-348 bps on volume)
-  Sophisticated         -$734   (-775 bps on volume)
-  unclassified           $756   (+28 bps on volume)
+  Active Retail           $30   (+13 bps on volume)
+  Bot                     $3K   (+107 bps on volume)
+  Casual                  $13   (+65 bps on volume)
+  One-Shot               -$94   (-3849 bps on volume)
+  Sophisticated           -$6   (-14 bps on volume)
+  unclassified           -$3K   (-109 bps on volume)
 
 ------------------------------------------------------------
 SURVEILLANCE
@@ -63,4 +63,4 @@ Downloads + DOI: https://jdellavedova.com/data
 Methodology:     https://jdellavedova.com/methodology
 
 To unsubscribe, reply with UNSUBSCRIBE.
--- Joshua Della Vedova, University of San Diego (2026-11-30T07:05:05+00:00)
+-- Joshua Della Vedova, University of San Diego (2026-12-07T06:43:27+00:00)

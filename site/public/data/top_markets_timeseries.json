@@ -1,190 +1,5 @@
 [
   {
-    "week": "2026-W34",
-    "top": [
-      {
-        "rank": 1,
-        "market_id": "704475",
-        "question": "Will James Fishback be the Republican nominee for Florida Governor?",
-        "usd_volume": 3172070.3783710003
-      },
-      {
-        "rank": 2,
-        "market_id": "704474",
-        "question": "Will Byron Donalds be the Republican nominee for Florida Governor?",
-        "usd_volume": 705331.4115120001
-      },
-      {
-        "rank": 3,
-        "market_id": "601825",
-        "question": "Will Renan Santos win the 2026 Brazilian presidential election?",
-        "usd_volume": 532605.7576329998
-      },
-      {
-        "rank": 4,
-        "market_id": "1130012",
-        "question": "Will United Russia (ER) gain the most seats in the next Russian parliamentary election?",
-        "usd_volume": 457407.388788
-      },
-      {
-        "rank": 5,
-        "market_id": "665374",
-        "question": "Will the U.S. invade Iran before 2027?",
-        "usd_volume": 438555.67889000016
-      },
-      {
-        "rank": 6,
-        "market_id": "701553",
-        "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
-        "usd_volume": 383139.308982
-      },
-      {
-        "rank": 7,
-        "market_id": "701554",
-        "question": "Will Ethereum dip to $800 by December 31, 2026?",
-        "usd_volume": 380471.882152
-      },
-      {
-        "rank": 8,
-        "market_id": "677366",
-        "question": "Will Russia capture Kostyantynivka by December 31, 2026?",
-        "usd_volume": 365802.9771410002
-      },
-      {
-        "rank": 9,
-        "market_id": "559651",
-        "question": "Xi Jinping out before 2027?",
-        "usd_volume": 350894.2440980001
-      },
-      {
-        "rank": 10,
-        "market_id": "560317",
-        "question": "Putin out as President of Russia by end of 2026?",
-        "usd_volume": 323723.597874
-      },
-      {
-        "rank": 11,
-        "market_id": "1163699",
-        "question": "Clarity Act signed into law in 2026?",
-        "usd_volume": 316813.6723979999
-      },
-      {
-        "rank": 12,
-        "market_id": "701502",
-        "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-        "usd_volume": 270559.7998499999
-      },
-      {
-        "rank": 13,
-        "market_id": "601819",
-        "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
-        "usd_volume": 253980.1512320001
-      },
-      {
-        "rank": 14,
-        "market_id": "701501",
-        "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-        "usd_volume": 238074.940657
-      },
-      {
-        "rank": 15,
-        "market_id": "567621",
-        "question": "Will China invade Taiwan by end of 2026?",
-        "usd_volume": 232396.591837
-      },
-      {
-        "rank": 16,
-        "market_id": "666861",
-        "question": "Trump out as President before 2027?",
-        "usd_volume": 227039.57449899983
-      },
-      {
-        "rank": 17,
-        "market_id": "561243",
-        "question": "Will Donald Trump win the 2028 US Presidential Election?",
-        "usd_volume": 205128.98957299988
-      },
-      {
-        "rank": 18,
-        "market_id": "601826",
-        "question": "Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?",
-        "usd_volume": 193057.9897099999
-      },
-      {
-        "rank": 19,
-        "market_id": "703257",
-        "question": "Will the US confirm that aliens exist before 2027?",
-        "usd_volume": 187856.42111600004
-      },
-      {
-        "rank": 20,
-        "market_id": "701494",
-        "question": "Will Bitcoin reach $120,000 by December 31, 2026?",
-        "usd_volume": 180871.81880300003
-      },
-      {
-        "rank": 21,
-        "market_id": "908713",
-        "question": "Fed rate hike in 2026?",
-        "usd_volume": 175499.81805099998
-      },
-      {
-        "rank": 22,
-        "market_id": "701552",
-        "question": "Will Ethereum dip to $1,500 by December 31, 2026?",
-        "usd_volume": 170672.15926399996
-      },
-      {
-        "rank": 23,
-        "market_id": "1090496",
-        "question": "NATO x Russia military clash by December 31, 2026?",
-        "usd_volume": 160654.865771
-      },
-      {
-        "rank": 24,
-        "market_id": "1088472",
-        "question": "Will Carlos Alcaraz win the 2026 Men's US Open?",
-        "usd_volume": 160096.818629
-      },
-      {
-        "rank": 25,
-        "market_id": "701496",
-        "question": "Will Bitcoin reach $100,000 by December 31, 2026?",
-        "usd_volume": 154439.708559
-      },
-      {
-        "rank": 26,
-        "market_id": "559653",
-        "question": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
-        "usd_volume": 150408.84461200002
-      },
-      {
-        "rank": 27,
-        "market_id": "682705",
-        "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-        "usd_volume": 140266.7762260001
-      },
-      {
-        "rank": 28,
-        "market_id": "637910",
-        "question": "Will Mitch McConnell step down from the Senate before his term ends?",
-        "usd_volume": 129635.48224199998
-      },
-      {
-        "rank": 29,
-        "market_id": "608547",
-        "question": "Will Harry Kane win the 2026 Ballon d'Or?",
-        "usd_volume": 127102.996682
-      },
-      {
-        "rank": 30,
-        "market_id": "562802",
-        "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 122965.93497499995
-      }
-    ]
-  },
-  {
     "week": "2026-W35",
     "top": [
       {
@@ -1301,19 +1116,19 @@
         "rank": 1,
         "market_id": "601826",
         "question": "Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?",
-        "usd_volume": 2313281.003927001
+        "usd_volume": 2313281.003927
       },
       {
         "rank": 2,
         "market_id": "601819",
         "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
-        "usd_volume": 1876997.0229180008
+        "usd_volume": 1876997.0229180022
       },
       {
         "rank": 3,
         "market_id": "637002",
         "question": "Will Donald Trump win the Nobel Peace Prize in 2026?",
-        "usd_volume": 1408627.9902110007
+        "usd_volume": 1408627.990211001
       },
       {
         "rank": 4,
@@ -1337,43 +1152,43 @@
         "rank": 7,
         "market_id": "562802",
         "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 859365.3874690006
+        "usd_volume": 859365.3874690004
       },
       {
         "rank": 8,
         "market_id": "562831",
         "question": "2026 Balance of Power: R Senate, R House",
-        "usd_volume": 804060.4650380008
+        "usd_volume": 804060.4650379984
       },
       {
         "rank": 9,
         "market_id": "682705",
         "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-        "usd_volume": 557583.2168259997
+        "usd_volume": 557583.2168259986
       },
       {
         "rank": 10,
         "market_id": "560317",
         "question": "Putin out as President of Russia by end of 2026?",
-        "usd_volume": 460425.139875
+        "usd_volume": 460425.1398749999
       },
       {
         "rank": 11,
         "market_id": "679022",
         "question": "Will David Lisnard win the 2027 French presidential election?",
-        "usd_volume": 444052.0270379998
+        "usd_volume": 444052.02703800006
       },
       {
         "rank": 12,
         "market_id": "630964",
         "question": "Will the Republicans win the Texas Senate race in 2026?",
-        "usd_volume": 418430.71770799987
+        "usd_volume": 418430.7177080001
       },
       {
         "rank": 13,
         "market_id": "562830",
         "question": "2026 Balance of Power: R Senate, D House",
-        "usd_volume": 405443.661482
+        "usd_volume": 405443.6614820001
       },
       {
         "rank": 14,
@@ -1385,13 +1200,13 @@
         "rank": 15,
         "market_id": "562828",
         "question": "2026 Balance of Power: D Senate, D House",
-        "usd_volume": 298815.280523
+        "usd_volume": 298815.28052300005
       },
       {
         "rank": 16,
         "market_id": "630963",
         "question": "Will the Democrats win the Texas Senate race in 2026?",
-        "usd_volume": 277741.56886299996
+        "usd_volume": 277741.56886299985
       },
       {
         "rank": 17,
@@ -1403,73 +1218,73 @@
         "rank": 18,
         "market_id": "559651",
         "question": "Xi Jinping out before 2027?",
-        "usd_volume": 255503.7353770001
+        "usd_volume": 255503.73537700006
       },
       {
         "rank": 19,
         "market_id": "608547",
         "question": "Will Harry Kane win the 2026 Ballon d'Or?",
-        "usd_volume": 246226.65647600003
+        "usd_volume": 246226.656476
       },
       {
         "rank": 20,
         "market_id": "679018",
         "question": "Will Marine Le Pen win the 2027 French presidential election?",
-        "usd_volume": 214332.85079999993
+        "usd_volume": 214332.8507999999
       },
       {
         "rank": 21,
         "market_id": "567621",
         "question": "Will China invade Taiwan by end of 2026?",
-        "usd_volume": 196792.6674189999
+        "usd_volume": 196792.66741900018
       },
       {
         "rank": 22,
         "market_id": "608545",
         "question": "Will Lamine Yamal win the 2026 Ballon d'Or?",
-        "usd_volume": 194030.66719400018
+        "usd_volume": 194030.66719399992
       },
       {
         "rank": 23,
         "market_id": "1163699",
         "question": "Clarity Act signed into law in 2026?",
-        "usd_volume": 187540.43359499998
+        "usd_volume": 187540.433595
       },
       {
         "rank": 24,
         "market_id": "561229",
         "question": "Will JD Vance win the 2028 US Presidential Election?",
-        "usd_volume": 174421.2502560001
+        "usd_volume": 174421.250256
       },
       {
         "rank": 25,
         "market_id": "562793",
         "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 154154.57311599975
+        "usd_volume": 154154.57311599946
       },
       {
         "rank": 26,
         "market_id": "562794",
         "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 139452.49652299998
+        "usd_volume": 139452.49652299995
       },
       {
         "rank": 27,
         "market_id": "608540",
         "question": "Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?",
-        "usd_volume": 126048.67768799995
+        "usd_volume": 126048.67768799997
       },
       {
         "rank": 28,
         "market_id": "637009",
         "question": "Will the International Court of Justice win the Nobel Peace Prize in 2026?",
-        "usd_volume": 121240.41759400006
+        "usd_volume": 121240.41759400009
       },
       {
         "rank": 29,
         "market_id": "701502",
         "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-        "usd_volume": 120223.81099300002
+        "usd_volume": 120223.810993
       },
       {
         "rank": 30,
@@ -1486,37 +1301,37 @@
         "rank": 1,
         "market_id": "601826",
         "question": "Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?",
-        "usd_volume": 1719493.1820190002
+        "usd_volume": 1719493.1820190009
       },
       {
         "rank": 2,
         "market_id": "601819",
         "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
-        "usd_volume": 1701666.901773
+        "usd_volume": 1701666.9017729994
       },
       {
         "rank": 3,
         "market_id": "682705",
         "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-        "usd_volume": 869139.2429019997
+        "usd_volume": 869139.242902
       },
       {
         "rank": 4,
         "market_id": "703257",
         "question": "Will the US confirm that aliens exist before 2027?",
-        "usd_volume": 853456.482196
+        "usd_volume": 853456.4821960002
       },
       {
         "rank": 5,
         "market_id": "665374",
         "question": "Will the U.S. invade Iran before 2027?",
-        "usd_volume": 786054.5704609999
+        "usd_volume": 786054.570461
       },
       {
         "rank": 6,
         "market_id": "562802",
         "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 680538.9911040002
+        "usd_volume": 680538.9911040001
       },
       {
         "rank": 7,
@@ -1528,73 +1343,73 @@
         "rank": 8,
         "market_id": "560317",
         "question": "Putin out as President of Russia by end of 2026?",
-        "usd_volume": 374761.332905
+        "usd_volume": 374761.33290499996
       },
       {
         "rank": 9,
         "market_id": "663583",
         "question": "Will the Iranian regime fall before 2027?",
-        "usd_volume": 328794.9441810002
+        "usd_volume": 328794.944181
       },
       {
         "rank": 10,
         "market_id": "562828",
         "question": "2026 Balance of Power: D Senate, D House",
-        "usd_volume": 260187.85236599995
+        "usd_volume": 260187.85236599998
       },
       {
         "rank": 11,
         "market_id": "559651",
         "question": "Xi Jinping out before 2027?",
-        "usd_volume": 257410.976927
+        "usd_volume": 257410.97692700004
       },
       {
         "rank": 12,
         "market_id": "630964",
         "question": "Will the Republicans win the Texas Senate race in 2026?",
-        "usd_volume": 254636.53502799998
+        "usd_volume": 254636.535028
       },
       {
         "rank": 13,
         "market_id": "608547",
         "question": "Will Harry Kane win the 2026 Ballon d'Or?",
-        "usd_volume": 251170.16549700004
+        "usd_volume": 251170.16549700013
       },
       {
         "rank": 14,
         "market_id": "562831",
         "question": "2026 Balance of Power: R Senate, R House",
-        "usd_volume": 249697.75738299981
+        "usd_volume": 249697.75738299996
       },
       {
         "rank": 15,
         "market_id": "679018",
         "question": "Will Marine Le Pen win the 2027 French presidential election?",
-        "usd_volume": 249029.217858
+        "usd_volume": 249029.21785799996
       },
       {
         "rank": 16,
         "market_id": "567621",
         "question": "Will China invade Taiwan by end of 2026?",
-        "usd_volume": 238297.2022429995
+        "usd_volume": 238297.20224299963
       },
       {
         "rank": 17,
         "market_id": "1090496",
         "question": "NATO x Russia military clash by December 31, 2026?",
-        "usd_volume": 226892.64316299997
+        "usd_volume": 226892.6431629999
       },
       {
         "rank": 18,
         "market_id": "1235572",
         "question": "Will the Los Angeles Dodgers win the 2026 World Series?",
-        "usd_volume": 221388.17512899995
+        "usd_volume": 221388.17512899992
       },
       {
         "rank": 19,
         "market_id": "562794",
         "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 211713.27929599996
+        "usd_volume": 211713.279296
       },
       {
         "rank": 20,
@@ -1612,55 +1427,55 @@
         "rank": 22,
         "market_id": "682708",
         "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-        "usd_volume": 172011.37282899997
+        "usd_volume": 172011.3728289998
       },
       {
         "rank": 23,
         "market_id": "608540",
         "question": "Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?",
-        "usd_volume": 168809.875025
+        "usd_volume": 168809.87502500002
       },
       {
         "rank": 24,
         "market_id": "562793",
         "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 163627.84075200002
+        "usd_volume": 163627.84075199996
       },
       {
         "rank": 25,
         "market_id": "679022",
         "question": "Will David Lisnard win the 2027 French presidential election?",
-        "usd_volume": 163256.00437500005
+        "usd_volume": 163256.004375
       },
       {
         "rank": 26,
         "market_id": "666861",
         "question": "Trump out as President before 2027?",
-        "usd_volume": 155845.80197099998
+        "usd_volume": 155845.801971
       },
       {
         "rank": 27,
         "market_id": "1235552",
         "question": "Will the Cleveland Guardians win the 2026 World Series?",
-        "usd_volume": 147619.22795999993
+        "usd_volume": 147619.22796000002
       },
       {
         "rank": 28,
         "market_id": "562830",
         "question": "2026 Balance of Power: R Senate, D House",
-        "usd_volume": 105655.024827
+        "usd_volume": 105655.02482700002
       },
       {
         "rank": 29,
         "market_id": "682706",
         "question": "Will Naftali Bennett be the next Prime Minister of Israel?",
-        "usd_volume": 105150.46394899998
+        "usd_volume": 105150.46394899997
       },
       {
         "rank": 30,
         "market_id": "1235568",
         "question": "Will the Milwaukee Brewers win the 2026 World Series?",
-        "usd_volume": 98968.40012500001
+        "usd_volume": 98968.400125
       }
     ]
   },
@@ -1671,19 +1486,19 @@
         "rank": 1,
         "market_id": "601826",
         "question": "Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?",
-        "usd_volume": 14254273.763220945
+        "usd_volume": 14254273.763221024
       },
       {
         "rank": 2,
         "market_id": "601819",
         "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
-        "usd_volume": 9113965.564133016
+        "usd_volume": 9113965.564132992
       },
       {
         "rank": 3,
         "market_id": "562831",
         "question": "2026 Balance of Power: R Senate, R House",
-        "usd_volume": 3080461.871652
+        "usd_volume": 3080461.871651998
       },
       {
         "rank": 4,
@@ -1695,25 +1510,25 @@
         "rank": 5,
         "market_id": "562803",
         "question": "Will the Republican Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 1439935.616768999
+        "usd_volume": 1439935.6167690016
       },
       {
         "rank": 6,
         "market_id": "562802",
         "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 1308969.5748880003
+        "usd_volume": 1308969.574888
       },
       {
         "rank": 7,
         "market_id": "562828",
         "question": "2026 Balance of Power: D Senate, D House",
-        "usd_volume": 1266732.7550490003
+        "usd_volume": 1266732.7550489998
       },
       {
         "rank": 8,
         "market_id": "608540",
         "question": "Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?",
-        "usd_volume": 1187579.152672
+        "usd_volume": 1187579.1526720002
       },
       {
         "rank": 9,
@@ -1725,67 +1540,67 @@
         "rank": 10,
         "market_id": "630964",
         "question": "Will the Republicans win the Texas Senate race in 2026?",
-        "usd_volume": 892515.5295509995
+        "usd_volume": 892515.5295509998
       },
       {
         "rank": 11,
         "market_id": "562793",
         "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 759113.8182630005
+        "usd_volume": 759113.8182630007
       },
       {
         "rank": 12,
         "market_id": "562830",
         "question": "2026 Balance of Power: R Senate, D House",
-        "usd_volume": 749059.035938
+        "usd_volume": 749059.0359379998
       },
       {
         "rank": 13,
         "market_id": "608545",
         "question": "Will Lamine Yamal win the 2026 Ballon d'Or?",
-        "usd_volume": 695773.5205390003
+        "usd_volume": 695773.5205389999
       },
       {
         "rank": 14,
         "market_id": "665374",
         "question": "Will the U.S. invade Iran before 2027?",
-        "usd_volume": 529846.7505180003
+        "usd_volume": 529846.750518
       },
       {
         "rank": 15,
         "market_id": "630963",
         "question": "Will the Democrats win the Texas Senate race in 2026?",
-        "usd_volume": 475583.31899600005
+        "usd_volume": 475583.3189960001
       },
       {
         "rank": 16,
         "market_id": "562794",
         "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 446957.66154300026
+        "usd_volume": 446957.66154300014
       },
       {
         "rank": 17,
         "market_id": "560317",
         "question": "Putin out as President of Russia by end of 2026?",
-        "usd_volume": 404637.725673
+        "usd_volume": 404637.7256729999
       },
       {
         "rank": 18,
         "market_id": "666861",
         "question": "Trump out as President before 2027?",
-        "usd_volume": 363500.20777899993
+        "usd_volume": 363500.207779
       },
       {
         "rank": 19,
         "market_id": "665464",
         "question": "Kim Jong Un out as Supreme Leader of North Korea before 2027?",
-        "usd_volume": 363081.69319400005
+        "usd_volume": 363081.693194
       },
       {
         "rank": 20,
         "market_id": "663583",
         "question": "Will the Iranian regime fall before 2027?",
-        "usd_volume": 345897.91310099995
+        "usd_volume": 345897.913101
       },
       {
         "rank": 21,
@@ -1797,31 +1612,31 @@
         "rank": 22,
         "market_id": "567621",
         "question": "Will China invade Taiwan by end of 2026?",
-        "usd_volume": 320219.55306800007
+        "usd_volume": 320219.55306799995
       },
       {
         "rank": 23,
         "market_id": "559651",
         "question": "Xi Jinping out before 2027?",
-        "usd_volume": 316639.6363460001
+        "usd_volume": 316639.636346
       },
       {
         "rank": 24,
         "market_id": "1163699",
         "question": "Clarity Act signed into law in 2026?",
-        "usd_volume": 266932.63914799993
+        "usd_volume": 266932.639148
       },
       {
         "rank": 25,
         "market_id": "1090496",
         "question": "NATO x Russia military clash by December 31, 2026?",
-        "usd_volume": 252739.37965000008
+        "usd_volume": 252739.37964999996
       },
       {
         "rank": 26,
         "market_id": "628940",
         "question": "Will Steve Hilton win the California Governor Election in 2026?",
-        "usd_volume": 244280.29976900003
+        "usd_volume": 244280.299769
       },
       {
         "rank": 27,
@@ -1833,13 +1648,13 @@
         "rank": 28,
         "market_id": "682708",
         "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-        "usd_volume": 230130.00338799963
+        "usd_volume": 230130.00338799955
       },
       {
         "rank": 29,
         "market_id": "630805",
         "question": "Will the Democrats win the Michigan Senate race in 2026?",
-        "usd_volume": 207164.13229199994
+        "usd_volume": 207164.13229199997
       },
       {
         "rank": 30,
@@ -1856,7 +1671,7 @@
         "rank": 1,
         "market_id": "682705",
         "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-        "usd_volume": 11367106.169383986
+        "usd_volume": 11367106.169384
       },
       {
         "rank": 2,
@@ -1868,25 +1683,25 @@
         "rank": 3,
         "market_id": "608547",
         "question": "Will Harry Kane win the 2026 Ballon d'Or?",
-        "usd_volume": 4611109.2448020065
+        "usd_volume": 4611109.244802003
       },
       {
         "rank": 4,
         "market_id": "562802",
         "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 4015266.607542006
+        "usd_volume": 4015266.607542024
       },
       {
         "rank": 5,
         "market_id": "562803",
         "question": "Will the Republican Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 2836573.896332014
+        "usd_volume": 2836573.896331999
       },
       {
         "rank": 6,
         "market_id": "608540",
         "question": "Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?",
-        "usd_volume": 2640773.8267450016
+        "usd_volume": 2640773.8267449997
       },
       {
         "rank": 7,
@@ -1898,67 +1713,67 @@
         "rank": 8,
         "market_id": "562831",
         "question": "2026 Balance of Power: R Senate, R House",
-        "usd_volume": 2278134.059893002
+        "usd_volume": 2278134.0598930083
       },
       {
         "rank": 9,
         "market_id": "562828",
         "question": "2026 Balance of Power: D Senate, D House",
-        "usd_volume": 2277816.938610997
+        "usd_volume": 2277816.938611004
       },
       {
         "rank": 10,
         "market_id": "682708",
         "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-        "usd_volume": 1994606.3398039995
+        "usd_volume": 1994606.3398040016
       },
       {
         "rank": 11,
         "market_id": "562794",
         "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 1600396.2743370004
+        "usd_volume": 1600396.2743369995
       },
       {
         "rank": 12,
         "market_id": "630964",
         "question": "Will the Republicans win the Texas Senate race in 2026?",
-        "usd_volume": 1539492.0267939994
+        "usd_volume": 1539492.0267940005
       },
       {
         "rank": 13,
         "market_id": "608545",
         "question": "Will Lamine Yamal win the 2026 Ballon d'Or?",
-        "usd_volume": 1478293.7056799994
+        "usd_volume": 1478293.7056800001
       },
       {
         "rank": 14,
         "market_id": "562793",
         "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 1169074.3720169999
+        "usd_volume": 1169074.3720170003
       },
       {
         "rank": 15,
         "market_id": "663583",
         "question": "Will the Iranian regime fall before 2027?",
-        "usd_volume": 810294.9586220001
+        "usd_volume": 810294.9586220002
       },
       {
         "rank": 16,
         "market_id": "630963",
         "question": "Will the Democrats win the Texas Senate race in 2026?",
-        "usd_volume": 802874.0987119994
+        "usd_volume": 802874.0987119995
       },
       {
         "rank": 17,
         "market_id": "559651",
         "question": "Xi Jinping out before 2027?",
-        "usd_volume": 800859.1422000004
+        "usd_volume": 800859.1421999998
       },
       {
         "rank": 18,
         "market_id": "630805",
         "question": "Will the Democrats win the Michigan Senate race in 2026?",
-        "usd_volume": 787501.0541469998
+        "usd_volume": 787501.0541469996
       },
       {
         "rank": 19,
@@ -1970,19 +1785,19 @@
         "rank": 20,
         "market_id": "1194643",
         "question": "Will Iliana Iotova win the next Bulgarian presidential election?",
-        "usd_volume": 677945.2639789997
+        "usd_volume": 677945.2639789999
       },
       {
         "rank": 21,
         "market_id": "628940",
         "question": "Will Steve Hilton win the California Governor Election in 2026?",
-        "usd_volume": 644923.2990409997
+        "usd_volume": 644923.2990409991
       },
       {
         "rank": 22,
         "market_id": "562830",
         "question": "2026 Balance of Power: R Senate, D House",
-        "usd_volume": 626480.9470000004
+        "usd_volume": 626480.9469999996
       },
       {
         "rank": 23,
@@ -1994,43 +1809,43 @@
         "rank": 24,
         "market_id": "628941",
         "question": "Will Xavier Becerra win the California Governor Election in 2026?",
-        "usd_volume": 509348.8103699997
+        "usd_volume": 509348.81036999985
       },
       {
         "rank": 25,
         "market_id": "1235568",
         "question": "Will the Milwaukee Brewers win the 2026 World Series?",
-        "usd_volume": 495615.19075000024
+        "usd_volume": 495615.1907499999
       },
       {
         "rank": 26,
         "market_id": "665374",
         "question": "Will the U.S. invade Iran before 2027?",
-        "usd_volume": 480843.1338370002
+        "usd_volume": 480843.1338369999
       },
       {
         "rank": 27,
         "market_id": "898412",
         "question": "Will Kimi Antonelli be the 2026 F1 Drivers' Champion?",
-        "usd_volume": 437921.08891
+        "usd_volume": 437921.08890999993
       },
       {
         "rank": 28,
         "market_id": "682706",
         "question": "Will Naftali Bennett be the next Prime Minister of Israel?",
-        "usd_volume": 394616.805922
+        "usd_volume": 394616.805922001
       },
       {
         "rank": 29,
         "market_id": "629691",
         "question": "Will the Republicans win the Texas governor race in 2026?",
-        "usd_volume": 384328.10355699994
+        "usd_volume": 384328.103557
       },
       {
         "rank": 30,
         "market_id": "679022",
         "question": "Will David Lisnard win the 2027 French presidential election?",
-        "usd_volume": 382469.06345499976
+        "usd_volume": 382469.06345499953
       }
     ]
   },
@@ -2041,37 +1856,37 @@
         "rank": 1,
         "market_id": "562802",
         "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 8560747.28890199
+        "usd_volume": 8560747.288902005
       },
       {
         "rank": 2,
         "market_id": "562831",
         "question": "2026 Balance of Power: R Senate, R House",
-        "usd_volume": 7570625.938299002
+        "usd_volume": 7570625.938299006
       },
       {
         "rank": 3,
         "market_id": "562803",
         "question": "Will the Republican Party control the House after the 2026 Midterm elections?",
-        "usd_volume": 5808339.025891002
+        "usd_volume": 5808339.025891001
       },
       {
         "rank": 4,
         "market_id": "562793",
         "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 4855530.371055998
+        "usd_volume": 4855530.371055999
       },
       {
         "rank": 5,
         "market_id": "562828",
         "question": "2026 Balance of Power: D Senate, D House",
-        "usd_volume": 4415630.674070001
+        "usd_volume": 4415630.67407
       },
       {
         "rank": 6,
         "market_id": "562794",
         "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
-        "usd_volume": 3928536.845860996
+        "usd_volume": 3928536.8458610037
       },
       {
         "rank": 7,
@@ -2083,37 +1898,37 @@
         "rank": 8,
         "market_id": "630963",
         "question": "Will the Democrats win the Texas Senate race in 2026?",
-        "usd_volume": 3166902.023181
+        "usd_volume": 3166902.0231810003
       },
       {
         "rank": 9,
         "market_id": "630805",
         "question": "Will the Democrats win the Michigan Senate race in 2026?",
-        "usd_volume": 2285499.131147999
+        "usd_volume": 2285499.131148
       },
       {
         "rank": 10,
         "market_id": "634976",
         "question": "Will Mary Peltola win the Alaska Senate race in 2026?",
-        "usd_volume": 2171568.1682199994
+        "usd_volume": 2171568.1682199985
       },
       {
         "rank": 11,
         "market_id": "665374",
         "question": "Will the U.S. invade Iran before 2027?",
-        "usd_volume": 1771258.8117320032
+        "usd_volume": 1771258.8117320014
       },
       {
         "rank": 12,
         "market_id": "629325",
         "question": "Will the Republicans win the Florida governor race in 2026?",
-        "usd_volume": 1729426.3657179985
+        "usd_volume": 1729426.3657179996
       },
       {
         "rank": 13,
         "market_id": "631018",
         "question": "Will the Republicans win the Mississippi Senate race in 2026?",
-        "usd_volume": 1702502.9945360005
+        "usd_volume": 1702502.994535996
       },
       {
         "rank": 14,
@@ -2125,25 +1940,25 @@
         "rank": 15,
         "market_id": "629691",
         "question": "Will the Republicans win the Texas governor race in 2026?",
-        "usd_volume": 1606680.383119998
+        "usd_volume": 1606680.3831199973
       },
       {
         "rank": 16,
         "market_id": "682705",
         "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-        "usd_volume": 1466230.5281170006
+        "usd_volume": 1466230.528117
       },
       {
         "rank": 17,
         "market_id": "631017",
         "question": "Will the Democrats win the Mississippi Senate race in 2026?",
-        "usd_volume": 1421499.4304310002
+        "usd_volume": 1421499.4304309997
       },
       {
         "rank": 18,
         "market_id": "634974",
         "question": "Will Dan Sullivan win the Alaska Senate race in 2026?",
-        "usd_volume": 1209724.0824230001
+        "usd_volume": 1209724.0824229994
       },
       {
         "rank": 19,
@@ -2155,67 +1970,252 @@
         "rank": 20,
         "market_id": "629690",
         "question": "Will the Democrats win the Texas governor race in 2026?",
-        "usd_volume": 1061527.2684150008
+        "usd_volume": 1061527.2684150005
       },
       {
         "rank": 21,
         "market_id": "682708",
         "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-        "usd_volume": 874374.4887660006
+        "usd_volume": 874374.4887660004
       },
       {
         "rank": 22,
         "market_id": "703257",
         "question": "Will the US confirm that aliens exist before 2027?",
-        "usd_volume": 829978.7884479999
+        "usd_volume": 829978.7884480001
       },
       {
         "rank": 23,
         "market_id": "562830",
         "question": "2026 Balance of Power: R Senate, D House",
-        "usd_volume": 829145.9891699993
+        "usd_volume": 829145.9891700002
       },
       {
         "rank": 24,
         "market_id": "630924",
         "question": "Will the Democrats win the South Carolina Senate race in 2026?",
-        "usd_volume": 807469.5610210004
+        "usd_volume": 807469.5610210003
       },
       {
         "rank": 25,
         "market_id": "631057",
         "question": "Will the Democrats win the Ohio Senate race in 2026?",
-        "usd_volume": 762191.1053810001
+        "usd_volume": 762191.105381
       },
       {
         "rank": 26,
         "market_id": "629324",
         "question": "Will the Democrats win the Florida governor race in 2026?",
-        "usd_volume": 685148.3433950004
+        "usd_volume": 685148.3433950007
       },
       {
         "rank": 27,
         "market_id": "663583",
         "question": "Will the Iranian regime fall before 2027?",
-        "usd_volume": 641125.0864290001
+        "usd_volume": 641125.0864289996
       },
       {
         "rank": 28,
         "market_id": "630773",
         "question": "Will the Republicans win the Maine Senate race in 2026?",
-        "usd_volume": 630354.9768220003
+        "usd_volume": 630354.9768220005
       },
       {
         "rank": 29,
         "market_id": "666861",
         "question": "Trump out as President before 2027?",
-        "usd_volume": 630342.5374120004
+        "usd_volume": 630342.5374120005
       },
       {
         "rank": 30,
         "market_id": "634892",
         "question": "Will the Republicans win the Nebraska Senate race in 2026?",
-        "usd_volume": 555051.1733230003
+        "usd_volume": 555051.1733229998
+      }
+    ]
+  },
+  {
+    "week": "2026-W49",
+    "top": [
+      {
+        "rank": 1,
+        "market_id": "1144471",
+        "question": "Will Satoshi move any Bitcoin in 2026?",
+        "usd_volume": 6651791.512044999
+      },
+      {
+        "rank": 2,
+        "market_id": "682708",
+        "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+        "usd_volume": 1377814.830482
+      },
+      {
+        "rank": 3,
+        "market_id": "682705",
+        "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+        "usd_volume": 1234956.3005390007
+      },
+      {
+        "rank": 4,
+        "market_id": "701502",
+        "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+        "usd_volume": 1183470.8131149895
+      },
+      {
+        "rank": 5,
+        "market_id": "665374",
+        "question": "Will the U.S. invade Iran before 2027?",
+        "usd_volume": 701246.588796
+      },
+      {
+        "rank": 6,
+        "market_id": "701503",
+        "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+        "usd_volume": 689032.5761839992
+      },
+      {
+        "rank": 7,
+        "market_id": "701501",
+        "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+        "usd_volume": 635804.9135499835
+      },
+      {
+        "rank": 8,
+        "market_id": "703257",
+        "question": "Will the US confirm that aliens exist before 2027?",
+        "usd_volume": 590298.51775
+      },
+      {
+        "rank": 9,
+        "market_id": "567621",
+        "question": "Will China invade Taiwan by end of 2026?",
+        "usd_volume": 549054.0144770001
+      },
+      {
+        "rank": 10,
+        "market_id": "679022",
+        "question": "Will David Lisnard win the 2027 French presidential election?",
+        "usd_volume": 435263.974841
+      },
+      {
+        "rank": 11,
+        "market_id": "678416",
+        "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+        "usd_volume": 427014.0377400002
+      },
+      {
+        "rank": 12,
+        "market_id": "701504",
+        "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+        "usd_volume": 374406.43424500024
+      },
+      {
+        "rank": 13,
+        "market_id": "678414",
+        "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+        "usd_volume": 324504.43502200017
+      },
+      {
+        "rank": 14,
+        "market_id": "559651",
+        "question": "Xi Jinping out before 2027?",
+        "usd_volume": 318556.22826600005
+      },
+      {
+        "rank": 15,
+        "market_id": "679018",
+        "question": "Will Marine Le Pen win the 2027 French presidential election?",
+        "usd_volume": 301602.87727400026
+      },
+      {
+        "rank": 16,
+        "market_id": "663583",
+        "question": "Will the Iranian regime fall before 2027?",
+        "usd_volume": 254321.1067110001
+      },
+      {
+        "rank": 17,
+        "market_id": "666861",
+        "question": "Trump out as President before 2027?",
+        "usd_volume": 241911.369933
+      },
+      {
+        "rank": 18,
+        "market_id": "1163699",
+        "question": "Clarity Act signed into law in 2026?",
+        "usd_volume": 234437.116507
+      },
+      {
+        "rank": 19,
+        "market_id": "560317",
+        "question": "Putin out as President of Russia by end of 2026?",
+        "usd_volume": 226615.371393
+      },
+      {
+        "rank": 20,
+        "market_id": "1057916",
+        "question": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+        "usd_volume": 206570.03619000007
+      },
+      {
+        "rank": 21,
+        "market_id": "703258",
+        "question": "Will Jesus Christ return before 2027?",
+        "usd_volume": 201299.66574500006
+      },
+      {
+        "rank": 22,
+        "market_id": "701496",
+        "question": "Will Bitcoin reach $100,000 by December 31, 2026?",
+        "usd_volume": 192767.29072299998
+      },
+      {
+        "rank": 23,
+        "market_id": "1105744",
+        "question": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+        "usd_volume": 147579.941531
+      },
+      {
+        "rank": 24,
+        "market_id": "1090496",
+        "question": "NATO x Russia military clash by December 31, 2026?",
+        "usd_volume": 139253.987802
+      },
+      {
+        "rank": 25,
+        "market_id": "679028",
+        "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+        "usd_volume": 130737.92682
+      },
+      {
+        "rank": 26,
+        "market_id": "701553",
+        "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+        "usd_volume": 128898.15474499995
+      },
+      {
+        "rank": 27,
+        "market_id": "682710",
+        "question": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
+        "usd_volume": 125135.3519840001
+      },
+      {
+        "rank": 28,
+        "market_id": "616902",
+        "question": "Will no Fed rate cuts happen in 2026?",
+        "usd_volume": 116805.770585
+      },
+      {
+        "rank": 29,
+        "market_id": "701552",
+        "question": "Will Ethereum dip to $1,500 by December 31, 2026?",
+        "usd_volume": 112890.52502000003
+      },
+      {
+        "rank": 30,
+        "market_id": "691340",
+        "question": "AI Industry Downturn by December 31, 2026?",
+        "usd_volume": 104521.17296099999
       }
     ]
   }

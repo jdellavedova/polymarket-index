@@ -3,7 +3,7 @@
   "short_name": "Activity",
   "as_of": "2026-11-23",
   "week": "2026-W48",
-  "total_usd_volume": 567889162.3246783,
+  "total_usd_volume": 567889162.3244679,
   "total_trades": 14490608,
   "total_participations": 28981216,
   "active_wallets": 102098,
@@ -17,11 +17,11 @@
     "one_shot": 27835
   },
   "by_type_volume": {
-    "bot": 578107029.6821226,
-    "active_retail": 47071281.589287005,
+    "bot": 578107029.6821227,
+    "active_retail": 47071281.58928704,
     "sophisticated": 19395733.851994,
-    "casual": 7439660.240278999,
-    "one_shot": 664465.704084
+    "casual": 7439660.240279,
+    "one_shot": 664465.7040839997
   },
   "by_type_share": {
     "bot": 0.4703302649550661,
@@ -30,14 +30,14 @@
     "casual": 0.005713493871340665,
     "one_shot": 0.0009604496926560983
   },
-  "volume_ma4w": 563807230.1869336,
-  "volume_ma13w": 554362227.9592338,
-  "volume_z52w": -0.6099546606310678,
+  "volume_ma4w": 563807230.1869125,
+  "volume_ma13w": 554362227.9592296,
+  "volume_z52w": -0.6099546606320483,
   "new_wallets_ma4w": 0.0,
   "new_wallets_ma13w": 0.0,
   "rolling_volume": {
-    "mean_52w": 697779615.4485099,
-    "sd_52w": 212950997.02893493,
+    "mean_52w": 697779615.4485091,
+    "sd_52w": 212950997.02893558,
     "min_52w": 455053718.0446558,
     "max_52w": 1263360900.3576396,
     "n_obs_52w": 52
@@ -51,6 +51,6 @@
   },
   "n_weeks_history": 207,
   "methodology": "Every Polymarket match has a maker (limit order) and a taker (market order). Per-type shares count each match twice, once for the maker's type and once for the taker's type \u2014 an honest participation measure. `total_trades` is the match count (single-count), so total_participations = 2 * total_trades by construction. new_wallets is the count of wallets whose first-ever trade fell in the week. flagged_active_this_week is the count of Paper 2-flagged wallets that participated. Settled weeks are computed once and kept; each refresh recomputes the trailing 4 weeks.",
-  "generated_at": "2026-11-30T06:39:24+00:00",
+  "generated_at": "2026-12-07T06:19:29+00:00",
   "source": "read_parquet('H:/Research/10. Prediction/data/blockchain/trades_parquet/**/*.parquet', hive_partitioning=1)"
 }

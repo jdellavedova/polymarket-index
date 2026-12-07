@@ -1,1120 +1,1378 @@
 {
-  "as_of_week": "2026-W45",
-  "generated_at": "2026-11-30T07:05:00+00:00",
+  "as_of_week": "2026-W49",
+  "generated_at": "2026-12-07T06:43:23+00:00",
   "markets": [
     {
-      "market_id": "562802",
-      "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-      "yes_price": 1.0,
+      "market_id": "1144471",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "yes_price": 0.0425,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        1.0,
-        0.0
+        0.0425,
+        0.9575
       ],
-      "yes_token_id": "83247781037352156539108067944461291821683755894607244160607042790356561625563",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 37373961.506353006,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:34+00:00",
-      "yes_book": {},
-      "rank": 1,
-      "category": "Politics",
-      "weekly_volume_usd": 8560747.28890199,
-      "weekly_trades": 10967,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "562831",
-      "question": "2026 Balance of Power: R Senate, R House",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "103704141773947678931823410030956181918562062788486034785782641603149828893320",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 26226833.333175,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:36+00:00",
-      "yes_book": {},
-      "rank": 2,
-      "category": "Politics",
-      "weekly_volume_usd": 7570625.938299002,
-      "weekly_trades": 4238,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "562803",
-      "question": "Will the Republican Party control the House after the 2026 Midterm elections?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "65139230827417363158752884968303867495725894165574887635816574090175320800482",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 25928654.211806003,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:36+00:00",
-      "yes_book": {},
-      "rank": 3,
-      "category": "Politics",
-      "weekly_volume_usd": 5808339.025891002,
-      "weekly_trades": 8135,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "562793",
-      "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "113287701564209339913693347405685749986285999146352375265161592243948562084773",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 17129861.088641003,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:37+00:00",
-      "yes_book": {},
-      "rank": 4,
-      "category": "Politics",
-      "weekly_volume_usd": 4855530.371055998,
-      "weekly_trades": 13547,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "562828",
-      "question": "2026 Balance of Power: D Senate, D House",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "34722410608062854697106861099776685947172185964394483545370684749662285977831",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 20264994.643411,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:38+00:00",
-      "yes_book": {},
-      "rank": 5,
-      "category": "Politics",
-      "weekly_volume_usd": 4415630.674070001,
-      "weekly_trades": 7650,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "562794",
-      "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "51939490109676186832507970701169130490548061087912630009168726706475001411420",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 14333086.447598998,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:39+00:00",
-      "yes_book": {},
-      "rank": 6,
-      "category": "Politics",
-      "weekly_volume_usd": 3928536.845860996,
-      "weekly_trades": 10100,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "630964",
-      "question": "Will the Republicans win the Texas Senate race in 2026?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "21265207456609426291246075480390336499088453711419597084147957999650569091884",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 11750291.667504,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:40+00:00",
-      "yes_book": {},
-      "rank": 7,
-      "category": "Politics",
-      "weekly_volume_usd": 3376384.902581,
-      "weekly_trades": 7116,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "630963",
-      "question": "Will the Democrats win the Texas Senate race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "15290572385458522370285732869432740297199321382471116558439914335588167718663",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 10065616.121968,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:41+00:00",
-      "yes_book": {},
-      "rank": 8,
-      "category": "Politics",
-      "weekly_volume_usd": 3166902.023181,
-      "weekly_trades": 9822,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "630805",
-      "question": "Will the Democrats win the Michigan Senate race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "71772627544132140586824126381855151743830987860593343955509593715269534710061",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 7920536.942460999,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:42+00:00",
-      "yes_book": {},
-      "rank": 9,
-      "category": "Politics",
-      "weekly_volume_usd": 2285499.131147999,
-      "weekly_trades": 8963,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "634976",
-      "question": "Will Mary Peltola win the Alaska Senate race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "72139607190315861034411702195742538105117960260100800877125381826122747504258",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 6319556.536276001,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:42+00:00",
-      "yes_book": {},
-      "rank": 10,
-      "category": "Politics",
-      "weekly_volume_usd": 2171568.1682199994,
-      "weekly_trades": 16782,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "665374",
-      "question": "Will the U.S. invade Iran before 2027?",
-      "yes_price": 0.039,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.039,
-        0.961
-      ],
-      "yes_token_id": "55115078421062885512539156303747803058407616201213034911037320915726138659123",
+      "yes_token_id": "112007327373263623178671509828927834172092799802464528122988153704237637965568",
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 81985093.727522,
-      "volume_24hr": 57097.18359600001,
+      "volume_total_num": 20354970.723516002,
+      "volume_24hr": 2301792.3669310003,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-30T07:04:43+00:00",
+      "fetched_at": "2026-12-07T06:43:01+00:00",
       "yes_book": {
-        "n_bid_levels": 38,
-        "n_ask_levels": 122,
+        "n_bid_levels": 41,
+        "n_ask_levels": 127,
         "top5_bids": [
           {
-            "price": 0.038,
-            "size": 19.99,
-            "dollars": 0.75962
-          },
-          {
-            "price": 0.037,
-            "size": 43.55,
-            "dollars": 1.6113499999999998
-          },
-          {
-            "price": 0.036,
-            "size": 164.12,
-            "dollars": 5.90832
-          },
-          {
-            "price": 0.035,
-            "size": 407.32,
-            "dollars": 14.256200000000002
-          },
-          {
-            "price": 0.034,
-            "size": 295.29,
-            "dollars": 10.039860000000001
-          }
-        ],
-        "top5_asks": [
-          {
-            "price": 0.04,
-            "size": 2788.18,
-            "dollars": 111.5272
-          },
-          {
-            "price": 0.041,
-            "size": 205.0,
-            "dollars": 8.405000000000001
-          },
-          {
-            "price": 0.042,
-            "size": 2534.73,
-            "dollars": 106.45866000000001
+            "price": 0.044,
+            "size": 44.13,
+            "dollars": 1.94172
           },
           {
             "price": 0.043,
-            "size": 905.0,
-            "dollars": 38.915
+            "size": 555.84,
+            "dollars": 23.90112
           },
           {
-            "price": 0.044,
-            "size": 1943.77,
-            "dollars": 85.52588
-          }
-        ],
-        "top_bid_price": 0.038,
-        "top_bid_dollars": 0.75962,
-        "top_ask_price": 0.04,
-        "top_ask_dollars": 111.5272,
-        "mid": 0.039,
-        "spread_cents": 0.20000000000000018,
-        "spread_bps": 512.8205128205133,
-        "depth_5pct_bid_dollars": 0.75962,
-        "depth_5pct_ask_dollars": 111.5272
-      },
-      "rank": 11,
-      "category": "Geopolitics",
-      "weekly_volume_usd": 1771258.8117320032,
-      "weekly_trades": 4574,
-      "yes_price_7d_ago": 0.055,
-      "yes_price_change_pp": -1.6
-    },
-    {
-      "market_id": "629325",
-      "question": "Will the Republicans win the Florida governor race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "107409796822153809778143872196236532785178617102787858261374110829112218839748",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 4017484.689736,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:44+00:00",
-      "yes_book": {},
-      "rank": 12,
-      "category": "Politics",
-      "weekly_volume_usd": 1729426.3657179985,
-      "weekly_trades": 7378,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "631018",
-      "question": "Will the Republicans win the Mississippi Senate race in 2026?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "36589074670521348842786325911391532620430247097981345860356484520500173888573",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 3638936.226246,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:45+00:00",
-      "yes_book": {},
-      "rank": 13,
-      "category": "Politics",
-      "weekly_volume_usd": 1702502.9945360005,
-      "weekly_trades": 18440,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "630806",
-      "question": "Will the Republicans win the Michigan Senate race in 2026?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "1046980875306043125128331871114794349002409233139736033870402475326170083426",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 5797374.327056,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:46+00:00",
-      "yes_book": {},
-      "rank": 14,
-      "category": "Politics",
-      "weekly_volume_usd": 1621006.9040179988,
-      "weekly_trades": 6916,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "629691",
-      "question": "Will the Republicans win the Texas governor race in 2026?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "54743173400191373818547682740700297683169841200363505623023527116388816282328",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 4858080.791722,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:47+00:00",
-      "yes_book": {},
-      "rank": 15,
-      "category": "Politics",
-      "weekly_volume_usd": 1606680.383119998,
-      "weekly_trades": 9815,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "682705",
-      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-      "yes_price": 0.0815,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0815,
-        0.9185
-      ],
-      "yes_token_id": "20006732765674855733524007935991362439352594042415161039767275461950712817548",
-      "end_date": "2026-10-28T03:59:00Z",
-      "active": true,
-      "closed": false,
-      "volume_total_num": 37034333.393154,
-      "volume_24hr": 153688.500076,
-      "end_date_iso": "2026-10-28",
-      "fetched_at": "2026-11-30T07:04:47+00:00",
-      "yes_book": {
-        "n_bid_levels": 43,
-        "n_ask_levels": 166,
-        "top5_bids": [
-          {
-            "price": 0.078,
-            "size": 587.94,
-            "dollars": 45.859320000000004
+            "price": 0.039,
+            "size": 93.0,
+            "dollars": 3.627
           },
           {
-            "price": 0.075,
-            "size": 364.62,
-            "dollars": 27.3465
+            "price": 0.038,
+            "size": 347.77,
+            "dollars": 13.215259999999999
           },
           {
-            "price": 0.074,
-            "size": 578.65,
-            "dollars": 42.8201
-          },
-          {
-            "price": 0.073,
-            "size": 451.0,
-            "dollars": 32.922999999999995
-          },
-          {
-            "price": 0.072,
-            "size": 200.0,
-            "dollars": 14.399999999999999
+            "price": 0.037,
+            "size": 4013.62,
+            "dollars": 148.50394
           }
         ],
         "top5_asks": [
           {
-            "price": 0.085,
-            "size": 201.23,
-            "dollars": 17.10455
+            "price": 0.045,
+            "size": 5116.77,
+            "dollars": 230.25465
           },
           {
-            "price": 0.086,
-            "size": 12026.0,
-            "dollars": 1034.2359999999999
+            "price": 0.046,
+            "size": 100.0,
+            "dollars": 4.6
           },
           {
-            "price": 0.088,
-            "size": 5691.85,
-            "dollars": 500.8828
+            "price": 0.047,
+            "size": 10016.57,
+            "dollars": 470.77879
           },
           {
-            "price": 0.089,
-            "size": 14521.0,
-            "dollars": 1292.369
+            "price": 0.048,
+            "size": 2534.26,
+            "dollars": 121.64448000000002
           },
           {
-            "price": 0.09,
-            "size": 5400.0,
-            "dollars": 486.0
+            "price": 0.049,
+            "size": 2926.02,
+            "dollars": 143.37498
           }
         ],
-        "top_bid_price": 0.078,
-        "top_bid_dollars": 45.859320000000004,
-        "top_ask_price": 0.085,
-        "top_ask_dollars": 17.10455,
-        "mid": 0.0815,
-        "spread_cents": 0.7000000000000006,
-        "spread_bps": 858.8957055214731,
-        "depth_5pct_bid_dollars": 45.859320000000004,
-        "depth_5pct_ask_dollars": 17.10455
+        "top_bid_price": 0.044,
+        "top_bid_dollars": 1.94172,
+        "top_ask_price": 0.045,
+        "top_ask_dollars": 230.25465,
+        "mid": 0.0445,
+        "spread_cents": 0.10000000000000009,
+        "spread_bps": 224.71910112359572,
+        "depth_5pct_bid_dollars": 25.84284,
+        "depth_5pct_ask_dollars": 234.85465
       },
-      "rank": 16,
-      "category": "Geopolitics",
-      "weekly_volume_usd": 1466230.5281170006,
-      "weekly_trades": 8657,
-      "yes_price_7d_ago": 0.277,
-      "yes_price_change_pp": -19.55
-    },
-    {
-      "market_id": "631017",
-      "question": "Will the Democrats win the Mississippi Senate race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "77001639760095266374534198365421436593389036687975321536722226607654949914567",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 3045542.9098750004,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:48+00:00",
-      "yes_book": {},
-      "rank": 17,
-      "category": "Politics",
-      "weekly_volume_usd": 1421499.4304310002,
-      "weekly_trades": 17247,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "634974",
-      "question": "Will Dan Sullivan win the Alaska Senate race in 2026?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "2618138322856109565904469085316346602627882727483900432328802655317079880335",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 3768002.71852,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:49+00:00",
-      "yes_book": {},
-      "rank": 18,
-      "category": "Politics",
-      "weekly_volume_usd": 1209724.0824230001,
-      "weekly_trades": 13271,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "630772",
-      "question": "Will the Democrats win the Maine Senate race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "7589880081658059374445882095611024032084645048848237404312287942463647821549",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 3504982.214,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:50+00:00",
-      "yes_book": {},
-      "rank": 19,
-      "category": "Politics",
-      "weekly_volume_usd": 1106236.5064799995,
-      "weekly_trades": 6249,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "629690",
-      "question": "Will the Democrats win the Texas governor race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "48232987449750988261789196083999659380058157021032932634331257492238853387252",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 2554863.266967,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:51+00:00",
-      "yes_book": {},
-      "rank": 20,
-      "category": "Politics",
-      "weekly_volume_usd": 1061527.2684150008,
-      "weekly_trades": 5403,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
+      "rank": 1,
+      "category": "Crypto",
+      "weekly_volume_usd": 6651791.512044999,
+      "weekly_trades": 30067,
+      "yes_price_7d_ago": 0.0465,
+      "yes_price_change_pp": -0.3999999999999997
     },
     {
       "market_id": "682708",
       "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "yes_price": 0.8935,
+      "yes_price": 0.925,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.8935,
-        0.1065
+        0.925,
+        0.075
       ],
       "yes_token_id": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
       "end_date": "2026-10-28T03:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 11725972.426011998,
-      "volume_24hr": 81842.351795,
+      "volume_total_num": 14058535.901776997,
+      "volume_24hr": 244453.41753000004,
       "end_date_iso": "2026-10-28",
-      "fetched_at": "2026-11-30T07:04:52+00:00",
+      "fetched_at": "2026-12-07T06:43:02+00:00",
       "yes_book": {
-        "n_bid_levels": 111,
-        "n_ask_levels": 61,
+        "n_bid_levels": 112,
+        "n_ask_levels": 54,
         "top5_bids": [
           {
-            "price": 0.892,
-            "size": 334.0,
-            "dollars": 297.928
+            "price": 0.924,
+            "size": 37.49,
+            "dollars": 34.64076
           },
           {
-            "price": 0.891,
-            "size": 600.0,
-            "dollars": 534.6
+            "price": 0.923,
+            "size": 20.0,
+            "dollars": 18.46
           },
           {
-            "price": 0.89,
-            "size": 3570.12,
-            "dollars": 3177.4067999999997
+            "price": 0.922,
+            "size": 1401.1,
+            "dollars": 1291.8142
           },
           {
-            "price": 0.889,
-            "size": 2449.72,
-            "dollars": 2177.8010799999997
+            "price": 0.921,
+            "size": 1808.19,
+            "dollars": 1665.34299
           },
           {
-            "price": 0.888,
-            "size": 400.0,
-            "dollars": 355.2
+            "price": 0.92,
+            "size": 2622.0,
+            "dollars": 2412.2400000000002
           }
         ],
         "top5_asks": [
           {
-            "price": 0.895,
-            "size": 31.49,
-            "dollars": 28.18355
+            "price": 0.926,
+            "size": 659.28,
+            "dollars": 610.49328
           },
           {
-            "price": 0.896,
-            "size": 404.07,
-            "dollars": 362.04672
+            "price": 0.927,
+            "size": 211.0,
+            "dollars": 195.597
           },
           {
-            "price": 0.897,
-            "size": 201.0,
-            "dollars": 180.297
+            "price": 0.928,
+            "size": 892.74,
+            "dollars": 828.4627200000001
           },
           {
-            "price": 0.898,
-            "size": 1461.99,
-            "dollars": 1312.8670200000001
+            "price": 0.929,
+            "size": 1285.0,
+            "dollars": 1193.765
           },
           {
-            "price": 0.899,
-            "size": 1010.0,
-            "dollars": 907.99
+            "price": 0.93,
+            "size": 690.39,
+            "dollars": 642.0627000000001
           }
         ],
-        "top_bid_price": 0.892,
-        "top_bid_dollars": 297.928,
-        "top_ask_price": 0.895,
-        "top_ask_dollars": 28.18355,
-        "mid": 0.8935,
-        "spread_cents": 0.30000000000000027,
-        "spread_bps": 33.575825405707924,
-        "depth_5pct_bid_dollars": 41274.20012,
-        "depth_5pct_ask_dollars": 65312.5743
+        "top_bid_price": 0.924,
+        "top_bid_dollars": 34.64076,
+        "top_ask_price": 0.926,
+        "top_ask_dollars": 610.49328,
+        "mid": 0.925,
+        "spread_cents": 0.20000000000000018,
+        "spread_bps": 21.62162162162164,
+        "depth_5pct_bid_dollars": 43118.09755,
+        "depth_5pct_ask_dollars": 164419.83155
       },
-      "rank": 21,
+      "rank": 2,
       "category": "Geopolitics",
-      "weekly_volume_usd": 874374.4887660006,
-      "weekly_trades": 9228,
-      "yes_price_7d_ago": 0.5735,
-      "yes_price_change_pp": 31.999999999999996
+      "weekly_volume_usd": 1377814.830482,
+      "weekly_trades": 14396,
+      "yes_price_7d_ago": 0.8935,
+      "yes_price_change_pp": 3.1500000000000083
     },
     {
-      "market_id": "703257",
-      "question": "Will the US confirm that aliens exist before 2027?",
-      "yes_price": 0.0135,
+      "market_id": "682705",
+      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "yes_price": 0.0575,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.0135,
-        0.9865
+        0.0575,
+        0.9425
+      ],
+      "yes_token_id": "20006732765674855733524007935991362439352594042415161039767275461950712817548",
+      "end_date": "2026-10-28T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 39570743.02852601,
+      "volume_24hr": 756646.4706230001,
+      "end_date_iso": "2026-10-28",
+      "fetched_at": "2026-12-07T06:43:02+00:00",
+      "yes_book": {
+        "n_bid_levels": 42,
+        "n_ask_levels": 155,
+        "top5_bids": [
+          {
+            "price": 0.057,
+            "size": 961.51,
+            "dollars": 54.80607
+          },
+          {
+            "price": 0.056,
+            "size": 2854.21,
+            "dollars": 159.83576
+          },
+          {
+            "price": 0.055,
+            "size": 6.0,
+            "dollars": 0.33
+          },
+          {
+            "price": 0.054,
+            "size": 905.0,
+            "dollars": 48.87
+          },
+          {
+            "price": 0.053,
+            "size": 678.78,
+            "dollars": 35.975339999999996
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.058,
+            "size": 543.2,
+            "dollars": 31.505600000000005
+          },
+          {
+            "price": 0.059,
+            "size": 1277.05,
+            "dollars": 75.34594999999999
+          },
+          {
+            "price": 0.06,
+            "size": 2222.0,
+            "dollars": 133.32
+          },
+          {
+            "price": 0.062,
+            "size": 3748.0,
+            "dollars": 232.376
+          },
+          {
+            "price": 0.063,
+            "size": 863.28,
+            "dollars": 54.38664
+          }
+        ],
+        "top_bid_price": 0.057,
+        "top_bid_dollars": 54.80607,
+        "top_ask_price": 0.058,
+        "top_ask_dollars": 31.505600000000005,
+        "mid": 0.0575,
+        "spread_cents": 0.10000000000000009,
+        "spread_bps": 173.91304347826102,
+        "depth_5pct_bid_dollars": 214.97182999999998,
+        "depth_5pct_ask_dollars": 240.17155
+      },
+      "rank": 3,
+      "category": "Geopolitics",
+      "weekly_volume_usd": 1234956.3005390007,
+      "weekly_trades": 12239,
+      "yes_price_7d_ago": 0.0815,
+      "yes_price_change_pp": -2.4
+    },
+    {
+      "market_id": "701502",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "yes_price": 1.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        1.0,
+        0.0
+      ],
+      "yes_token_id": "9894510651052373088408067031031513212801618531203062911959630395716258202132",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": true,
+      "volume_total_num": 13750106.742653001,
+      "volume_24hr": null,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:03+00:00",
+      "yes_book": {},
+      "rank": 4,
+      "category": "Crypto",
+      "weekly_volume_usd": 1183470.8131149895,
+      "weekly_trades": 9931,
+      "yes_price_7d_ago": 0.059,
+      "yes_price_change_pp": 94.10000000000001
+    },
+    {
+      "market_id": "665374",
+      "question": "Will the U.S. invade Iran before 2027?",
+      "yes_price": 0.0405,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0405,
+        0.9595
+      ],
+      "yes_token_id": "55115078421062885512539156303747803058407616201213034911037320915726138659123",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 82893678.532362,
+      "volume_24hr": 115648.12134499999,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:04+00:00",
+      "yes_book": {
+        "n_bid_levels": 38,
+        "n_ask_levels": 131,
+        "top5_bids": [
+          {
+            "price": 0.04,
+            "size": 5595.72,
+            "dollars": 223.8288
+          },
+          {
+            "price": 0.039,
+            "size": 2253.0,
+            "dollars": 87.867
+          },
+          {
+            "price": 0.038,
+            "size": 466.05,
+            "dollars": 17.7099
+          },
+          {
+            "price": 0.037,
+            "size": 6760.44,
+            "dollars": 250.13627999999997
+          },
+          {
+            "price": 0.036,
+            "size": 3589.99,
+            "dollars": 129.23963999999998
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.041,
+            "size": 25.0,
+            "dollars": 1.0250000000000001
+          },
+          {
+            "price": 0.042,
+            "size": 619.69,
+            "dollars": 26.026980000000005
+          },
+          {
+            "price": 0.043,
+            "size": 45605.66,
+            "dollars": 1961.04338
+          },
+          {
+            "price": 0.044,
+            "size": 3300.0,
+            "dollars": 145.2
+          },
+          {
+            "price": 0.045,
+            "size": 440.0,
+            "dollars": 19.8
+          }
+        ],
+        "top_bid_price": 0.04,
+        "top_bid_dollars": 223.8288,
+        "top_ask_price": 0.041,
+        "top_ask_dollars": 1.0250000000000001,
+        "mid": 0.0405,
+        "spread_cents": 0.10000000000000009,
+        "spread_bps": 246.91358024691377,
+        "depth_5pct_bid_dollars": 311.6958,
+        "depth_5pct_ask_dollars": 27.051980000000004
+      },
+      "rank": 5,
+      "category": "Geopolitics",
+      "weekly_volume_usd": 701246.588796,
+      "weekly_trades": 2311,
+      "yes_price_7d_ago": 0.039,
+      "yes_price_change_pp": 0.15000000000000013
+    },
+    {
+      "market_id": "701503",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "yes_price": 0.1635,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.1635,
+        0.8365
+      ],
+      "yes_token_id": "19830138103155427354579425893303398904208550475895360582465715721785944321950",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 5814947.396635,
+      "volume_24hr": 224827.70764199996,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:05+00:00",
+      "yes_book": {
+        "n_bid_levels": 78,
+        "n_ask_levels": 179,
+        "top5_bids": [
+          {
+            "price": 0.16,
+            "size": 674.3,
+            "dollars": 107.88799999999999
+          },
+          {
+            "price": 0.159,
+            "size": 311.0,
+            "dollars": 49.449
+          },
+          {
+            "price": 0.158,
+            "size": 258.76,
+            "dollars": 40.88408
+          },
+          {
+            "price": 0.157,
+            "size": 100.0,
+            "dollars": 15.7
+          },
+          {
+            "price": 0.156,
+            "size": 100.0,
+            "dollars": 15.6
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.163,
+            "size": 105.93,
+            "dollars": 17.26659
+          },
+          {
+            "price": 0.164,
+            "size": 160.0,
+            "dollars": 26.240000000000002
+          },
+          {
+            "price": 0.165,
+            "size": 314.0,
+            "dollars": 51.81
+          },
+          {
+            "price": 0.166,
+            "size": 299.96,
+            "dollars": 49.79336
+          },
+          {
+            "price": 0.167,
+            "size": 350.0,
+            "dollars": 58.45
+          }
+        ],
+        "top_bid_price": 0.16,
+        "top_bid_dollars": 107.88799999999999,
+        "top_ask_price": 0.163,
+        "top_ask_dollars": 17.26659,
+        "mid": 0.1615,
+        "spread_cents": 0.30000000000000027,
+        "spread_bps": 185.7585139318887,
+        "depth_5pct_bid_dollars": 275.12903,
+        "depth_5pct_ask_dollars": 237.25995
+      },
+      "rank": 6,
+      "category": "Crypto",
+      "weekly_volume_usd": 689032.5761839992,
+      "weekly_trades": 8273,
+      "yes_price_7d_ago": 0.055,
+      "yes_price_change_pp": 10.850000000000001
+    },
+    {
+      "market_id": "701501",
+      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "yes_price": 1.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        1.0,
+        0.0
+      ],
+      "yes_token_id": "115462087336983275104521488923966022755348986822352694745153736621832003960847",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": true,
+      "volume_total_num": 11070069.213023998,
+      "volume_24hr": null,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:05+00:00",
+      "yes_book": {},
+      "rank": 7,
+      "category": "Crypto",
+      "weekly_volume_usd": 635804.9135499835,
+      "weekly_trades": 6306,
+      "yes_price_7d_ago": 0.115,
+      "yes_price_change_pp": 88.5
+    },
+    {
+      "market_id": "703257",
+      "question": "Will the US confirm that aliens exist before 2027?",
+      "yes_price": 0.0105,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0105,
+        0.9895
       ],
       "yes_token_id": "107505882767731489358349912513945399560393482969656700824895970500493757150417",
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 48112234.14999302,
-      "volume_24hr": 40355.580005,
+      "volume_total_num": 49156920.89313799,
+      "volume_24hr": 124492.866307,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-30T07:04:52+00:00",
+      "fetched_at": "2026-12-07T06:43:06+00:00",
       "yes_book": {
-        "n_bid_levels": 13,
-        "n_ask_levels": 152,
+        "n_bid_levels": 10,
+        "n_ask_levels": 130,
         "top5_bids": [
           {
-            "price": 0.013,
-            "size": 6665.29,
-            "dollars": 86.64877
-          },
-          {
-            "price": 0.012,
-            "size": 28274.3,
-            "dollars": 339.2916
-          },
-          {
-            "price": 0.011,
-            "size": 12115.43,
-            "dollars": 133.26972999999998
-          },
-          {
             "price": 0.01,
-            "size": 55001.99,
-            "dollars": 550.0199
+            "size": 11260.72,
+            "dollars": 112.60719999999999
           },
           {
             "price": 0.009,
-            "size": 11228.94,
-            "dollars": 101.06045999999999
+            "size": 5585.0,
+            "dollars": 50.26499999999999
+          },
+          {
+            "price": 0.008,
+            "size": 1111.71,
+            "dollars": 8.89368
+          },
+          {
+            "price": 0.007,
+            "size": 80890.82,
+            "dollars": 566.2357400000001
+          },
+          {
+            "price": 0.006,
+            "size": 208422.05,
+            "dollars": 1250.5322999999999
           }
         ],
         "top5_asks": [
           {
+            "price": 0.011,
+            "size": 2021.99,
+            "dollars": 22.241889999999998
+          },
+          {
+            "price": 0.012,
+            "size": 2411.28,
+            "dollars": 28.935360000000003
+          },
+          {
+            "price": 0.013,
+            "size": 5559.05,
+            "dollars": 72.26765
+          },
+          {
             "price": 0.014,
-            "size": 5470.69,
-            "dollars": 76.58966
+            "size": 192.62,
+            "dollars": 2.69668
           },
           {
             "price": 0.015,
-            "size": 6028.36,
-            "dollars": 90.4254
+            "size": 388.16,
+            "dollars": 5.8224
+          }
+        ],
+        "top_bid_price": 0.01,
+        "top_bid_dollars": 112.60719999999999,
+        "top_ask_price": 0.011,
+        "top_ask_dollars": 22.241889999999998,
+        "mid": 0.010499999999999999,
+        "spread_cents": 0.09999999999999992,
+        "spread_bps": 952.3809523809516,
+        "depth_5pct_bid_dollars": 112.60719999999999,
+        "depth_5pct_ask_dollars": 22.241889999999998
+      },
+      "rank": 8,
+      "category": "Other",
+      "weekly_volume_usd": 590298.51775,
+      "weekly_trades": 1056,
+      "yes_price_7d_ago": 0.0135,
+      "yes_price_change_pp": -0.29999999999999993
+    },
+    {
+      "market_id": "567621",
+      "question": "Will China invade Taiwan by end of 2026?",
+      "yes_price": 0.01,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.01,
+        0.99
+      ],
+      "yes_token_id": "94559586571241563470235664821564670251180951772614764383113614156422396181162",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 48384654.94821,
+      "volume_24hr": 147032.52416699997,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:07+00:00",
+      "yes_book": {
+        "n_bid_levels": 9,
+        "n_ask_levels": 179,
+        "top5_bids": [
+          {
+            "price": 0.009,
+            "size": 10379.68,
+            "dollars": 93.41712
+          },
+          {
+            "price": 0.008,
+            "size": 54858.81,
+            "dollars": 438.87048
+          },
+          {
+            "price": 0.007,
+            "size": 58909.13,
+            "dollars": 412.36391
+          },
+          {
+            "price": 0.006,
+            "size": 3005.6,
+            "dollars": 18.0336
+          },
+          {
+            "price": 0.005,
+            "size": 27757.1,
+            "dollars": 138.78549999999998
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.011,
+            "size": 2264.25,
+            "dollars": 24.90675
+          },
+          {
+            "price": 0.012,
+            "size": 1650.89,
+            "dollars": 19.81068
+          },
+          {
+            "price": 0.013,
+            "size": 601.22,
+            "dollars": 7.81586
+          },
+          {
+            "price": 0.014,
+            "size": 890.28,
+            "dollars": 12.46392
+          },
+          {
+            "price": 0.015,
+            "size": 1140.15,
+            "dollars": 17.10225
+          }
+        ],
+        "top_bid_price": 0.009,
+        "top_bid_dollars": 93.41712,
+        "top_ask_price": 0.011,
+        "top_ask_dollars": 24.90675,
+        "mid": 0.009999999999999998,
+        "spread_cents": 0.2,
+        "spread_bps": 2000.0000000000005,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 9,
+      "category": "Geopolitics",
+      "weekly_volume_usd": 549054.0144770001,
+      "weekly_trades": 1250,
+      "yes_price_7d_ago": 0.0195,
+      "yes_price_change_pp": -0.95
+    },
+    {
+      "market_id": "679022",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
+      "yes_price": 0.346,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.346,
+        0.654
+      ],
+      "yes_token_id": "55404192439775628931124671719520886657525387168536821457706619003199189099864",
+      "end_date": "2027-04-19T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 10571621.630264,
+      "volume_24hr": 95033.818024,
+      "end_date_iso": "2027-04-19",
+      "fetched_at": "2026-12-07T06:43:08+00:00",
+      "yes_book": {
+        "n_bid_levels": 151,
+        "n_ask_levels": 138,
+        "top5_bids": [
+          {
+            "price": 0.342,
+            "size": 10.0,
+            "dollars": 3.4200000000000004
+          },
+          {
+            "price": 0.341,
+            "size": 44.99,
+            "dollars": 15.341590000000002
+          },
+          {
+            "price": 0.34,
+            "size": 789.0,
+            "dollars": 268.26
+          },
+          {
+            "price": 0.338,
+            "size": 41.99,
+            "dollars": 14.192620000000002
+          },
+          {
+            "price": 0.337,
+            "size": 5778.06,
+            "dollars": 1947.2062200000003
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.35,
+            "size": 327.85,
+            "dollars": 114.7475
+          },
+          {
+            "price": 0.353,
+            "size": 385.0,
+            "dollars": 135.905
+          },
+          {
+            "price": 0.354,
+            "size": 2699.99,
+            "dollars": 955.7964599999999
+          },
+          {
+            "price": 0.355,
+            "size": 20407.0,
+            "dollars": 7244.485
+          },
+          {
+            "price": 0.356,
+            "size": 10.0,
+            "dollars": 3.5599999999999996
+          }
+        ],
+        "top_bid_price": 0.342,
+        "top_bid_dollars": 3.4200000000000004,
+        "top_ask_price": 0.35,
+        "top_ask_dollars": 114.7475,
+        "mid": 0.346,
+        "spread_cents": 0.7999999999999952,
+        "spread_bps": 231.21387283236857,
+        "depth_5pct_bid_dollars": 94319.02662,
+        "depth_5pct_ask_dollars": 22081.27464
+      },
+      "rank": 10,
+      "category": "Politics",
+      "weekly_volume_usd": 435263.974841,
+      "weekly_trades": 3070,
+      "yes_price_7d_ago": 0.1625,
+      "yes_price_change_pp": 18.349999999999998
+    },
+    {
+      "market_id": "678416",
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "yes_price": 0.219,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.219,
+        0.781
+      ],
+      "yes_token_id": "89576274136595202327975910079635847102293810595609428633134997662847357374694",
+      "end_date": "2027-01-08T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 2956332.70981,
+      "volume_24hr": 125535.17219900001,
+      "end_date_iso": "2027-01-08",
+      "fetched_at": "2026-12-07T06:43:08+00:00",
+      "yes_book": {
+        "n_bid_levels": 77,
+        "n_ask_levels": 127,
+        "top5_bids": [
+          {
+            "price": 0.214,
+            "size": 20.0,
+            "dollars": 4.28
+          },
+          {
+            "price": 0.213,
+            "size": 95.32,
+            "dollars": 20.30316
+          },
+          {
+            "price": 0.212,
+            "size": 256.0,
+            "dollars": 54.272
+          },
+          {
+            "price": 0.21,
+            "size": 357.18,
+            "dollars": 75.0078
+          },
+          {
+            "price": 0.208,
+            "size": 256.44,
+            "dollars": 53.33952
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.224,
+            "size": 75.0,
+            "dollars": 16.8
+          },
+          {
+            "price": 0.225,
+            "size": 1553.45,
+            "dollars": 349.52625
+          },
+          {
+            "price": 0.226,
+            "size": 1599.99,
+            "dollars": 361.59774
+          },
+          {
+            "price": 0.227,
+            "size": 100.0,
+            "dollars": 22.7
+          },
+          {
+            "price": 0.229,
+            "size": 100.0,
+            "dollars": 22.900000000000002
+          }
+        ],
+        "top_bid_price": 0.214,
+        "top_bid_dollars": 4.28,
+        "top_ask_price": 0.224,
+        "top_ask_dollars": 16.8,
+        "mid": 0.219,
+        "spread_cents": 1.0000000000000009,
+        "spread_bps": 456.62100456621044,
+        "depth_5pct_bid_dollars": 153.86296,
+        "depth_5pct_ask_dollars": 773.52399
+      },
+      "rank": 11,
+      "category": "Other",
+      "weekly_volume_usd": 427014.0377400002,
+      "weekly_trades": 4157,
+      "yes_price_7d_ago": null,
+      "yes_price_change_pp": null
+    },
+    {
+      "market_id": "701504",
+      "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+      "yes_price": 0.0495,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0495,
+        0.9505
+      ],
+      "yes_token_id": "58908160299895538838177673280060816284346493901538403975218911918392404378292",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 2333142.5276969993,
+      "volume_24hr": 72484.86036400001,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:09+00:00",
+      "yes_book": {
+        "n_bid_levels": 41,
+        "n_ask_levels": 123,
+        "top5_bids": [
+          {
+            "price": 0.046,
+            "size": 1751.29,
+            "dollars": 80.55933999999999
+          },
+          {
+            "price": 0.045,
+            "size": 75.0,
+            "dollars": 3.375
+          },
+          {
+            "price": 0.042,
+            "size": 22.0,
+            "dollars": 0.924
+          },
+          {
+            "price": 0.041,
+            "size": 724.97,
+            "dollars": 29.723770000000002
+          },
+          {
+            "price": 0.04,
+            "size": 11638.28,
+            "dollars": 465.5312
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.053,
+            "size": 3628.96,
+            "dollars": 192.33488
+          },
+          {
+            "price": 0.054,
+            "size": 8240.0,
+            "dollars": 444.96
+          },
+          {
+            "price": 0.055,
+            "size": 8240.0,
+            "dollars": 453.2
+          },
+          {
+            "price": 0.057,
+            "size": 3270.0,
+            "dollars": 186.39000000000001
+          },
+          {
+            "price": 0.061,
+            "size": 1810.0,
+            "dollars": 110.41
+          }
+        ],
+        "top_bid_price": 0.046,
+        "top_bid_dollars": 80.55933999999999,
+        "top_ask_price": 0.053,
+        "top_ask_dollars": 192.33488,
+        "mid": 0.0495,
+        "spread_cents": 0.7,
+        "spread_bps": 1414.1414141414139,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 12,
+      "category": "Crypto",
+      "weekly_volume_usd": 374406.43424500024,
+      "weekly_trades": 2012,
+      "yes_price_7d_ago": null,
+      "yes_price_change_pp": null
+    },
+    {
+      "market_id": "678414",
+      "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+      "yes_price": 0.78,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.78,
+        0.22
+      ],
+      "yes_token_id": "28161183422242370392388296744035422249088647252796713903067039294971789722479",
+      "end_date": "2027-01-08T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 1771287.8878310004,
+      "volume_24hr": 110524.77359499999,
+      "end_date_iso": "2027-01-08",
+      "fetched_at": "2026-12-07T06:43:10+00:00",
+      "yes_book": {
+        "n_bid_levels": 43,
+        "n_ask_levels": 21,
+        "top5_bids": [
+          {
+            "price": 0.77,
+            "size": 724.0,
+            "dollars": 557.48
+          },
+          {
+            "price": 0.76,
+            "size": 48572.12,
+            "dollars": 36914.811200000004
+          },
+          {
+            "price": 0.75,
+            "size": 15871.32,
+            "dollars": 11903.49
+          },
+          {
+            "price": 0.74,
+            "size": 1517.0,
+            "dollars": 1122.58
+          },
+          {
+            "price": 0.73,
+            "size": 1256.0,
+            "dollars": 916.88
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.79,
+            "size": 4069.99,
+            "dollars": 3215.2921
+          },
+          {
+            "price": 0.8,
+            "size": 35503.45,
+            "dollars": 28402.76
+          },
+          {
+            "price": 0.81,
+            "size": 10104.47,
+            "dollars": 8184.6207
+          },
+          {
+            "price": 0.82,
+            "size": 12764.72,
+            "dollars": 10467.070399999999
+          },
+          {
+            "price": 0.83,
+            "size": 10042.46,
+            "dollars": 8335.241799999998
+          }
+        ],
+        "top_bid_price": 0.77,
+        "top_bid_dollars": 557.48,
+        "top_ask_price": 0.79,
+        "top_ask_dollars": 3215.2921,
+        "mid": 0.78,
+        "spread_cents": 2.0000000000000018,
+        "spread_bps": 256.41025641025664,
+        "depth_5pct_bid_dollars": 49375.781200000005,
+        "depth_5pct_ask_dollars": 39802.6728
+      },
+      "rank": 13,
+      "category": "Other",
+      "weekly_volume_usd": 324504.43502200017,
+      "weekly_trades": 2493,
+      "yes_price_7d_ago": null,
+      "yes_price_change_pp": null
+    },
+    {
+      "market_id": "559651",
+      "question": "Xi Jinping out before 2027?",
+      "yes_price": 0.0125,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0125,
+        0.9875
+      ],
+      "yes_token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 18133761.027266003,
+      "volume_24hr": 47287.932799,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:10+00:00",
+      "yes_book": {
+        "n_bid_levels": 12,
+        "n_ask_levels": 165,
+        "top5_bids": [
+          {
+            "price": 0.012,
+            "size": 62851.02,
+            "dollars": 754.21224
+          },
+          {
+            "price": 0.011,
+            "size": 605.03,
+            "dollars": 6.655329999999999
+          },
+          {
+            "price": 0.01,
+            "size": 19464.33,
+            "dollars": 194.6433
+          },
+          {
+            "price": 0.009,
+            "size": 33562.62,
+            "dollars": 302.06358
+          },
+          {
+            "price": 0.008,
+            "size": 21373.48,
+            "dollars": 170.98784
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.013,
+            "size": 13033.16,
+            "dollars": 169.43107999999998
+          },
+          {
+            "price": 0.014,
+            "size": 1005.3,
+            "dollars": 14.0742
+          },
+          {
+            "price": 0.015,
+            "size": 6872.85,
+            "dollars": 103.09275
           },
           {
             "price": 0.016,
-            "size": 27446.02,
-            "dollars": 439.13632
+            "size": 2230.0,
+            "dollars": 35.68
           },
           {
             "price": 0.017,
-            "size": 51435.32,
-            "dollars": 874.40044
-          },
-          {
-            "price": 0.018,
-            "size": 98916.19,
-            "dollars": 1780.4914199999998
+            "size": 685.03,
+            "dollars": 11.64551
           }
         ],
-        "top_bid_price": 0.013,
-        "top_bid_dollars": 86.64877,
-        "top_ask_price": 0.014,
-        "top_ask_dollars": 76.58966,
-        "mid": 0.0135,
-        "spread_cents": 0.10000000000000009,
-        "spread_bps": 740.7407407407414,
-        "depth_5pct_bid_dollars": 86.64877,
-        "depth_5pct_ask_dollars": 76.58966
+        "top_bid_price": 0.012,
+        "top_bid_dollars": 754.21224,
+        "top_ask_price": 0.013,
+        "top_ask_dollars": 169.43107999999998,
+        "mid": 0.0125,
+        "spread_cents": 0.09999999999999992,
+        "spread_bps": 799.9999999999993,
+        "depth_5pct_bid_dollars": 754.21224,
+        "depth_5pct_ask_dollars": 169.43107999999998
       },
-      "rank": 22,
+      "rank": 14,
       "category": "Other",
-      "weekly_volume_usd": 829978.7884479999,
-      "weekly_trades": 1842,
-      "yes_price_7d_ago": 0.0145,
-      "yes_price_change_pp": -0.10000000000000009
+      "weekly_volume_usd": 318556.22826600005,
+      "weekly_trades": 821,
+      "yes_price_7d_ago": 0.0205,
+      "yes_price_change_pp": -0.8
     },
     {
-      "market_id": "562830",
-      "question": "2026 Balance of Power: R Senate, D House",
-      "yes_price": 0.0,
+      "market_id": "679018",
+      "question": "Will Marine Le Pen win the 2027 French presidential election?",
+      "yes_price": 0.3965,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.0,
-        1.0
+        0.3965,
+        0.6035
       ],
-      "yes_token_id": "6302359956133594764084277082169634158291609371270652093164054687145970756151",
-      "end_date": "2026-11-04T04:59:00Z",
+      "yes_token_id": "55764212211467781322980371912612507865974994976253196346176314491480419639168",
+      "end_date": "2027-04-19T03:59:00Z",
       "active": true,
-      "closed": true,
-      "volume_total_num": 10578469.224926999,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:53+00:00",
-      "yes_book": {},
-      "rank": 23,
+      "closed": false,
+      "volume_total_num": 7261820.339268,
+      "volume_24hr": 71354.56513399996,
+      "end_date_iso": "2027-04-19",
+      "fetched_at": "2026-12-07T06:43:11+00:00",
+      "yes_book": {
+        "n_bid_levels": 104,
+        "n_ask_levels": 181,
+        "top5_bids": [
+          {
+            "price": 0.396,
+            "size": 4389.48,
+            "dollars": 1738.23408
+          },
+          {
+            "price": 0.395,
+            "size": 920.0,
+            "dollars": 363.40000000000003
+          },
+          {
+            "price": 0.394,
+            "size": 3103.33,
+            "dollars": 1222.71202
+          },
+          {
+            "price": 0.393,
+            "size": 7521.0,
+            "dollars": 2955.753
+          },
+          {
+            "price": 0.392,
+            "size": 2250.0,
+            "dollars": 882.0
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.397,
+            "size": 7252.85,
+            "dollars": 2879.3814500000003
+          },
+          {
+            "price": 0.398,
+            "size": 964.0,
+            "dollars": 383.672
+          },
+          {
+            "price": 0.4,
+            "size": 699.31,
+            "dollars": 279.724
+          },
+          {
+            "price": 0.403,
+            "size": 438.0,
+            "dollars": 176.514
+          },
+          {
+            "price": 0.405,
+            "size": 1070.0,
+            "dollars": 433.35
+          }
+        ],
+        "top_bid_price": 0.396,
+        "top_bid_dollars": 1738.23408,
+        "top_ask_price": 0.397,
+        "top_ask_dollars": 2879.3814500000003,
+        "mid": 0.3965,
+        "spread_cents": 0.10000000000000009,
+        "spread_bps": 25.2206809583859,
+        "depth_5pct_bid_dollars": 42762.80752,
+        "depth_5pct_ask_dollars": 15658.23598
+      },
+      "rank": 15,
       "category": "Politics",
-      "weekly_volume_usd": 829145.9891699993,
-      "weekly_trades": 4002,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "630924",
-      "question": "Will the Democrats win the South Carolina Senate race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "30718966535311015751929217398361750334834655110246828806892843311659716192347",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 2215695.6910099997,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:54+00:00",
-      "yes_book": {},
-      "rank": 24,
-      "category": "Politics",
-      "weekly_volume_usd": 807469.5610210004,
-      "weekly_trades": 5412,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "631057",
-      "question": "Will the Democrats win the Ohio Senate race in 2026?",
-      "yes_price": 1.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        1.0,
-        0.0
-      ],
-      "yes_token_id": "83018072688154066292491996133599479395547801317505487833443670253228061205312",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 2561796.6839420004,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:55+00:00",
-      "yes_book": {},
-      "rank": 25,
-      "category": "Politics",
-      "weekly_volume_usd": 762191.1053810001,
-      "weekly_trades": 2802,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
-    },
-    {
-      "market_id": "629324",
-      "question": "Will the Democrats win the Florida governor race in 2026?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "45666577334498374671436529469006420565255125221309505855441517627481607414492",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 2530534.3083329997,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:56+00:00",
-      "yes_book": {},
-      "rank": 26,
-      "category": "Politics",
-      "weekly_volume_usd": 685148.3433950004,
-      "weekly_trades": 6516,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
+      "weekly_volume_usd": 301602.87727400026,
+      "weekly_trades": 2503,
+      "yes_price_7d_ago": 0.4685,
+      "yes_price_change_pp": -7.200000000000001
     },
     {
       "market_id": "663583",
       "question": "Will the Iranian regime fall before 2027?",
-      "yes_price": 0.0195,
+      "yes_price": 0.0165,
       "outcomes": [
         "Yes",
         "No"
       ],
       "outcome_prices": [
-        0.0195,
-        0.9805
+        0.0165,
+        0.9835
       ],
       "yes_token_id": "10991849228756847439673778874175365458450913336396982752046655649803657501964",
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 30772121.853087,
-      "volume_24hr": 46528.485692,
+      "volume_total_num": 31616126.393969994,
+      "volume_24hr": 12870.697076,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-30T07:04:57+00:00",
+      "fetched_at": "2026-12-07T06:43:12+00:00",
       "yes_book": {
-        "n_bid_levels": 19,
-        "n_ask_levels": 177,
+        "n_bid_levels": 16,
+        "n_ask_levels": 182,
         "top5_bids": [
           {
-            "price": 0.019,
-            "size": 42.85,
-            "dollars": 0.81415
-          },
-          {
-            "price": 0.018,
-            "size": 2273.0,
-            "dollars": 40.913999999999994
-          },
-          {
-            "price": 0.017,
-            "size": 6321.55,
-            "dollars": 107.46635
-          },
-          {
             "price": 0.016,
-            "size": 3992.66,
-            "dollars": 63.88256
+            "size": 7905.48,
+            "dollars": 126.48768
           },
           {
             "price": 0.015,
-            "size": 3430.26,
-            "dollars": 51.453900000000004
+            "size": 1799.47,
+            "dollars": 26.99205
+          },
+          {
+            "price": 0.014,
+            "size": 31857.63,
+            "dollars": 446.00682
+          },
+          {
+            "price": 0.013,
+            "size": 26835.3,
+            "dollars": 348.85889999999995
+          },
+          {
+            "price": 0.012,
+            "size": 7595.13,
+            "dollars": 91.14156
           }
         ],
         "top5_asks": [
           {
+            "price": 0.017,
+            "size": 19723.68,
+            "dollars": 335.30256
+          },
+          {
+            "price": 0.018,
+            "size": 6621.18,
+            "dollars": 119.18124
+          },
+          {
+            "price": 0.019,
+            "size": 1502.46,
+            "dollars": 28.54674
+          },
+          {
             "price": 0.02,
-            "size": 5418.82,
-            "dollars": 108.37639999999999
+            "size": 1380.0,
+            "dollars": 27.6
           },
           {
             "price": 0.021,
-            "size": 1588.2,
-            "dollars": 33.3522
-          },
-          {
-            "price": 0.022,
-            "size": 3794.61,
-            "dollars": 83.48142
-          },
-          {
-            "price": 0.023,
-            "size": 54100.0,
-            "dollars": 1244.3
-          },
-          {
-            "price": 0.024,
-            "size": 278.64,
-            "dollars": 6.68736
+            "size": 6539.8,
+            "dollars": 137.3358
           }
         ],
-        "top_bid_price": 0.019,
-        "top_bid_dollars": 0.81415,
-        "top_ask_price": 0.02,
-        "top_ask_dollars": 108.37639999999999,
-        "mid": 0.0195,
+        "top_bid_price": 0.016,
+        "top_bid_dollars": 126.48768,
+        "top_ask_price": 0.017,
+        "top_ask_dollars": 335.30256,
+        "mid": 0.0165,
         "spread_cents": 0.10000000000000009,
-        "spread_bps": 512.8205128205133,
-        "depth_5pct_bid_dollars": 0.81415,
-        "depth_5pct_ask_dollars": 108.37639999999999
+        "spread_bps": 606.0606060606066,
+        "depth_5pct_bid_dollars": 126.48768,
+        "depth_5pct_ask_dollars": 335.30256
       },
-      "rank": 27,
+      "rank": 16,
       "category": "Other",
-      "weekly_volume_usd": 641125.0864290001,
-      "weekly_trades": 2167,
-      "yes_price_7d_ago": 0.0245,
-      "yes_price_change_pp": -0.5000000000000001
-    },
-    {
-      "market_id": "630773",
-      "question": "Will the Republicans win the Maine Senate race in 2026?",
-      "yes_price": 0.0,
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "outcome_prices": [
-        0.0,
-        1.0
-      ],
-      "yes_token_id": "2142948285506077695096498341598672159464223074468931276310105532825810210121",
-      "end_date": "2026-11-04T04:59:00Z",
-      "active": true,
-      "closed": true,
-      "volume_total_num": 2691314.0271459995,
-      "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:58+00:00",
-      "yes_book": {},
-      "rank": 28,
-      "category": "Politics",
-      "weekly_volume_usd": 630354.9768220003,
-      "weekly_trades": 4553,
-      "yes_price_7d_ago": 0.0,
-      "yes_price_change_pp": 0.0
+      "weekly_volume_usd": 254321.1067110001,
+      "weekly_trades": 1068,
+      "yes_price_7d_ago": 0.0195,
+      "yes_price_change_pp": -0.29999999999999993
     },
     {
       "market_id": "666861",
@@ -1132,87 +1390,1111 @@
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
-      "volume_total_num": 15867133.951804,
-      "volume_24hr": 33007.22442200001,
+      "volume_total_num": 16221379.685390003,
+      "volume_24hr": 53933.541153,
       "end_date_iso": "2027-01-01",
-      "fetched_at": "2026-11-30T07:04:58+00:00",
+      "fetched_at": "2026-12-07T06:43:13+00:00",
       "yes_book": {
         "n_bid_levels": 14,
         "n_ask_levels": 174,
         "top5_bids": [
           {
             "price": 0.014,
-            "size": 12193.23,
-            "dollars": 170.70522
+            "size": 316.2,
+            "dollars": 4.4268
           },
           {
             "price": 0.013,
-            "size": 8258.93,
-            "dollars": 107.36609
+            "size": 1049.01,
+            "dollars": 13.637129999999999
           },
           {
             "price": 0.012,
-            "size": 11962.54,
-            "dollars": 143.55048000000002
+            "size": 8913.0,
+            "dollars": 106.956
           },
           {
             "price": 0.011,
-            "size": 102490.05,
-            "dollars": 1127.39055
+            "size": 99618.2,
+            "dollars": 1095.8002
           },
           {
             "price": 0.01,
-            "size": 455601.47,
-            "dollars": 4556.0147
+            "size": 18462.88,
+            "dollars": 184.6288
           }
         ],
         "top5_asks": [
           {
             "price": 0.015,
-            "size": 120032.01,
-            "dollars": 1800.4801499999999
+            "size": 8745.27,
+            "dollars": 131.17905
           },
           {
             "price": 0.016,
-            "size": 2246.43,
-            "dollars": 35.942879999999995
+            "size": 2916.66,
+            "dollars": 46.66656
           },
           {
             "price": 0.017,
-            "size": 2793.47,
-            "dollars": 47.48899
+            "size": 1366.66,
+            "dollars": 23.233220000000003
           },
           {
             "price": 0.018,
-            "size": 1199.41,
-            "dollars": 21.58938
+            "size": 1889.0,
+            "dollars": 34.001999999999995
           },
           {
             "price": 0.019,
-            "size": 3385.78,
-            "dollars": 64.32982
+            "size": 1052.46,
+            "dollars": 19.99674
           }
         ],
         "top_bid_price": 0.014,
-        "top_bid_dollars": 170.70522,
+        "top_bid_dollars": 4.4268,
         "top_ask_price": 0.015,
-        "top_ask_dollars": 1800.4801499999999,
+        "top_ask_dollars": 131.17905,
         "mid": 0.014499999999999999,
         "spread_cents": 0.09999999999999992,
         "spread_bps": 689.6551724137926,
-        "depth_5pct_bid_dollars": 170.70522,
-        "depth_5pct_ask_dollars": 1800.4801499999999
+        "depth_5pct_bid_dollars": 4.4268,
+        "depth_5pct_ask_dollars": 131.17905
       },
-      "rank": 29,
+      "rank": 17,
       "category": "Politics",
-      "weekly_volume_usd": 630342.5374120004,
-      "weekly_trades": 4978,
-      "yes_price_7d_ago": 0.0225,
-      "yes_price_change_pp": -0.7999999999999998
+      "weekly_volume_usd": 241911.369933,
+      "weekly_trades": 1794,
+      "yes_price_7d_ago": 0.0145,
+      "yes_price_change_pp": 0.0
     },
     {
-      "market_id": "634892",
-      "question": "Will the Republicans win the Nebraska Senate race in 2026?",
+      "market_id": "1163699",
+      "question": "Clarity Act (H.R.3633) signed into law in 2026?",
+      "yes_price": 0.0165,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0165,
+        0.9835
+      ],
+      "yes_token_id": "35198549486569600595408965368290795524428922595732253580266052028158040373233",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 26499268.890850987,
+      "volume_24hr": 456642.955318,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:13+00:00",
+      "yes_book": {
+        "n_bid_levels": 11,
+        "n_ask_levels": 141,
+        "top5_bids": [
+          {
+            "price": 0.013,
+            "size": 100.0,
+            "dollars": 1.3
+          },
+          {
+            "price": 0.012,
+            "size": 2322.0,
+            "dollars": 27.864
+          },
+          {
+            "price": 0.011,
+            "size": 1190.0,
+            "dollars": 13.09
+          },
+          {
+            "price": 0.01,
+            "size": 100536.0,
+            "dollars": 1005.36
+          },
+          {
+            "price": 0.007,
+            "size": 714.2,
+            "dollars": 4.9994000000000005
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.019,
+            "size": 60.0,
+            "dollars": 1.14
+          },
+          {
+            "price": 0.02,
+            "size": 40.0,
+            "dollars": 0.8
+          },
+          {
+            "price": 0.021,
+            "size": 233.93,
+            "dollars": 4.91253
+          },
+          {
+            "price": 0.022,
+            "size": 967.84,
+            "dollars": 21.29248
+          },
+          {
+            "price": 0.023,
+            "size": 5000.0,
+            "dollars": 115.0
+          }
+        ],
+        "top_bid_price": 0.013,
+        "top_bid_dollars": 1.3,
+        "top_ask_price": 0.019,
+        "top_ask_dollars": 1.14,
+        "mid": 0.016,
+        "spread_cents": 0.6,
+        "spread_bps": 3750.0,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 18,
+      "category": "Other",
+      "weekly_volume_usd": 234437.116507,
+      "weekly_trades": 835,
+      "yes_price_7d_ago": 0.063,
+      "yes_price_change_pp": -4.65
+    },
+    {
+      "market_id": "560317",
+      "question": "Putin out as President of Russia by December 31, 2026?",
+      "yes_price": 0.014,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.014,
+        0.986
+      ],
+      "yes_token_id": "350977769852917329387037893294763093471844346281449484439085576212613048126",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 29465382.054667994,
+      "volume_24hr": 17822.897572,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:14+00:00",
+      "yes_book": {
+        "n_bid_levels": 13,
+        "n_ask_levels": 123,
+        "top5_bids": [
+          {
+            "price": 0.013,
+            "size": 2222.0,
+            "dollars": 28.886
+          },
+          {
+            "price": 0.012,
+            "size": 5768.9,
+            "dollars": 69.2268
+          },
+          {
+            "price": 0.011,
+            "size": 2052.06,
+            "dollars": 22.57266
+          },
+          {
+            "price": 0.01,
+            "size": 11611.94,
+            "dollars": 116.11940000000001
+          },
+          {
+            "price": 0.009,
+            "size": 12710.46,
+            "dollars": 114.39413999999998
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.015,
+            "size": 10.36,
+            "dollars": 0.15539999999999998
+          },
+          {
+            "price": 0.016,
+            "size": 1431.0,
+            "dollars": 22.896
+          },
+          {
+            "price": 0.017,
+            "size": 3465.55,
+            "dollars": 58.914350000000006
+          },
+          {
+            "price": 0.018,
+            "size": 5300.0,
+            "dollars": 95.39999999999999
+          },
+          {
+            "price": 0.019,
+            "size": 18877.77,
+            "dollars": 358.67763
+          }
+        ],
+        "top_bid_price": 0.013,
+        "top_bid_dollars": 28.886,
+        "top_ask_price": 0.015,
+        "top_ask_dollars": 0.15539999999999998,
+        "mid": 0.013999999999999999,
+        "spread_cents": 0.2,
+        "spread_bps": 1428.5714285714287,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 19,
+      "category": "Geopolitics",
+      "weekly_volume_usd": 226615.371393,
+      "weekly_trades": 1108,
+      "yes_price_7d_ago": 0.0245,
+      "yes_price_change_pp": -1.05
+    },
+    {
+      "market_id": "1057916",
+      "question": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+      "yes_price": 0.0275,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0275,
+        0.9725
+      ],
+      "yes_token_id": "63985397218239656926367525871649971575041102854345777114360978052613472299768",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 5517125.832516998,
+      "volume_24hr": 61130.741514999994,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:15+00:00",
+      "yes_book": {
+        "n_bid_levels": 23,
+        "n_ask_levels": 86,
+        "top5_bids": [
+          {
+            "price": 0.024,
+            "size": 1534.99,
+            "dollars": 36.83976
+          },
+          {
+            "price": 0.023,
+            "size": 8011.98,
+            "dollars": 184.27553999999998
+          },
+          {
+            "price": 0.021,
+            "size": 27.71,
+            "dollars": 0.58191
+          },
+          {
+            "price": 0.02,
+            "size": 333.0,
+            "dollars": 6.66
+          },
+          {
+            "price": 0.019,
+            "size": 451.09,
+            "dollars": 8.57071
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.031,
+            "size": 40.0,
+            "dollars": 1.24
+          },
+          {
+            "price": 0.032,
+            "size": 2445.0,
+            "dollars": 78.24
+          },
+          {
+            "price": 0.033,
+            "size": 10000.0,
+            "dollars": 330.0
+          },
+          {
+            "price": 0.034,
+            "size": 510.0,
+            "dollars": 17.34
+          },
+          {
+            "price": 0.035,
+            "size": 1990.0,
+            "dollars": 69.65
+          }
+        ],
+        "top_bid_price": 0.024,
+        "top_bid_dollars": 36.83976,
+        "top_ask_price": 0.031,
+        "top_ask_dollars": 1.24,
+        "mid": 0.0275,
+        "spread_cents": 0.7,
+        "spread_bps": 2545.454545454545,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 20,
+      "category": "Crypto",
+      "weekly_volume_usd": 206570.03619000007,
+      "weekly_trades": 734,
+      "yes_price_7d_ago": null,
+      "yes_price_change_pp": null
+    },
+    {
+      "market_id": "703258",
+      "question": "Will Jesus Christ return before 2027?",
+      "yes_price": 0.0055,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0055,
+        0.9945
+      ],
+      "yes_token_id": "69324317355037271422943965141382095011871956039434394956830818206664869608517",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 70404846.89933601,
+      "volume_24hr": 96011.83473699998,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:15+00:00",
+      "yes_book": {
+        "n_bid_levels": 5,
+        "n_ask_levels": 141,
+        "top5_bids": [
+          {
+            "price": 0.005,
+            "size": 52956.32,
+            "dollars": 264.7816
+          },
+          {
+            "price": 0.004,
+            "size": 74345.38,
+            "dollars": 297.38152
+          },
+          {
+            "price": 0.003,
+            "size": 97199.31,
+            "dollars": 291.59793
+          },
+          {
+            "price": 0.002,
+            "size": 62054.73,
+            "dollars": 124.10946000000001
+          },
+          {
+            "price": 0.001,
+            "size": 267014.4,
+            "dollars": 267.0144
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.006,
+            "size": 9490.05,
+            "dollars": 56.94029999999999
+          },
+          {
+            "price": 0.007,
+            "size": 41007.59,
+            "dollars": 287.05312999999995
+          },
+          {
+            "price": 0.008,
+            "size": 8140.72,
+            "dollars": 65.12576
+          },
+          {
+            "price": 0.009,
+            "size": 14205.21,
+            "dollars": 127.84688999999999
+          },
+          {
+            "price": 0.01,
+            "size": 28435.3,
+            "dollars": 284.353
+          }
+        ],
+        "top_bid_price": 0.005,
+        "top_bid_dollars": 264.7816,
+        "top_ask_price": 0.006,
+        "top_ask_dollars": 56.94029999999999,
+        "mid": 0.0055,
+        "spread_cents": 0.1,
+        "spread_bps": 1818.1818181818182,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 21,
+      "category": "Other",
+      "weekly_volume_usd": 201299.66574500006,
+      "weekly_trades": 820,
+      "yes_price_7d_ago": 0.0135,
+      "yes_price_change_pp": -0.8
+    },
+    {
+      "market_id": "701496",
+      "question": "Will Bitcoin reach $100,000 by December 31, 2026?",
+      "yes_price": 0.011,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.011,
+        0.989
+      ],
+      "yes_token_id": "56078938060096976448086754249497300447360333783952000147427828224794011030104",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 5123184.441725,
+      "volume_24hr": 34392.782249,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:16+00:00",
+      "yes_book": {
+        "n_bid_levels": 9,
+        "n_ask_levels": 124,
+        "top5_bids": [
+          {
+            "price": 0.01,
+            "size": 200.0,
+            "dollars": 2.0
+          },
+          {
+            "price": 0.008,
+            "size": 273.05,
+            "dollars": 2.1844
+          },
+          {
+            "price": 0.007,
+            "size": 1444.0,
+            "dollars": 10.108
+          },
+          {
+            "price": 0.006,
+            "size": 2315.67,
+            "dollars": 13.894020000000001
+          },
+          {
+            "price": 0.005,
+            "size": 3459.98,
+            "dollars": 17.2999
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.012,
+            "size": 37.38,
+            "dollars": 0.44856
+          },
+          {
+            "price": 0.013,
+            "size": 834.57,
+            "dollars": 10.84941
+          },
+          {
+            "price": 0.014,
+            "size": 992.0,
+            "dollars": 13.888
+          },
+          {
+            "price": 0.015,
+            "size": 10592.0,
+            "dollars": 158.88
+          },
+          {
+            "price": 0.016,
+            "size": 9990.0,
+            "dollars": 159.84
+          }
+        ],
+        "top_bid_price": 0.01,
+        "top_bid_dollars": 2.0,
+        "top_ask_price": 0.012,
+        "top_ask_dollars": 0.44856,
+        "mid": 0.011,
+        "spread_cents": 0.2,
+        "spread_bps": 1818.1818181818182,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 22,
+      "category": "Crypto",
+      "weekly_volume_usd": 192767.29072299998,
+      "weekly_trades": 687,
+      "yes_price_7d_ago": 0.245,
+      "yes_price_change_pp": -23.4
+    },
+    {
+      "market_id": "1105744",
+      "question": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+      "yes_price": 0.9405,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.9405,
+        0.0595
+      ],
+      "yes_token_id": "37090128566507509913630589460372620352013766554886380785463533062224343545231",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 4916519.629716,
+      "volume_24hr": 21051.45472,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:17+00:00",
+      "yes_book": {
+        "n_bid_levels": 135,
+        "n_ask_levels": 53,
+        "top5_bids": [
+          {
+            "price": 0.938,
+            "size": 6.43,
+            "dollars": 6.031339999999999
+          },
+          {
+            "price": 0.937,
+            "size": 20.0,
+            "dollars": 18.740000000000002
+          },
+          {
+            "price": 0.936,
+            "size": 310.04,
+            "dollars": 290.19744000000003
+          },
+          {
+            "price": 0.935,
+            "size": 639.84,
+            "dollars": 598.2504
+          },
+          {
+            "price": 0.934,
+            "size": 665.4,
+            "dollars": 621.4836
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.943,
+            "size": 427.99,
+            "dollars": 403.59457
+          },
+          {
+            "price": 0.944,
+            "size": 1093.38,
+            "dollars": 1032.15072
+          },
+          {
+            "price": 0.946,
+            "size": 431.0,
+            "dollars": 407.726
+          },
+          {
+            "price": 0.947,
+            "size": 211.78,
+            "dollars": 200.55566
+          },
+          {
+            "price": 0.948,
+            "size": 1524.28,
+            "dollars": 1445.0174399999999
+          }
+        ],
+        "top_bid_price": 0.938,
+        "top_bid_dollars": 6.031339999999999,
+        "top_ask_price": 0.943,
+        "top_ask_dollars": 403.59457,
+        "mid": 0.9404999999999999,
+        "spread_cents": 0.5000000000000004,
+        "spread_bps": 53.163211057947954,
+        "depth_5pct_bid_dollars": 34975.25361,
+        "depth_5pct_ask_dollars": 144658.37596
+      },
+      "rank": 23,
+      "category": "Other",
+      "weekly_volume_usd": 147579.941531,
+      "weekly_trades": 2275,
+      "yes_price_7d_ago": 0.505,
+      "yes_price_change_pp": 43.55
+    },
+    {
+      "market_id": "1090496",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "yes_price": 0.11,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.11,
+        0.89
+      ],
+      "yes_token_id": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 4379524.694063,
+      "volume_24hr": 68949.502234,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:18+00:00",
+      "yes_book": {
+        "n_bid_levels": 10,
+        "n_ask_levels": 44,
+        "top5_bids": [
+          {
+            "price": 0.1,
+            "size": 186.06,
+            "dollars": 18.606
+          },
+          {
+            "price": 0.09,
+            "size": 610.03,
+            "dollars": 54.902699999999996
+          },
+          {
+            "price": 0.08,
+            "size": 15122.05,
+            "dollars": 1209.764
+          },
+          {
+            "price": 0.07,
+            "size": 7113.84,
+            "dollars": 497.96880000000004
+          },
+          {
+            "price": 0.06,
+            "size": 6376.97,
+            "dollars": 382.6182
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.12,
+            "size": 130.0,
+            "dollars": 15.6
+          },
+          {
+            "price": 0.13,
+            "size": 3365.15,
+            "dollars": 437.46950000000004
+          },
+          {
+            "price": 0.14,
+            "size": 352.12,
+            "dollars": 49.296800000000005
+          },
+          {
+            "price": 0.15,
+            "size": 10.0,
+            "dollars": 1.5
+          },
+          {
+            "price": 0.16,
+            "size": 120.0,
+            "dollars": 19.2
+          }
+        ],
+        "top_bid_price": 0.1,
+        "top_bid_dollars": 18.606,
+        "top_ask_price": 0.12,
+        "top_ask_dollars": 15.6,
+        "mid": 0.11,
+        "spread_cents": 1.9999999999999991,
+        "spread_bps": 1818.1818181818173,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 24,
+      "category": "Geopolitics",
+      "weekly_volume_usd": 139253.987802,
+      "weekly_trades": 971,
+      "yes_price_7d_ago": 0.255,
+      "yes_price_change_pp": -14.500000000000002
+    },
+    {
+      "market_id": "679028",
+      "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+      "yes_price": 0.0515,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0515,
+        0.9485
+      ],
+      "yes_token_id": "35420390481420086914303850503269939905315993511859334440549793606783994509563",
+      "end_date": "2027-04-19T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 4913323.985775,
+      "volume_24hr": 53838.943255000006,
+      "end_date_iso": "2027-04-19",
+      "fetched_at": "2026-12-07T06:43:18+00:00",
+      "yes_book": {
+        "n_bid_levels": 41,
+        "n_ask_levels": 140,
+        "top5_bids": [
+          {
+            "price": 0.049,
+            "size": 40.6,
+            "dollars": 1.9894
+          },
+          {
+            "price": 0.048,
+            "size": 938.28,
+            "dollars": 45.03744
+          },
+          {
+            "price": 0.047,
+            "size": 1908.6,
+            "dollars": 89.7042
+          },
+          {
+            "price": 0.046,
+            "size": 112.0,
+            "dollars": 5.152
+          },
+          {
+            "price": 0.045,
+            "size": 513.0,
+            "dollars": 23.085
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.053,
+            "size": 113.0,
+            "dollars": 5.989
+          },
+          {
+            "price": 0.054,
+            "size": 1933.0,
+            "dollars": 104.382
+          },
+          {
+            "price": 0.055,
+            "size": 3823.54,
+            "dollars": 210.2947
+          },
+          {
+            "price": 0.058,
+            "size": 379.0,
+            "dollars": 21.982000000000003
+          },
+          {
+            "price": 0.059,
+            "size": 100.0,
+            "dollars": 5.8999999999999995
+          }
+        ],
+        "top_bid_price": 0.049,
+        "top_bid_dollars": 1.9894,
+        "top_ask_price": 0.053,
+        "top_ask_dollars": 5.989,
+        "mid": 0.051000000000000004,
+        "spread_cents": 0.3999999999999997,
+        "spread_bps": 784.3137254901953,
+        "depth_5pct_bid_dollars": 1.9894,
+        "depth_5pct_ask_dollars": 5.989
+      },
+      "rank": 25,
+      "category": "Politics",
+      "weekly_volume_usd": 130737.92682,
+      "weekly_trades": 1687,
+      "yes_price_7d_ago": null,
+      "yes_price_change_pp": null
+    },
+    {
+      "market_id": "701553",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "yes_price": 0.155,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.155,
+        0.845
+      ],
+      "yes_token_id": "111461019317477869113562870983413193129710955692959493083133606404494525367686",
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 2944772.3813410006,
+      "volume_24hr": 38396.91463,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:19+00:00",
+      "yes_book": {
+        "n_bid_levels": 84,
+        "n_ask_levels": 95,
+        "top5_bids": [
+          {
+            "price": 0.15,
+            "size": 10305.0,
+            "dollars": 1545.75
+          },
+          {
+            "price": 0.149,
+            "size": 3000.0,
+            "dollars": 447.0
+          },
+          {
+            "price": 0.146,
+            "size": 106.0,
+            "dollars": 15.475999999999999
+          },
+          {
+            "price": 0.145,
+            "size": 20.0,
+            "dollars": 2.9
+          },
+          {
+            "price": 0.144,
+            "size": 106.0,
+            "dollars": 15.264
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.155,
+            "size": 106.0,
+            "dollars": 16.43
+          },
+          {
+            "price": 0.156,
+            "size": 150.0,
+            "dollars": 23.4
+          },
+          {
+            "price": 0.159,
+            "size": 106.0,
+            "dollars": 16.854
+          },
+          {
+            "price": 0.16,
+            "size": 23.25,
+            "dollars": 3.72
+          },
+          {
+            "price": 0.167,
+            "size": 18.4,
+            "dollars": 3.0728
+          }
+        ],
+        "top_bid_price": 0.15,
+        "top_bid_dollars": 1545.75,
+        "top_ask_price": 0.155,
+        "top_ask_dollars": 16.43,
+        "mid": 0.1525,
+        "spread_cents": 0.5000000000000004,
+        "spread_bps": 327.8688524590167,
+        "depth_5pct_bid_dollars": 2011.126,
+        "depth_5pct_ask_dollars": 60.403999999999996
+      },
+      "rank": 26,
+      "category": "Crypto",
+      "weekly_volume_usd": 128898.15474499995,
+      "weekly_trades": 1485,
+      "yes_price_7d_ago": 0.06,
+      "yes_price_change_pp": 9.5
+    },
+    {
+      "market_id": "682710",
+      "question": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
+      "yes_price": 0.0035,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0035,
+        0.9965
+      ],
+      "yes_token_id": "105057524965982907913786325697426001538810836564004836999292309706852745390829",
+      "end_date": "2026-10-28T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 6687596.214264001,
+      "volume_24hr": 120038.58700099999,
+      "end_date_iso": "2026-10-28",
+      "fetched_at": "2026-12-07T06:43:20+00:00",
+      "yes_book": {
+        "n_bid_levels": 3,
+        "n_ask_levels": 112,
+        "top5_bids": [
+          {
+            "price": 0.003,
+            "size": 12106.45,
+            "dollars": 36.31935
+          },
+          {
+            "price": 0.002,
+            "size": 27544.3,
+            "dollars": 55.0886
+          },
+          {
+            "price": 0.001,
+            "size": 81500.0,
+            "dollars": 81.5
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.004,
+            "size": 675.54,
+            "dollars": 2.70216
+          },
+          {
+            "price": 0.005,
+            "size": 1059.0,
+            "dollars": 5.295
+          },
+          {
+            "price": 0.006,
+            "size": 1508.4,
+            "dollars": 9.050400000000002
+          },
+          {
+            "price": 0.007,
+            "size": 218.3,
+            "dollars": 1.5281
+          },
+          {
+            "price": 0.008,
+            "size": 243.51,
+            "dollars": 1.94808
+          }
+        ],
+        "top_bid_price": 0.003,
+        "top_bid_dollars": 36.31935,
+        "top_ask_price": 0.004,
+        "top_ask_dollars": 2.70216,
+        "mid": 0.0035,
+        "spread_cents": 0.1,
+        "spread_bps": 2857.142857142857,
+        "depth_5pct_bid_dollars": 0,
+        "depth_5pct_ask_dollars": 0
+      },
+      "rank": 27,
+      "category": "Geopolitics",
+      "weekly_volume_usd": 125135.3519840001,
+      "weekly_trades": 3114,
+      "yes_price_7d_ago": null,
+      "yes_price_change_pp": null
+    },
+    {
+      "market_id": "616902",
+      "question": "Will no Fed rate cuts happen in 2026?",
+      "yes_price": 0.9875,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.9875,
+        0.0125
+      ],
+      "yes_token_id": "12403602920039269077597917340921667997547115084613238528792639013246536343316",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 10097124.992125,
+      "volume_24hr": 5252.393977,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:21+00:00",
+      "yes_book": {
+        "n_bid_levels": 124,
+        "n_ask_levels": 12,
+        "top5_bids": [
+          {
+            "price": 0.987,
+            "size": 550.0,
+            "dollars": 542.85
+          },
+          {
+            "price": 0.986,
+            "size": 1000.0,
+            "dollars": 986.0
+          },
+          {
+            "price": 0.985,
+            "size": 2500.0,
+            "dollars": 2462.5
+          },
+          {
+            "price": 0.981,
+            "size": 1356.48,
+            "dollars": 1330.70688
+          },
+          {
+            "price": 0.98,
+            "size": 20000.0,
+            "dollars": 19600.0
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.988,
+            "size": 60.0,
+            "dollars": 59.28
+          },
+          {
+            "price": 0.989,
+            "size": 207.0,
+            "dollars": 204.72299999999998
+          },
+          {
+            "price": 0.99,
+            "size": 30.0,
+            "dollars": 29.7
+          },
+          {
+            "price": 0.991,
+            "size": 511.2,
+            "dollars": 506.5992
+          },
+          {
+            "price": 0.992,
+            "size": 3428.88,
+            "dollars": 3401.44896
+          }
+        ],
+        "top_bid_price": 0.987,
+        "top_bid_dollars": 542.85,
+        "top_ask_price": 0.988,
+        "top_ask_dollars": 59.28,
+        "mid": 0.9875,
+        "spread_cents": 0.10000000000000009,
+        "spread_bps": 10.126582278481022,
+        "depth_5pct_bid_dollars": 118874.86211,
+        "depth_5pct_ask_dollars": 170164.0436
+      },
+      "rank": 28,
+      "category": "Macro",
+      "weekly_volume_usd": 116805.770585,
+      "weekly_trades": 1143,
+      "yes_price_7d_ago": 0.9275,
+      "yes_price_change_pp": 6.000000000000005
+    },
+    {
+      "market_id": "701552",
+      "question": "Will Ethereum dip to $1,500 by December 31, 2026?",
       "yes_price": 1.0,
       "outcomes": [
         "Yes",
@@ -1222,21 +2504,115 @@
         1.0,
         0.0
       ],
-      "yes_token_id": "92576281548134350814800877416860562553699794074017301653635964206220838638047",
-      "end_date": "2026-11-04T04:59:00Z",
+      "yes_token_id": "101639751789549589765350117072740510018809594718571111931328241076831078702528",
+      "end_date": "2027-01-01T05:00:00Z",
       "active": true,
       "closed": true,
-      "volume_total_num": 2317053.153044,
+      "volume_total_num": 4127823.1450160006,
       "volume_24hr": null,
-      "end_date_iso": "2026-11-04",
-      "fetched_at": "2026-11-30T07:04:59+00:00",
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:21+00:00",
       "yes_book": {},
+      "rank": 29,
+      "category": "Crypto",
+      "weekly_volume_usd": 112890.52502000003,
+      "weekly_trades": 1145,
+      "yes_price_7d_ago": 0.0695,
+      "yes_price_change_pp": 93.05
+    },
+    {
+      "market_id": "691340",
+      "question": "AI bubble burst in 2026?",
+      "yes_price": 0.2055,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.2055,
+        0.7945
+      ],
+      "yes_token_id": "95143949049440805515065120245245136072200903084986833252741074455111459269340",
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "volume_total_num": 3936346.5857950016,
+      "volume_24hr": 21146.782070999998,
+      "end_date_iso": "2027-01-01",
+      "fetched_at": "2026-12-07T06:43:22+00:00",
+      "yes_book": {
+        "n_bid_levels": 82,
+        "n_ask_levels": 97,
+        "top5_bids": [
+          {
+            "price": 0.203,
+            "size": 25.04,
+            "dollars": 5.08312
+          },
+          {
+            "price": 0.202,
+            "size": 100.0,
+            "dollars": 20.200000000000003
+          },
+          {
+            "price": 0.2,
+            "size": 75.15,
+            "dollars": 15.030000000000001
+          },
+          {
+            "price": 0.195,
+            "size": 168.93,
+            "dollars": 32.94135
+          },
+          {
+            "price": 0.194,
+            "size": 201.0,
+            "dollars": 38.994
+          }
+        ],
+        "top5_asks": [
+          {
+            "price": 0.213,
+            "size": 10.0,
+            "dollars": 2.13
+          },
+          {
+            "price": 0.215,
+            "size": 20.0,
+            "dollars": 4.3
+          },
+          {
+            "price": 0.216,
+            "size": 70.93,
+            "dollars": 15.32088
+          },
+          {
+            "price": 0.223,
+            "size": 40.0,
+            "dollars": 8.92
+          },
+          {
+            "price": 0.224,
+            "size": 37.21,
+            "dollars": 8.335040000000001
+          }
+        ],
+        "top_bid_price": 0.203,
+        "top_bid_dollars": 5.08312,
+        "top_ask_price": 0.213,
+        "top_ask_dollars": 2.13,
+        "mid": 0.20800000000000002,
+        "spread_cents": 0.9999999999999981,
+        "spread_bps": 480.7692307692298,
+        "depth_5pct_bid_dollars": 40.313120000000005,
+        "depth_5pct_ask_dollars": 21.750880000000002
+      },
       "rank": 30,
-      "category": "Politics",
-      "weekly_volume_usd": 555051.1733230003,
-      "weekly_trades": 5891,
-      "yes_price_7d_ago": 1.0,
-      "yes_price_change_pp": 0.0
+      "category": "Other",
+      "weekly_volume_usd": 104521.17296099999,
+      "weekly_trades": 1917,
+      "yes_price_7d_ago": null,
+      "yes_price_change_pp": null
     }
   ],
   "notes": "Live odds + order-book depth from Polymarket Gamma + CLOB APIs. yes_price is the implied probability of the YES outcome (0..1). Spread is on the YES token; depth is dollars within +/-5% of mid. yes_price_change_pp diffs against a snapshot taken ~7 days prior."

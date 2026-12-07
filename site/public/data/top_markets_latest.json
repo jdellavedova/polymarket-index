@@ -1,251 +1,251 @@
 {
   "index_name": "Top Markets by Weekly Volume",
   "short_name": "TopMarkets",
-  "as_of_week": "2026-W45",
+  "as_of_week": "2026-W49",
   "top_k": 30,
   "markets": [
     {
       "rank": 1,
-      "market_id": "562802",
-      "question": "Will the Democratic Party control the House after the 2026 Midterm elections?",
-      "category": "Politics",
-      "usd_volume": 8560747.28890199,
-      "n_trades": 10967
+      "market_id": "1144471",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "category": "Crypto",
+      "usd_volume": 6651791.512044999,
+      "n_trades": 30067
     },
     {
       "rank": 2,
-      "market_id": "562831",
-      "question": "2026 Balance of Power: R Senate, R House",
-      "category": "Politics",
-      "usd_volume": 7570625.938299002,
-      "n_trades": 4238
-    },
-    {
-      "rank": 3,
-      "market_id": "562803",
-      "question": "Will the Republican Party control the House after the 2026 Midterm elections?",
-      "category": "Politics",
-      "usd_volume": 5808339.025891002,
-      "n_trades": 8135
-    },
-    {
-      "rank": 4,
-      "market_id": "562793",
-      "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
-      "category": "Politics",
-      "usd_volume": 4855530.371055998,
-      "n_trades": 13547
-    },
-    {
-      "rank": 5,
-      "market_id": "562828",
-      "question": "2026 Balance of Power: D Senate, D House",
-      "category": "Politics",
-      "usd_volume": 4415630.674070001,
-      "n_trades": 7650
-    },
-    {
-      "rank": 6,
-      "market_id": "562794",
-      "question": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
-      "category": "Politics",
-      "usd_volume": 3928536.845860996,
-      "n_trades": 10100
-    },
-    {
-      "rank": 7,
-      "market_id": "630964",
-      "question": "Will the Republicans win the Texas Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 3376384.902581,
-      "n_trades": 7116
-    },
-    {
-      "rank": 8,
-      "market_id": "630963",
-      "question": "Will the Democrats win the Texas Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 3166902.023181,
-      "n_trades": 9822
-    },
-    {
-      "rank": 9,
-      "market_id": "630805",
-      "question": "Will the Democrats win the Michigan Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 2285499.131147999,
-      "n_trades": 8963
-    },
-    {
-      "rank": 10,
-      "market_id": "634976",
-      "question": "Will Mary Peltola win the Alaska Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 2171568.1682199994,
-      "n_trades": 16782
-    },
-    {
-      "rank": 11,
-      "market_id": "665374",
-      "question": "Will the U.S. invade Iran before 2027?",
-      "category": "Geopolitics",
-      "usd_volume": 1771258.8117320032,
-      "n_trades": 4574
-    },
-    {
-      "rank": 12,
-      "market_id": "629325",
-      "question": "Will the Republicans win the Florida governor race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1729426.3657179985,
-      "n_trades": 7378
-    },
-    {
-      "rank": 13,
-      "market_id": "631018",
-      "question": "Will the Republicans win the Mississippi Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1702502.9945360005,
-      "n_trades": 18440
-    },
-    {
-      "rank": 14,
-      "market_id": "630806",
-      "question": "Will the Republicans win the Michigan Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1621006.9040179988,
-      "n_trades": 6916
-    },
-    {
-      "rank": 15,
-      "market_id": "629691",
-      "question": "Will the Republicans win the Texas governor race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1606680.383119998,
-      "n_trades": 9815
-    },
-    {
-      "rank": 16,
-      "market_id": "682705",
-      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-      "category": "Geopolitics",
-      "usd_volume": 1466230.5281170006,
-      "n_trades": 8657
-    },
-    {
-      "rank": 17,
-      "market_id": "631017",
-      "question": "Will the Democrats win the Mississippi Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1421499.4304310002,
-      "n_trades": 17247
-    },
-    {
-      "rank": 18,
-      "market_id": "634974",
-      "question": "Will Dan Sullivan win the Alaska Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1209724.0824230001,
-      "n_trades": 13271
-    },
-    {
-      "rank": 19,
-      "market_id": "630772",
-      "question": "Will the Democrats win the Maine Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1106236.5064799995,
-      "n_trades": 6249
-    },
-    {
-      "rank": 20,
-      "market_id": "629690",
-      "question": "Will the Democrats win the Texas governor race in 2026?",
-      "category": "Politics",
-      "usd_volume": 1061527.2684150008,
-      "n_trades": 5403
-    },
-    {
-      "rank": 21,
       "market_id": "682708",
       "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
       "category": "Geopolitics",
-      "usd_volume": 874374.4887660006,
-      "n_trades": 9228
+      "usd_volume": 1377814.830482,
+      "n_trades": 14396
     },
     {
-      "rank": 22,
+      "rank": 3,
+      "market_id": "682705",
+      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "category": "Geopolitics",
+      "usd_volume": 1234956.3005390007,
+      "n_trades": 12239
+    },
+    {
+      "rank": 4,
+      "market_id": "701502",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 1183470.8131149895,
+      "n_trades": 9931
+    },
+    {
+      "rank": 5,
+      "market_id": "665374",
+      "question": "Will the U.S. invade Iran before 2027?",
+      "category": "Geopolitics",
+      "usd_volume": 701246.588796,
+      "n_trades": 2311
+    },
+    {
+      "rank": 6,
+      "market_id": "701503",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 689032.5761839992,
+      "n_trades": 8273
+    },
+    {
+      "rank": 7,
+      "market_id": "701501",
+      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 635804.9135499835,
+      "n_trades": 6306
+    },
+    {
+      "rank": 8,
       "market_id": "703257",
       "question": "Will the US confirm that aliens exist before 2027?",
       "category": "Other",
-      "usd_volume": 829978.7884479999,
-      "n_trades": 1842
+      "usd_volume": 590298.51775,
+      "n_trades": 1056
     },
     {
-      "rank": 23,
-      "market_id": "562830",
-      "question": "2026 Balance of Power: R Senate, D House",
+      "rank": 9,
+      "market_id": "567621",
+      "question": "Will China invade Taiwan by end of 2026?",
+      "category": "Geopolitics",
+      "usd_volume": 549054.0144770001,
+      "n_trades": 1250
+    },
+    {
+      "rank": 10,
+      "market_id": "679022",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
       "category": "Politics",
-      "usd_volume": 829145.9891699993,
-      "n_trades": 4002
+      "usd_volume": 435263.974841,
+      "n_trades": 3070
     },
     {
-      "rank": 24,
-      "market_id": "630924",
-      "question": "Will the Democrats win the South Carolina Senate race in 2026?",
+      "rank": 11,
+      "market_id": "678416",
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "category": "Other",
+      "usd_volume": 427014.0377400002,
+      "n_trades": 4157
+    },
+    {
+      "rank": 12,
+      "market_id": "701504",
+      "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 374406.43424500024,
+      "n_trades": 2012
+    },
+    {
+      "rank": 13,
+      "market_id": "678414",
+      "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+      "category": "Other",
+      "usd_volume": 324504.43502200017,
+      "n_trades": 2493
+    },
+    {
+      "rank": 14,
+      "market_id": "559651",
+      "question": "Xi Jinping out before 2027?",
+      "category": "Other",
+      "usd_volume": 318556.22826600005,
+      "n_trades": 821
+    },
+    {
+      "rank": 15,
+      "market_id": "679018",
+      "question": "Will Marine Le Pen win the 2027 French presidential election?",
       "category": "Politics",
-      "usd_volume": 807469.5610210004,
-      "n_trades": 5412
+      "usd_volume": 301602.87727400026,
+      "n_trades": 2503
     },
     {
-      "rank": 25,
-      "market_id": "631057",
-      "question": "Will the Democrats win the Ohio Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 762191.1053810001,
-      "n_trades": 2802
-    },
-    {
-      "rank": 26,
-      "market_id": "629324",
-      "question": "Will the Democrats win the Florida governor race in 2026?",
-      "category": "Politics",
-      "usd_volume": 685148.3433950004,
-      "n_trades": 6516
-    },
-    {
-      "rank": 27,
+      "rank": 16,
       "market_id": "663583",
       "question": "Will the Iranian regime fall before 2027?",
       "category": "Other",
-      "usd_volume": 641125.0864290001,
-      "n_trades": 2167
+      "usd_volume": 254321.1067110001,
+      "n_trades": 1068
     },
     {
-      "rank": 28,
-      "market_id": "630773",
-      "question": "Will the Republicans win the Maine Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 630354.9768220003,
-      "n_trades": 4553
-    },
-    {
-      "rank": 29,
+      "rank": 17,
       "market_id": "666861",
       "question": "Trump out as President before 2027?",
       "category": "Politics",
-      "usd_volume": 630342.5374120004,
-      "n_trades": 4978
+      "usd_volume": 241911.369933,
+      "n_trades": 1794
+    },
+    {
+      "rank": 18,
+      "market_id": "1163699",
+      "question": "Clarity Act signed into law in 2026?",
+      "category": "Other",
+      "usd_volume": 234437.116507,
+      "n_trades": 835
+    },
+    {
+      "rank": 19,
+      "market_id": "560317",
+      "question": "Putin out as President of Russia by end of 2026?",
+      "category": "Geopolitics",
+      "usd_volume": 226615.371393,
+      "n_trades": 1108
+    },
+    {
+      "rank": 20,
+      "market_id": "1057916",
+      "question": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 206570.03619000007,
+      "n_trades": 734
+    },
+    {
+      "rank": 21,
+      "market_id": "703258",
+      "question": "Will Jesus Christ return before 2027?",
+      "category": "Other",
+      "usd_volume": 201299.66574500006,
+      "n_trades": 820
+    },
+    {
+      "rank": 22,
+      "market_id": "701496",
+      "question": "Will Bitcoin reach $100,000 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 192767.29072299998,
+      "n_trades": 687
+    },
+    {
+      "rank": 23,
+      "market_id": "1105744",
+      "question": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+      "category": "Other",
+      "usd_volume": 147579.941531,
+      "n_trades": 2275
+    },
+    {
+      "rank": 24,
+      "market_id": "1090496",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "category": "Geopolitics",
+      "usd_volume": 139253.987802,
+      "n_trades": 971
+    },
+    {
+      "rank": 25,
+      "market_id": "679028",
+      "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+      "category": "Politics",
+      "usd_volume": 130737.92682,
+      "n_trades": 1687
+    },
+    {
+      "rank": 26,
+      "market_id": "701553",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 128898.15474499995,
+      "n_trades": 1485
+    },
+    {
+      "rank": 27,
+      "market_id": "682710",
+      "question": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
+      "category": "Geopolitics",
+      "usd_volume": 125135.3519840001,
+      "n_trades": 3114
+    },
+    {
+      "rank": 28,
+      "market_id": "616902",
+      "question": "Will no Fed rate cuts happen in 2026?",
+      "category": "Macro",
+      "usd_volume": 116805.770585,
+      "n_trades": 1143
+    },
+    {
+      "rank": 29,
+      "market_id": "701552",
+      "question": "Will Ethereum dip to $1,500 by December 31, 2026?",
+      "category": "Crypto",
+      "usd_volume": 112890.52502000003,
+      "n_trades": 1145
     },
     {
       "rank": 30,
-      "market_id": "634892",
-      "question": "Will the Republicans win the Nebraska Senate race in 2026?",
-      "category": "Politics",
-      "usd_volume": 555051.1733230003,
-      "n_trades": 5891
+      "market_id": "691340",
+      "question": "AI Industry Downturn by December 31, 2026?",
+      "category": "Other",
+      "usd_volume": 104521.17296099999,
+      "n_trades": 1917
     }
   ],
-  "generated_at": "2026-11-30T06:39:53+00:00",
+  "generated_at": "2026-12-07T06:20:03+00:00",
   "source": "read_parquet('H:/Research/10. Prediction/data/blockchain/trades_parquet/**/*.parquet', hive_partitioning=1)",
   "notes": "Top 5 resolved-trade markets by USD volume in the most recent complete week. Market questions come from polymarket_markets.csv (static snapshot); new markets not in that file will appear with question=null."
 }

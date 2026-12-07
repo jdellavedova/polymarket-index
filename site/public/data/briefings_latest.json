@@ -1,60 +1,180 @@
 {
-  "as_of_week": "2026-W45",
-  "generated_at": "2026-11-30T07:05:00+00:00",
-  "lede": "Top 6 markets by USD volume from the week of 2026-W45, annotated with per-market microstructure from the DV-PMI weekly indices.",
+  "as_of_week": "2026-W49",
+  "generated_at": "2026-12-07T06:43:23+00:00",
+  "lede": "Top 6 markets by USD volume from the week of 2026-W49, annotated with per-market microstructure from the DV-PMI weekly indices.",
   "briefings": [
     {
-      "rank": 11,
-      "category": "Geopolitics",
-      "question": "Will the U.S. invade Iran before 2027?",
-      "market_id": "665374",
-      "market_url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
-      "volume_usd": 1771258.8117320032,
-      "n_trades": 4574,
+      "rank": 1,
+      "category": "Crypto",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "market_id": "1144471",
+      "market_url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume_usd": 6651791.512044999,
+      "n_trades": 30067,
       "annotations": [
         {
           "label": "Implied probability",
-          "value": "4% YES  \u25bc -2pp 7d",
+          "value": "4% YES  \u2022 -0pp 7d",
           "tone": "flat"
         },
         {
           "label": "Weekly volume",
-          "value": "$1.8M",
+          "value": "$6.7M",
           "tone": "flat"
         },
         {
           "label": "Trades",
-          "value": "4,574",
+          "value": "30,067",
           "tone": "flat"
         },
         {
           "label": "24h volume (Gamma)",
-          "value": "$57K",
+          "value": "$2.3M",
           "tone": "flat"
         },
         {
           "label": "Time to resolution",
-          "value": "33 days (2027-01-01)",
+          "value": "26 days (2027-01-01)",
           "tone": "flat"
         },
         {
           "label": "Top of book (YES)",
-          "value": "Bid 0.04 ($1) / Ask 0.04 ($112)",
+          "value": "Bid 0.04 ($2) / Ask 0.04 ($230)",
           "tone": "flat"
         },
         {
           "label": "Spread",
-          "value": "0.2\u00a2 (513 bps)",
-          "tone": "alert"
+          "value": "0.1\u00a2 (225 bps)",
+          "tone": "warn"
         },
         {
           "label": "Depth within \u00b15% of mid",
-          "value": "$1 bid  /  $112 ask",
+          "value": "$26 bid  /  $235 ask",
           "tone": "flat"
         },
         {
           "label": "Algorithmic share (this market)",
-          "value": "62% (vs 47% Polymarket-wide)",
+          "value": "53% (vs 47% Polymarket-wide)",
+          "tone": "ok"
+        },
+        {
+          "label": "Flagged wallets active",
+          "value": "13 of 10,485",
+          "tone": "alert"
+        },
+        {
+          "label": "Execution gap (retail vs bots)",
+          "value": "-1.32\u00a2 per share",
+          "tone": "flat"
+        }
+      ],
+      "depth_ladder": {
+        "bids": [
+          {
+            "price": 0.044,
+            "size": 44.13,
+            "dollars": 1.94172
+          },
+          {
+            "price": 0.043,
+            "size": 555.84,
+            "dollars": 23.90112
+          },
+          {
+            "price": 0.039,
+            "size": 93.0,
+            "dollars": 3.627
+          },
+          {
+            "price": 0.038,
+            "size": 347.77,
+            "dollars": 13.215259999999999
+          },
+          {
+            "price": 0.037,
+            "size": 4013.62,
+            "dollars": 148.50394
+          }
+        ],
+        "asks": [
+          {
+            "price": 0.045,
+            "size": 5116.77,
+            "dollars": 230.25465
+          },
+          {
+            "price": 0.046,
+            "size": 100.0,
+            "dollars": 4.6
+          },
+          {
+            "price": 0.047,
+            "size": 10016.57,
+            "dollars": 470.77879
+          },
+          {
+            "price": 0.048,
+            "size": 2534.26,
+            "dollars": 121.64448000000002
+          },
+          {
+            "price": 0.049,
+            "size": 2926.02,
+            "dollars": 143.37498
+          }
+        ]
+      },
+      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
+      "research_link": "/research",
+      "research_label": "Research"
+    },
+    {
+      "rank": 2,
+      "category": "Geopolitics",
+      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "market_id": "682708",
+      "market_url": "https://polymarket.com/event/will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
+      "volume_usd": 1377814.830482,
+      "n_trades": 14396,
+      "annotations": [
+        {
+          "label": "Implied probability",
+          "value": "92% YES  \u25b2 +3pp 7d",
+          "tone": "flat"
+        },
+        {
+          "label": "Weekly volume",
+          "value": "$1.4M",
+          "tone": "flat"
+        },
+        {
+          "label": "Trades",
+          "value": "14,396",
+          "tone": "flat"
+        },
+        {
+          "label": "24h volume (Gamma)",
+          "value": "$244K",
+          "tone": "flat"
+        },
+        {
+          "label": "Top of book (YES)",
+          "value": "Bid 0.92 ($35) / Ask 0.93 ($610)",
+          "tone": "flat"
+        },
+        {
+          "label": "Spread",
+          "value": "0.2\u00a2 (22 bps)",
+          "tone": "flat"
+        },
+        {
+          "label": "Depth within \u00b15% of mid",
+          "value": "$43,118 bid  /  $164,420 ask",
+          "tone": "flat"
+        },
+        {
+          "label": "Algorithmic share (this market)",
+          "value": "51% (vs 47% Polymarket-wide)",
           "tone": "ok"
         },
         {
@@ -64,63 +184,63 @@
         },
         {
           "label": "Execution gap (retail vs bots)",
-          "value": "+0.16\u00a2 per share",
-          "tone": "flat"
+          "value": "+0.26\u00a2 per share",
+          "tone": "warn"
         }
       ],
       "depth_ladder": {
         "bids": [
           {
-            "price": 0.038,
-            "size": 19.99,
-            "dollars": 0.75962
+            "price": 0.924,
+            "size": 37.49,
+            "dollars": 34.64076
           },
           {
-            "price": 0.037,
-            "size": 43.55,
-            "dollars": 1.6113499999999998
+            "price": 0.923,
+            "size": 20.0,
+            "dollars": 18.46
           },
           {
-            "price": 0.036,
-            "size": 164.12,
-            "dollars": 5.90832
+            "price": 0.922,
+            "size": 1401.1,
+            "dollars": 1291.8142
           },
           {
-            "price": 0.035,
-            "size": 407.32,
-            "dollars": 14.256200000000002
+            "price": 0.921,
+            "size": 1808.19,
+            "dollars": 1665.34299
           },
           {
-            "price": 0.034,
-            "size": 295.29,
-            "dollars": 10.039860000000001
+            "price": 0.92,
+            "size": 2622.0,
+            "dollars": 2412.2400000000002
           }
         ],
         "asks": [
           {
-            "price": 0.04,
-            "size": 2788.18,
-            "dollars": 111.5272
+            "price": 0.926,
+            "size": 659.28,
+            "dollars": 610.49328
           },
           {
-            "price": 0.041,
-            "size": 205.0,
-            "dollars": 8.405000000000001
+            "price": 0.927,
+            "size": 211.0,
+            "dollars": 195.597
           },
           {
-            "price": 0.042,
-            "size": 2534.73,
-            "dollars": 106.45866000000001
+            "price": 0.928,
+            "size": 892.74,
+            "dollars": 828.4627200000001
           },
           {
-            "price": 0.043,
-            "size": 905.0,
-            "dollars": 38.915
+            "price": 0.929,
+            "size": 1285.0,
+            "dollars": 1193.765
           },
           {
-            "price": 0.044,
-            "size": 1943.77,
-            "dollars": 85.52588
+            "price": 0.93,
+            "size": 690.39,
+            "dollars": 642.0627000000001
           }
         ]
       },
@@ -129,47 +249,422 @@
       "research_label": "Research"
     },
     {
-      "rank": 16,
+      "rank": 3,
       "category": "Geopolitics",
       "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
       "market_id": "682705",
       "market_url": "https://polymarket.com/event/will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
-      "volume_usd": 1466230.5281170006,
-      "n_trades": 8657,
+      "volume_usd": 1234956.3005390007,
+      "n_trades": 12239,
       "annotations": [
         {
           "label": "Implied probability",
-          "value": "8% YES  \u25bc -20pp 7d",
+          "value": "6% YES  \u25bc -2pp 7d",
           "tone": "flat"
         },
         {
           "label": "Weekly volume",
-          "value": "$1.5M",
+          "value": "$1.2M",
           "tone": "flat"
         },
         {
           "label": "Trades",
-          "value": "8,657",
+          "value": "12,239",
           "tone": "flat"
         },
         {
           "label": "24h volume (Gamma)",
-          "value": "$154K",
+          "value": "$757K",
           "tone": "flat"
         },
         {
           "label": "Top of book (YES)",
-          "value": "Bid 0.08 ($46) / Ask 0.09 ($17)",
+          "value": "Bid 0.06 ($55) / Ask 0.06 ($32)",
           "tone": "flat"
         },
         {
           "label": "Spread",
-          "value": "0.7\u00a2 (859 bps)",
+          "value": "0.1\u00a2 (174 bps)",
+          "tone": "flat"
+        },
+        {
+          "label": "Depth within \u00b15% of mid",
+          "value": "$215 bid  /  $240 ask",
+          "tone": "flat"
+        },
+        {
+          "label": "Algorithmic share (this market)",
+          "value": "50% (in line with the 47% Polymarket-wide baseline)",
+          "tone": "ok"
+        },
+        {
+          "label": "Flagged wallets active",
+          "value": "4 of 10,485",
+          "tone": "warn"
+        },
+        {
+          "label": "Execution gap (retail vs bots)",
+          "value": "-0.07\u00a2 per share",
+          "tone": "flat"
+        }
+      ],
+      "depth_ladder": {
+        "bids": [
+          {
+            "price": 0.057,
+            "size": 961.51,
+            "dollars": 54.80607
+          },
+          {
+            "price": 0.056,
+            "size": 2854.21,
+            "dollars": 159.83576
+          },
+          {
+            "price": 0.055,
+            "size": 6.0,
+            "dollars": 0.33
+          },
+          {
+            "price": 0.054,
+            "size": 905.0,
+            "dollars": 48.87
+          },
+          {
+            "price": 0.053,
+            "size": 678.78,
+            "dollars": 35.975339999999996
+          }
+        ],
+        "asks": [
+          {
+            "price": 0.058,
+            "size": 543.2,
+            "dollars": 31.505600000000005
+          },
+          {
+            "price": 0.059,
+            "size": 1277.05,
+            "dollars": 75.34594999999999
+          },
+          {
+            "price": 0.06,
+            "size": 2222.0,
+            "dollars": 133.32
+          },
+          {
+            "price": 0.062,
+            "size": 3748.0,
+            "dollars": 232.376
+          },
+          {
+            "price": 0.063,
+            "size": 863.28,
+            "dollars": 54.38664
+          }
+        ]
+      },
+      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
+      "research_link": "/research",
+      "research_label": "Research"
+    },
+    {
+      "rank": 5,
+      "category": "Geopolitics",
+      "question": "Will the U.S. invade Iran before 2027?",
+      "market_id": "665374",
+      "market_url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "volume_usd": 701246.588796,
+      "n_trades": 2311,
+      "annotations": [
+        {
+          "label": "Implied probability",
+          "value": "4% YES  \u2022 +0pp 7d",
+          "tone": "flat"
+        },
+        {
+          "label": "Weekly volume",
+          "value": "$701K",
+          "tone": "flat"
+        },
+        {
+          "label": "Trades",
+          "value": "2,311",
+          "tone": "flat"
+        },
+        {
+          "label": "24h volume (Gamma)",
+          "value": "$116K",
+          "tone": "flat"
+        },
+        {
+          "label": "Time to resolution",
+          "value": "26 days (2027-01-01)",
+          "tone": "flat"
+        },
+        {
+          "label": "Top of book (YES)",
+          "value": "Bid 0.04 ($224) / Ask 0.04 ($1)",
+          "tone": "flat"
+        },
+        {
+          "label": "Spread",
+          "value": "0.1\u00a2 (247 bps)",
+          "tone": "warn"
+        },
+        {
+          "label": "Depth within \u00b15% of mid",
+          "value": "$312 bid  /  $27 ask",
+          "tone": "flat"
+        },
+        {
+          "label": "Algorithmic share (this market)",
+          "value": "45% (in line with the 47% Polymarket-wide baseline)",
+          "tone": "ok"
+        },
+        {
+          "label": "Flagged wallets active",
+          "value": "3 of 10,485",
+          "tone": "warn"
+        },
+        {
+          "label": "Execution gap (retail vs bots)",
+          "value": "-0.19\u00a2 per share",
+          "tone": "flat"
+        }
+      ],
+      "depth_ladder": {
+        "bids": [
+          {
+            "price": 0.04,
+            "size": 5595.72,
+            "dollars": 223.8288
+          },
+          {
+            "price": 0.039,
+            "size": 2253.0,
+            "dollars": 87.867
+          },
+          {
+            "price": 0.038,
+            "size": 466.05,
+            "dollars": 17.7099
+          },
+          {
+            "price": 0.037,
+            "size": 6760.44,
+            "dollars": 250.13627999999997
+          },
+          {
+            "price": 0.036,
+            "size": 3589.99,
+            "dollars": 129.23963999999998
+          }
+        ],
+        "asks": [
+          {
+            "price": 0.041,
+            "size": 25.0,
+            "dollars": 1.0250000000000001
+          },
+          {
+            "price": 0.042,
+            "size": 619.69,
+            "dollars": 26.026980000000005
+          },
+          {
+            "price": 0.043,
+            "size": 45605.66,
+            "dollars": 1961.04338
+          },
+          {
+            "price": 0.044,
+            "size": 3300.0,
+            "dollars": 145.2
+          },
+          {
+            "price": 0.045,
+            "size": 440.0,
+            "dollars": 19.8
+          }
+        ]
+      },
+      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
+      "research_link": "/research",
+      "research_label": "Research"
+    },
+    {
+      "rank": 6,
+      "category": "Crypto",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "market_id": "701503",
+      "market_url": "https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026",
+      "volume_usd": 689032.5761839992,
+      "n_trades": 8273,
+      "annotations": [
+        {
+          "label": "Implied probability",
+          "value": "16% YES  \u25b2 +11pp 7d",
+          "tone": "flat"
+        },
+        {
+          "label": "Weekly volume",
+          "value": "$689K",
+          "tone": "flat"
+        },
+        {
+          "label": "Trades",
+          "value": "8,273",
+          "tone": "flat"
+        },
+        {
+          "label": "24h volume (Gamma)",
+          "value": "$225K",
+          "tone": "flat"
+        },
+        {
+          "label": "Time to resolution",
+          "value": "26 days (2027-01-01)",
+          "tone": "flat"
+        },
+        {
+          "label": "Top of book (YES)",
+          "value": "Bid 0.16 ($108) / Ask 0.16 ($17)",
+          "tone": "flat"
+        },
+        {
+          "label": "Spread",
+          "value": "0.3\u00a2 (186 bps)",
+          "tone": "flat"
+        },
+        {
+          "label": "Depth within \u00b15% of mid",
+          "value": "$275 bid  /  $237 ask",
+          "tone": "flat"
+        },
+        {
+          "label": "Algorithmic share (this market)",
+          "value": "51% (vs 47% Polymarket-wide)",
+          "tone": "ok"
+        },
+        {
+          "label": "Flagged wallets active",
+          "value": "3 of 10,485",
+          "tone": "warn"
+        },
+        {
+          "label": "Execution gap (retail vs bots)",
+          "value": "+1.57\u00a2 per share",
+          "tone": "alert"
+        }
+      ],
+      "depth_ladder": {
+        "bids": [
+          {
+            "price": 0.16,
+            "size": 674.3,
+            "dollars": 107.88799999999999
+          },
+          {
+            "price": 0.159,
+            "size": 311.0,
+            "dollars": 49.449
+          },
+          {
+            "price": 0.158,
+            "size": 258.76,
+            "dollars": 40.88408
+          },
+          {
+            "price": 0.157,
+            "size": 100.0,
+            "dollars": 15.7
+          },
+          {
+            "price": 0.156,
+            "size": 100.0,
+            "dollars": 15.6
+          }
+        ],
+        "asks": [
+          {
+            "price": 0.163,
+            "size": 105.93,
+            "dollars": 17.26659
+          },
+          {
+            "price": 0.164,
+            "size": 160.0,
+            "dollars": 26.240000000000002
+          },
+          {
+            "price": 0.165,
+            "size": 314.0,
+            "dollars": 51.81
+          },
+          {
+            "price": 0.166,
+            "size": 299.96,
+            "dollars": 49.79336
+          },
+          {
+            "price": 0.167,
+            "size": 350.0,
+            "dollars": 58.45
+          }
+        ]
+      },
+      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
+      "research_link": "/research",
+      "research_label": "Research"
+    },
+    {
+      "rank": 8,
+      "category": "Other",
+      "question": "Will the US confirm that aliens exist before 2027?",
+      "market_id": "703257",
+      "market_url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027",
+      "volume_usd": 590298.51775,
+      "n_trades": 1056,
+      "annotations": [
+        {
+          "label": "Implied probability",
+          "value": "1% YES  \u2022 -0pp 7d",
+          "tone": "flat"
+        },
+        {
+          "label": "Weekly volume",
+          "value": "$590K",
+          "tone": "flat"
+        },
+        {
+          "label": "Trades",
+          "value": "1,056",
+          "tone": "flat"
+        },
+        {
+          "label": "24h volume (Gamma)",
+          "value": "$124K",
+          "tone": "flat"
+        },
+        {
+          "label": "Time to resolution",
+          "value": "26 days (2027-01-01)",
+          "tone": "flat"
+        },
+        {
+          "label": "Top of book (YES)",
+          "value": "Bid 0.01 ($113) / Ask 0.01 ($22)",
+          "tone": "flat"
+        },
+        {
+          "label": "Spread",
+          "value": "0.1\u00a2 (952 bps)",
           "tone": "alert"
         },
         {
           "label": "Depth within \u00b15% of mid",
-          "value": "$46 bid  /  $17 ask",
+          "value": "$113 bid  /  $22 ask",
           "tone": "flat"
         },
         {
@@ -179,563 +674,68 @@
         },
         {
           "label": "Flagged wallets active",
-          "value": "6 of 10,485",
-          "tone": "alert"
-        },
-        {
-          "label": "Execution gap (retail vs bots)",
-          "value": "+0.59\u00a2 per share",
-          "tone": "alert"
-        }
-      ],
-      "depth_ladder": {
-        "bids": [
-          {
-            "price": 0.078,
-            "size": 587.94,
-            "dollars": 45.859320000000004
-          },
-          {
-            "price": 0.075,
-            "size": 364.62,
-            "dollars": 27.3465
-          },
-          {
-            "price": 0.074,
-            "size": 578.65,
-            "dollars": 42.8201
-          },
-          {
-            "price": 0.073,
-            "size": 451.0,
-            "dollars": 32.922999999999995
-          },
-          {
-            "price": 0.072,
-            "size": 200.0,
-            "dollars": 14.399999999999999
-          }
-        ],
-        "asks": [
-          {
-            "price": 0.085,
-            "size": 201.23,
-            "dollars": 17.10455
-          },
-          {
-            "price": 0.086,
-            "size": 12026.0,
-            "dollars": 1034.2359999999999
-          },
-          {
-            "price": 0.088,
-            "size": 5691.85,
-            "dollars": 500.8828
-          },
-          {
-            "price": 0.089,
-            "size": 14521.0,
-            "dollars": 1292.369
-          },
-          {
-            "price": 0.09,
-            "size": 5400.0,
-            "dollars": 486.0
-          }
-        ]
-      },
-      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
-      "research_link": "/research",
-      "research_label": "Research"
-    },
-    {
-      "rank": 21,
-      "category": "Geopolitics",
-      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "market_id": "682708",
-      "market_url": "https://polymarket.com/event/will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
-      "volume_usd": 874374.4887660006,
-      "n_trades": 9228,
-      "annotations": [
-        {
-          "label": "Implied probability",
-          "value": "89% YES  \u25b2 +32pp 7d",
-          "tone": "flat"
-        },
-        {
-          "label": "Weekly volume",
-          "value": "$874K",
-          "tone": "flat"
-        },
-        {
-          "label": "Trades",
-          "value": "9,228",
-          "tone": "flat"
-        },
-        {
-          "label": "24h volume (Gamma)",
-          "value": "$82K",
-          "tone": "flat"
-        },
-        {
-          "label": "Top of book (YES)",
-          "value": "Bid 0.89 ($298) / Ask 0.90 ($28)",
-          "tone": "flat"
-        },
-        {
-          "label": "Spread",
-          "value": "0.3\u00a2 (34 bps)",
-          "tone": "flat"
-        },
-        {
-          "label": "Depth within \u00b15% of mid",
-          "value": "$41,274 bid  /  $65,313 ask",
-          "tone": "flat"
-        },
-        {
-          "label": "Algorithmic share (this market)",
-          "value": "41% (vs 47% Polymarket-wide)",
-          "tone": "ok"
-        },
-        {
-          "label": "Flagged wallets active",
-          "value": "3 of 10,485",
+          "value": "1 of 10,485",
           "tone": "warn"
         },
         {
           "label": "Execution gap (retail vs bots)",
-          "value": "-0.05\u00a2 per share",
+          "value": "-0.11\u00a2 per share",
           "tone": "flat"
         }
       ],
       "depth_ladder": {
         "bids": [
-          {
-            "price": 0.892,
-            "size": 334.0,
-            "dollars": 297.928
-          },
-          {
-            "price": 0.891,
-            "size": 600.0,
-            "dollars": 534.6
-          },
-          {
-            "price": 0.89,
-            "size": 3570.12,
-            "dollars": 3177.4067999999997
-          },
-          {
-            "price": 0.889,
-            "size": 2449.72,
-            "dollars": 2177.8010799999997
-          },
-          {
-            "price": 0.888,
-            "size": 400.0,
-            "dollars": 355.2
-          }
-        ],
-        "asks": [
-          {
-            "price": 0.895,
-            "size": 31.49,
-            "dollars": 28.18355
-          },
-          {
-            "price": 0.896,
-            "size": 404.07,
-            "dollars": 362.04672
-          },
-          {
-            "price": 0.897,
-            "size": 201.0,
-            "dollars": 180.297
-          },
-          {
-            "price": 0.898,
-            "size": 1461.99,
-            "dollars": 1312.8670200000001
-          },
-          {
-            "price": 0.899,
-            "size": 1010.0,
-            "dollars": 907.99
-          }
-        ]
-      },
-      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
-      "research_link": "/research",
-      "research_label": "Research"
-    },
-    {
-      "rank": 22,
-      "category": "Other",
-      "question": "Will the US confirm that aliens exist before 2027?",
-      "market_id": "703257",
-      "market_url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027",
-      "volume_usd": 829978.7884479999,
-      "n_trades": 1842,
-      "annotations": [
-        {
-          "label": "Implied probability",
-          "value": "1% YES  \u2022 -0pp 7d",
-          "tone": "flat"
-        },
-        {
-          "label": "Weekly volume",
-          "value": "$830K",
-          "tone": "flat"
-        },
-        {
-          "label": "Trades",
-          "value": "1,842",
-          "tone": "flat"
-        },
-        {
-          "label": "24h volume (Gamma)",
-          "value": "$40K",
-          "tone": "flat"
-        },
-        {
-          "label": "Time to resolution",
-          "value": "33 days (2027-01-01)",
-          "tone": "flat"
-        },
-        {
-          "label": "Top of book (YES)",
-          "value": "Bid 0.01 ($87) / Ask 0.01 ($77)",
-          "tone": "flat"
-        },
-        {
-          "label": "Spread",
-          "value": "0.1\u00a2 (741 bps)",
-          "tone": "alert"
-        },
-        {
-          "label": "Depth within \u00b15% of mid",
-          "value": "$87 bid  /  $77 ask",
-          "tone": "flat"
-        },
-        {
-          "label": "Algorithmic share (this market)",
-          "value": "49% (in line with the 47% Polymarket-wide baseline)",
-          "tone": "ok"
-        },
-        {
-          "label": "Flagged wallets active",
-          "value": "2 of 10,485",
-          "tone": "warn"
-        },
-        {
-          "label": "Execution gap (retail vs bots)",
-          "value": "-0.18\u00a2 per share",
-          "tone": "flat"
-        }
-      ],
-      "depth_ladder": {
-        "bids": [
-          {
-            "price": 0.013,
-            "size": 6665.29,
-            "dollars": 86.64877
-          },
-          {
-            "price": 0.012,
-            "size": 28274.3,
-            "dollars": 339.2916
-          },
-          {
-            "price": 0.011,
-            "size": 12115.43,
-            "dollars": 133.26972999999998
-          },
           {
             "price": 0.01,
-            "size": 55001.99,
-            "dollars": 550.0199
+            "size": 11260.72,
+            "dollars": 112.60719999999999
           },
           {
             "price": 0.009,
-            "size": 11228.94,
-            "dollars": 101.06045999999999
+            "size": 5585.0,
+            "dollars": 50.26499999999999
+          },
+          {
+            "price": 0.008,
+            "size": 1111.71,
+            "dollars": 8.89368
+          },
+          {
+            "price": 0.007,
+            "size": 80890.82,
+            "dollars": 566.2357400000001
+          },
+          {
+            "price": 0.006,
+            "size": 208422.05,
+            "dollars": 1250.5322999999999
           }
         ],
         "asks": [
           {
-            "price": 0.014,
-            "size": 5470.69,
-            "dollars": 76.58966
-          },
-          {
-            "price": 0.015,
-            "size": 6028.36,
-            "dollars": 90.4254
-          },
-          {
-            "price": 0.016,
-            "size": 27446.02,
-            "dollars": 439.13632
-          },
-          {
-            "price": 0.017,
-            "size": 51435.32,
-            "dollars": 874.40044
-          },
-          {
-            "price": 0.018,
-            "size": 98916.19,
-            "dollars": 1780.4914199999998
-          }
-        ]
-      },
-      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
-      "research_link": "/research",
-      "research_label": "Research"
-    },
-    {
-      "rank": 27,
-      "category": "Other",
-      "question": "Will the Iranian regime fall before 2027?",
-      "market_id": "663583",
-      "market_url": "https://polymarket.com/event/will-the-iranian-regime-fall-before-2027",
-      "volume_usd": 641125.0864290001,
-      "n_trades": 2167,
-      "annotations": [
-        {
-          "label": "Implied probability",
-          "value": "2% YES  \u25bc -1pp 7d",
-          "tone": "flat"
-        },
-        {
-          "label": "Weekly volume",
-          "value": "$641K",
-          "tone": "flat"
-        },
-        {
-          "label": "Trades",
-          "value": "2,167",
-          "tone": "flat"
-        },
-        {
-          "label": "24h volume (Gamma)",
-          "value": "$47K",
-          "tone": "flat"
-        },
-        {
-          "label": "Time to resolution",
-          "value": "33 days (2027-01-01)",
-          "tone": "flat"
-        },
-        {
-          "label": "Top of book (YES)",
-          "value": "Bid 0.02 ($1) / Ask 0.02 ($108)",
-          "tone": "flat"
-        },
-        {
-          "label": "Spread",
-          "value": "0.1\u00a2 (513 bps)",
-          "tone": "alert"
-        },
-        {
-          "label": "Depth within \u00b15% of mid",
-          "value": "$1 bid  /  $108 ask",
-          "tone": "flat"
-        },
-        {
-          "label": "Algorithmic share (this market)",
-          "value": "44% (in line with the 47% Polymarket-wide baseline)",
-          "tone": "ok"
-        },
-        {
-          "label": "Flagged wallets active",
-          "value": "3 of 10,485",
-          "tone": "warn"
-        },
-        {
-          "label": "Execution gap (retail vs bots)",
-          "value": "+0.22\u00a2 per share",
-          "tone": "warn"
-        }
-      ],
-      "depth_ladder": {
-        "bids": [
-          {
-            "price": 0.019,
-            "size": 42.85,
-            "dollars": 0.81415
-          },
-          {
-            "price": 0.018,
-            "size": 2273.0,
-            "dollars": 40.913999999999994
-          },
-          {
-            "price": 0.017,
-            "size": 6321.55,
-            "dollars": 107.46635
-          },
-          {
-            "price": 0.016,
-            "size": 3992.66,
-            "dollars": 63.88256
-          },
-          {
-            "price": 0.015,
-            "size": 3430.26,
-            "dollars": 51.453900000000004
-          }
-        ],
-        "asks": [
-          {
-            "price": 0.02,
-            "size": 5418.82,
-            "dollars": 108.37639999999999
-          },
-          {
-            "price": 0.021,
-            "size": 1588.2,
-            "dollars": 33.3522
-          },
-          {
-            "price": 0.022,
-            "size": 3794.61,
-            "dollars": 83.48142
-          },
-          {
-            "price": 0.023,
-            "size": 54100.0,
-            "dollars": 1244.3
-          },
-          {
-            "price": 0.024,
-            "size": 278.64,
-            "dollars": 6.68736
-          }
-        ]
-      },
-      "news_angle": "(EDITORIAL: 1-2 sentences on the news context here)",
-      "research_link": "/research",
-      "research_label": "Research"
-    },
-    {
-      "rank": 29,
-      "category": "Politics",
-      "question": "Trump out as President before 2027?",
-      "market_id": "666861",
-      "market_url": "https://polymarket.com/event/trump-out-as-president-before-2027",
-      "volume_usd": 630342.5374120004,
-      "n_trades": 4978,
-      "annotations": [
-        {
-          "label": "Implied probability",
-          "value": "1% YES  \u25bc -1pp 7d",
-          "tone": "flat"
-        },
-        {
-          "label": "Weekly volume",
-          "value": "$630K",
-          "tone": "flat"
-        },
-        {
-          "label": "Trades",
-          "value": "4,978",
-          "tone": "flat"
-        },
-        {
-          "label": "24h volume (Gamma)",
-          "value": "$33K",
-          "tone": "flat"
-        },
-        {
-          "label": "Time to resolution",
-          "value": "33 days (2027-01-01)",
-          "tone": "flat"
-        },
-        {
-          "label": "Top of book (YES)",
-          "value": "Bid 0.01 ($171) / Ask 0.01 ($1,800)",
-          "tone": "flat"
-        },
-        {
-          "label": "Spread",
-          "value": "0.1\u00a2 (690 bps)",
-          "tone": "alert"
-        },
-        {
-          "label": "Depth within \u00b15% of mid",
-          "value": "$171 bid  /  $1,800 ask",
-          "tone": "flat"
-        },
-        {
-          "label": "Algorithmic share (this market)",
-          "value": "42% (vs 47% Polymarket-wide)",
-          "tone": "ok"
-        },
-        {
-          "label": "Flagged wallets active",
-          "value": "6 of 10,485",
-          "tone": "alert"
-        },
-        {
-          "label": "Execution gap (retail vs bots)",
-          "value": "-0.16\u00a2 per share",
-          "tone": "flat"
-        }
-      ],
-      "depth_ladder": {
-        "bids": [
-          {
-            "price": 0.014,
-            "size": 12193.23,
-            "dollars": 170.70522
-          },
-          {
-            "price": 0.013,
-            "size": 8258.93,
-            "dollars": 107.36609
+            "price": 0.011,
+            "size": 2021.99,
+            "dollars": 22.241889999999998
           },
           {
             "price": 0.012,
-            "size": 11962.54,
-            "dollars": 143.55048000000002
+            "size": 2411.28,
+            "dollars": 28.935360000000003
           },
           {
-            "price": 0.011,
-            "size": 102490.05,
-            "dollars": 1127.39055
+            "price": 0.013,
+            "size": 5559.05,
+            "dollars": 72.26765
           },
           {
-            "price": 0.01,
-            "size": 455601.47,
-            "dollars": 4556.0147
-          }
-        ],
-        "asks": [
+            "price": 0.014,
+            "size": 192.62,
+            "dollars": 2.69668
+          },
           {
             "price": 0.015,
-            "size": 120032.01,
-            "dollars": 1800.4801499999999
-          },
-          {
-            "price": 0.016,
-            "size": 2246.43,
-            "dollars": 35.942879999999995
-          },
-          {
-            "price": 0.017,
-            "size": 2793.47,
-            "dollars": 47.48899
-          },
-          {
-            "price": 0.018,
-            "size": 1199.41,
-            "dollars": 21.58938
-          },
-          {
-            "price": 0.019,
-            "size": 3385.78,
-            "dollars": 64.32982
+            "size": 388.16,
+            "dollars": 5.8224
           }
         ]
       },
@@ -746,7 +746,7 @@
   ],
   "global_context": {
     "polymarket_wide_bot_share": 0.4703302649550661,
-    "polymarket_wide_volume_usd": 567889162.3246783,
+    "polymarket_wide_volume_usd": 567889162.3244679,
     "polymarket_wide_trades": 14490608,
     "calibration_alpha": 0.6639191266094694,
     "calibration_r2": 0.9867800262365879
